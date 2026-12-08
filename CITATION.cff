@@ -1,13 +1,15 @@
 cff-version: 1.2.0
 type: software
-message: "Cite these v1.0.0 research assets. Local finalized package; actual repository/archive identifiers are not yet available. Per-file license scope is defined in LICENSE.md."
+message: "Please cite these v1.0.0 research assets using this metadata. The accompanying manuscript is unpublished."
 title: "How Missing Observations Affect Reversible Normalization in Time Series Forecasting: A Mechanistic and Empirical Study — research assets"
 version: "v1.0.0"
+repository-code: "https://github.com/DavidWANG001-cn/missingness-reversible-normalization"
+url: "https://github.com/DavidWANG001-cn/missingness-reversible-normalization"
 license:
   - MIT
   - CC-BY-4.0
   - Apache-2.0
-abstract: "Frozen research code, protocols and scalar results accompanying an unpublished V19.0 manuscript. The license list describes a mixed collection, not a choice of all licenses for each file. MIT applies to author-confirmed first-party code, CC BY 4.0 to author-confirmed first-party results/protocols/documents, and upstream terms to vendor components."
+abstract: "Frozen experimental code, protocols, training ledgers, and scalar results for a study of missing observations and reversible normalization. Licenses apply by file scope as described in LICENSE.md; they are not alternative licenses for every file. Full end-to-end reproduction has not been demonstrated."
 authors:
   - family-names: Wang
     given-names: Dawei

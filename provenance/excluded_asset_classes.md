@@ -1,6 +1,6 @@
 # Payload classes excluded by scope
 
-The source archive had no raw benchmark series or private array/weight payloads; these exclusions must also hold for any future release. No absent files are fabricated as individual inventory rows.
+The following materials are not distributed with this asset collection. Data-source links, acquisition terms, and reconstruction limits are retained in DATA_SOURCES.md.
 
 | Excluded class | Specific reason |
 |---|---|
@@ -13,4 +13,4 @@ The source archive had no raw benchmark series or private array/weight payloads;
 | Full submission package, conflict statements, author photos/private contacts | Private journal/author materials, not a research-asset archive |
 | Historical COSA-derived auxiliary script | Fixed upstream license/README discrepancy; separate derivation/compatibility review needed |
 
-See excluded_assets_manifest.csv for all original files actually withheld or replaced. These scope decisions do not assert all excluded materials are permanently unshareable.
+These exclusions do not imply that all source materials are permanently unshareable. Obtain data under the original applicable terms; processed derivatives and excluded third-party material require separate rights review.

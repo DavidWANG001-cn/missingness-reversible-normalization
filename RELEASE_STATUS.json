@@ -1,33 +1,20 @@
 {
-  "status": "FINALIZED_LOCAL_PACKAGE_AWAITING_AUTHOR_PUBLICATION",
+  "status": "PRIVATE_REPOSITORY",
   "version": "v1.0.0",
-  "scientific_content": "V19.0 frozen; no new scientific version",
-  "first_party_licenses_applied": true,
-  "first_party_code_license": "MIT",
-  "first_party_results_protocols_documents_license": "CC-BY-4.0",
-  "first_party_rights_holder_for_author_confirmed_material": "Dawei Wang",
-  "author_license_selection_confirmed": true,
-  "author_instructed_release_finalization": true,
-  "authorization_basis": "Author instructions in Submission-003-Finalize-Release; applies only to author-confirmed rights. This summary is not an institutional approval document.",
-  "institutional_context": {
-    "source": "Author-reported consultation, not independently verified institutional policy",
-    "teacher_oral_advice": "No related intellectual-property review procedure required, as reported by the author",
-    "science_and_technology_office_consultation_email_sent": true,
-    "science_and_technology_office_written_reply_received": false,
-    "formal_institutional_written_approval_claimed": false,
-    "institutional_approval_document_attached": false
+  "scientific_snapshot": "V19.0",
+  "repository_URL": "https://github.com/DavidWANG001-cn/missingness-reversible-normalization",
+  "repository_visibility": "private",
+  "repository_public": false,
+  "first_party_licenses": {
+    "code": "MIT",
+    "results_ledgers_protocols_documents_figures": "CC-BY-4.0",
+    "scope": "Rights held or authorized by the author only; upstream rights remain separate"
   },
-  "author_prepublication_package_review_pending": true,
-  "manual_publication_by_author_required": true,
-  "automatic_publication_authorized": false,
-  "repository_created_by_this_task": false,
-  "uploaded_by_this_task": false,
-  "repository_URL": null,
+  "manuscript_status": "unpublished",
+  "zenodo_deposit_status": "not_deposited",
   "archive_DOI": null,
   "public_release_date": null,
-  "new_training": 0,
-  "new_inference": 0,
-  "new_test_scoring": 0,
-  "scientific_result_modifications": 0,
-  "manuscript_modifications": 0
+  "end_to_end_reproduction_demonstrated": false,
+  "reproducibility_document": "REPRODUCIBILITY.md",
+  "ai_disclosure": "README.md#ai-assistance"
 }

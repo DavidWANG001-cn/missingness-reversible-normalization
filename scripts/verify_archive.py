@@ -62,7 +62,7 @@ for link in re.findall(r'\]\(([^)]+)\)',readme):
  if '://' not in link and not link.startswith('#') and not (R/link.split('#')[0]).exists():broken.append(link)
 check('README_local_links',not broken,{'broken':broken})
 status=json.loads((R/'RELEASE_STATUS.json').read_text(encoding='utf-8'))
-check('final_release_status',status['status']=='FINALIZED_LOCAL_PACKAGE_AWAITING_AUTHOR_PUBLICATION' and status['version']=='v1.0.0' and status['first_party_licenses_applied'] and status['author_license_selection_confirmed'] and status['author_instructed_release_finalization'] and status['author_prepublication_package_review_pending'] and status['manual_publication_by_author_required'] and not status['automatic_publication_authorized'] and not status['uploaded_by_this_task'] and not status['institutional_context']['science_and_technology_office_written_reply_received'] and not status['institutional_context']['formal_institutional_written_approval_claimed'],status)
+check('release_metadata',status['status']=='PRIVATE_REPOSITORY' and status['version']=='v1.0.0' and status['repository_URL']=='https://github.com/DavidWANG001-cn/missingness-reversible-normalization' and status['repository_visibility']=='private' and status['repository_public'] is False and status['archive_DOI'] is None and status['manuscript_status']=='unpublished' and status['end_to_end_reproduction_demonstrated'] is False, status)
 required={'LICENSE.md','THIRD_PARTY_NOTICES.md','LICENSES/MIT.txt','LICENSES/CC-BY-4.0.txt','LICENSES/Apache-2.0_DLinear.txt','LICENSES/Apache-2.0_PatchTST.txt','LICENSES/MIT_CoIFNet.txt','LICENSES/MIT_RevIN_ETRI.txt'}
 notice=(R/'THIRD_PARTY_NOTICES.md').read_text(encoding='utf-8')
 check('licenses_notices',required<=set(files) and all(s in notice for s in ['114c964945cbd1a1b1791ca403d08f827e3c9fe4','7f402f185cc2435b5e66aed13a3b560ed142e023','ETRI','Apache-2.0']),{'required_present':sorted(required&set(files)),'first_party_grants':'MIT / CC-BY-4.0 applied within author-confirmed rights'})
@@ -90,6 +90,16 @@ check('active_final_metadata',not stale and not any('CANDIDATE' in n for n in fi
 excluded=['src/legacy_project/experiments/task013/cosa_core.py','results/manuscript_v19_0_neurocomputing.tex','scripts/build_v19_candidate.py','configs/task031/sources/lstnet_README.md']
 check('continued_exclusions',all(n not in files for n in excluded),{'excluded_named_files':excluded,'photo_conflict_statement_submission_payloads':'not included'})
 check('applied_first_party_license_texts','Copyright (c) 2026 Dawei Wang' in (R/'LICENSES/MIT.txt').read_text(encoding='utf-8') and 'Permission is hereby granted' in (R/'LICENSES/MIT.txt').read_text(encoding='utf-8') and 'are licensed under Creative Commons Attribution 4.0 International' in (R/'LICENSES/CC-BY-4.0.txt').read_text(encoding='utf-8'),{'MIT':'LICENSES/MIT.txt','CC-BY-4.0':'LICENSES/CC-BY-4.0.txt','scope':'author-confirmed material only'})
+
+
+disclosure=(R/'README.md').read_text(encoding='utf-8')
+ai_terms=['ChatGPT','OpenAI Codex','research planning','mathematical derivation','code development','data analysis','visualization','manuscript preparation']
+check('AI_scope_disclosed',all(x in disclosure for x in ai_terms),{'tools':['ChatGPT','OpenAI Codex'],'scope_terms_present':all(x in disclosure for x in ai_terms),'completed_author_review_claimed':False})
+public_docs=['README.md','RELEASE_STATUS.md','RELEASE_STATUS.json','LICENSE.md','REPRODUCIBILITY.md','CITATION.cff','zenodo_metadata.json']
+internal_terms=[]
+for n in public_docs:
+ if re.search(r'(?i)\boral\b|\bconsultation\b|\binstitutional_context\b',(R/n).read_text(encoding='utf-8')):internal_terms.append(n)
+check('public_documentation_scope',not internal_terms,{'administrative_process_matches':internal_terms})
 
 report={'overall':'PASS_STATIC_FINAL_LOCAL_RELEASE' if not failures else 'FAIL','checks':checks,'failures':failures,'no_training_inference_or_test_scoring':True}
 print(json.dumps(report,ensure_ascii=False,indent=2));sys.exit(bool(failures))

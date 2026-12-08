@@ -1,4 +1,4 @@
-# Data sources, permissions and private reconstruction
+# Data sources and reconstruction
 
 ## ETT
 
@@ -6,7 +6,7 @@ Official source: https://github.com/zhouhaoyi/ETDataset ; ETTh1: https://raw.git
 
 ## Weather
 
-Fixed benchmark source: https://huggingface.co/datasets/thuml/Time-Series-Library/resolve/2b66e59ee19dac8f6f19fb5d4997f289fdfea357/weather/weather.csv . Original Jena roof-station source: https://www.bgc-jena.mpg.de/wetter/ . Source/mirror terms were recorded as CC BY 4.0; retain attribution and identify changes before any redistribution. Raw and processed Weather data are not duplicated in this candidate; unlike ETT ND, this is not asserted to be a blanket prohibition on licensed reuse.
+Fixed benchmark source: https://huggingface.co/datasets/thuml/Time-Series-Library/resolve/2b66e59ee19dac8f6f19fb5d4997f289fdfea357/weather/weather.csv . Original Jena roof-station source: https://www.bgc-jena.mpg.de/wetter/ . Source/mirror terms were recorded as CC BY 4.0; retain attribution and identify changes before any redistribution. Raw and processed Weather data are not duplicated in this package; unlike ETT ND, this is not asserted to be a blanket prohibition on licensed reuse.
 
 ## Processing and roles used in the paper
 
@@ -16,11 +16,11 @@ Global per-channel mean and population standard deviation are fitted on original
 
 Matched Task025/026 inputs use six conditions, 29 deleted positions per channel and 67 retained values, early[0,29), middle[34,63), late[67,96), exact-count point/block deletion and window-local causal LOCF. Their masks/locf implementations remain in src/legacy_project/experiments/task025/core25.py. Training-standardized zero is the local leading-gap fallback. Preserve original masks and initialization pairing.
 
-ETTm2 roles are [0,34560), [34560,46080), [46080,57600), with training stride12 and validation/test stride24. The unused tail is excluded. Task027 core27.py parses only the legal prefix at each stage; config records show selections were frozen before opening the test prefix. Future targets never enter deployment statistics. Offline complete-history references remain explicitly diagnostic. Do not run the parsing/preparation code during this packaging task.
+ETTm2 roles are [0,34560), [34560,46080), [46080,57600), with training stride12 and validation/test stride24. The unused tail is excluded. Task027 core27.py parses only the legal prefix at each stage; config records show selections were frozen before opening the test prefix. Future targets never enter deployment statistics. Offline complete-history references remain explicitly diagnostic.
 
-## Private path map
+## Expected legacy data layout
 
-For a later authorized reconstruction, original scripts expect raw ETTh1 at datasets/task004/ETTh1.csv, Weather at datasets/task005/Weather.csv, and ETTm2 at experiments/task013/confirmation_reserved/ETTm2.csv within an isolated legacy_project copy. Task023 additionally expects upstream standardized arrays and timeline masks under experiments/task013/ and their frozen source records. Those private binary files are intentionally absent. The archive provides source/configuration evidence and exact processing descriptions; it has not verified recreation of these prerequisite files or end-to-end model reproduction.
+For independent reconstruction, original scripts expect raw ETTh1 at datasets/task004/ETTh1.csv, Weather at datasets/task005/Weather.csv, and ETTm2 at experiments/task013/confirmation_reserved/ETTm2.csv within an isolated legacy_project copy. Task023 additionally expects upstream standardized arrays and timeline masks under experiments/task013/ and their frozen source records. Those private binary files are intentionally absent. The archive provides source/configuration evidence and exact processing descriptions; it has not verified recreation of these prerequisite files or end-to-end model reproduction.
 
 
 ## Traffic: actual fixed source and disclosure boundary
