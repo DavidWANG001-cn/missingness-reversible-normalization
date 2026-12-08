@@ -1,0 +1,482 @@
+[
+  {
+    "dataset": "ETTh1",
+    "backbone": "DLinear",
+    "seed": 2301,
+    "kappa": 0,
+    "best_validation_MSE": 0.8263175146812533,
+    "checkpoint_reference": "experiments\\task025\\runs\\ETTh1\\DLinear\\2301\\M4\\best.pt",
+    "checkpoint_SHA256": "f6fd6e4937214ad91ed98f52320d46e9072e07e9b0ff33f5a42dbe831fe52cda",
+    "reused_Task025": true
+  },
+  {
+    "dataset": "ETTh1",
+    "backbone": "DLinear",
+    "seed": 2302,
+    "kappa": 0,
+    "best_validation_MSE": 0.8285918372390002,
+    "checkpoint_reference": "experiments\\task025\\runs\\ETTh1\\DLinear\\2302\\M4\\best.pt",
+    "checkpoint_SHA256": "3ba49cd3381ed7fcf9b5fa7752286e04d7ddcedd416a1860acda15ec1bbe37e5",
+    "reused_Task025": true
+  },
+  {
+    "dataset": "ETTh1",
+    "backbone": "DLinear",
+    "seed": 2303,
+    "kappa": 0,
+    "best_validation_MSE": 0.8240677133225267,
+    "checkpoint_reference": "experiments\\task025\\runs\\ETTh1\\DLinear\\2303\\M4\\best.pt",
+    "checkpoint_SHA256": "c6342265e0bc107af704e42e695314e7ce8131eb6e145dfa1b9b63a81dca27aa",
+    "reused_Task025": true
+  },
+  {
+    "dataset": "ETTh1",
+    "backbone": "DLinear",
+    "seed": 2301,
+    "kappa": 8,
+    "best_validation_MSE": 0.8020912268575918,
+    "checkpoint_reference": "experiments\\task026\\runs\\ETTh1\\DLinear\\2301\\8\\best.pt",
+    "checkpoint_SHA256": "5906d2179c25fbf388811f85380f356f95167c80cfdb478d6e104bab0b496e2f",
+    "reused_Task025": false
+  },
+  {
+    "dataset": "ETTh1",
+    "backbone": "DLinear",
+    "seed": 2302,
+    "kappa": 8,
+    "best_validation_MSE": 0.8034905482718302,
+    "checkpoint_reference": "experiments\\task026\\runs\\ETTh1\\DLinear\\2302\\8\\best.pt",
+    "checkpoint_SHA256": "fe8f7500aba6b77745f607c0c3d3d32b74c2a8820f3a054176a48e8350827022",
+    "reused_Task025": false
+  },
+  {
+    "dataset": "ETTh1",
+    "backbone": "DLinear",
+    "seed": 2303,
+    "kappa": 8,
+    "best_validation_MSE": 0.7981028410738719,
+    "checkpoint_reference": "experiments\\task026\\runs\\ETTh1\\DLinear\\2303\\8\\best.pt",
+    "checkpoint_SHA256": "965007a02b3312e54d805d76833d48d3d5bf7efbf1597485d9dbc9293cb6930c",
+    "reused_Task025": false
+  },
+  {
+    "dataset": "ETTh1",
+    "backbone": "DLinear",
+    "seed": 2301,
+    "kappa": 32,
+    "best_validation_MSE": 0.7818261599150037,
+    "checkpoint_reference": "experiments\\task026\\runs\\ETTh1\\DLinear\\2301\\32\\best.pt",
+    "checkpoint_SHA256": "92f2e150a8c1db77d5edf826a108b445da68434ac30503542dad35aebf843b33",
+    "reused_Task025": false
+  },
+  {
+    "dataset": "ETTh1",
+    "backbone": "DLinear",
+    "seed": 2302,
+    "kappa": 32,
+    "best_validation_MSE": 0.7844578420155206,
+    "checkpoint_reference": "experiments\\task026\\runs\\ETTh1\\DLinear\\2302\\32\\best.pt",
+    "checkpoint_SHA256": "b6971edf625d55cd8e3370b593bd89989bb90b3c658de040605e76f28c0de1f1",
+    "reused_Task025": false
+  },
+  {
+    "dataset": "ETTh1",
+    "backbone": "DLinear",
+    "seed": 2303,
+    "kappa": 32,
+    "best_validation_MSE": 0.7776682517571455,
+    "checkpoint_reference": "experiments\\task026\\runs\\ETTh1\\DLinear\\2303\\32\\best.pt",
+    "checkpoint_SHA256": "9b93864430fd7c2b38a02a79ef74743e7e2da3373e6c3f0508db3dd9051a19df",
+    "reused_Task025": false
+  },
+  {
+    "dataset": "ETTh1",
+    "backbone": "DLinear",
+    "seed": 2301,
+    "kappa": 96,
+    "best_validation_MSE": 0.7881534709351659,
+    "checkpoint_reference": "experiments\\task026\\runs\\ETTh1\\DLinear\\2301\\96\\best.pt",
+    "checkpoint_SHA256": "51798b08f7fb875656d81a9411515f2699b66238f4dda04f783f32cc2e4f58f5",
+    "reused_Task025": false
+  },
+  {
+    "dataset": "ETTh1",
+    "backbone": "DLinear",
+    "seed": 2302,
+    "kappa": 96,
+    "best_validation_MSE": 0.7892196542042269,
+    "checkpoint_reference": "experiments\\task026\\runs\\ETTh1\\DLinear\\2302\\96\\best.pt",
+    "checkpoint_SHA256": "80c61b8d8055f97c228be643131bde95e0b29d31362387e8672dfb1ed1eb44cf",
+    "reused_Task025": false
+  },
+  {
+    "dataset": "ETTh1",
+    "backbone": "DLinear",
+    "seed": 2303,
+    "kappa": 96,
+    "best_validation_MSE": 0.7833271677325432,
+    "checkpoint_reference": "experiments\\task026\\runs\\ETTh1\\DLinear\\2303\\96\\best.pt",
+    "checkpoint_SHA256": "6e24eb504fdeb111e96d76f5b6214256f336231f7e2c6b817e1b0aba363539c0",
+    "reused_Task025": false
+  },
+  {
+    "dataset": "ETTh1",
+    "backbone": "PatchTST",
+    "seed": 2301,
+    "kappa": 0,
+    "best_validation_MSE": 0.7990365529036882,
+    "checkpoint_reference": "experiments\\task025\\runs\\ETTh1\\PatchTST\\2301\\M4\\best.pt",
+    "checkpoint_SHA256": "e4904af7457108e56e441d99c1921decd0e26d109ae8f9a3c66dc39d5018afe4",
+    "reused_Task025": true
+  },
+  {
+    "dataset": "ETTh1",
+    "backbone": "PatchTST",
+    "seed": 2302,
+    "kappa": 0,
+    "best_validation_MSE": 0.8055578464905379,
+    "checkpoint_reference": "experiments\\task025\\runs\\ETTh1\\PatchTST\\2302\\M4\\best.pt",
+    "checkpoint_SHA256": "27b02037a1a48fd9b091b72a4a01c9fe9e55597288c4a24c8e3900ddb04df2e8",
+    "reused_Task025": true
+  },
+  {
+    "dataset": "ETTh1",
+    "backbone": "PatchTST",
+    "seed": 2303,
+    "kappa": 0,
+    "best_validation_MSE": 0.8039115747910003,
+    "checkpoint_reference": "experiments\\task025\\runs\\ETTh1\\PatchTST\\2303\\M4\\best.pt",
+    "checkpoint_SHA256": "d57b4a613ab9c9964a5948437d352f64c40d18446886912f46958b03104e5d4e",
+    "reused_Task025": true
+  },
+  {
+    "dataset": "ETTh1",
+    "backbone": "PatchTST",
+    "seed": 2301,
+    "kappa": 8,
+    "best_validation_MSE": 0.7744988649043489,
+    "checkpoint_reference": "experiments\\task026\\runs\\ETTh1\\PatchTST\\2301\\8\\best.pt",
+    "checkpoint_SHA256": "7eb5a591a69cdd92c544b81cbd25805cc8f0aba92cbbca3d59eeab95f48de05f",
+    "reused_Task025": false
+  },
+  {
+    "dataset": "ETTh1",
+    "backbone": "PatchTST",
+    "seed": 2302,
+    "kappa": 8,
+    "best_validation_MSE": 0.7824828204816708,
+    "checkpoint_reference": "experiments\\task026\\runs\\ETTh1\\PatchTST\\2302\\8\\best.pt",
+    "checkpoint_SHA256": "c5497080af354a8dc33e809e3b97ec0c46e68eced2a5a15693e77666eedb9f74",
+    "reused_Task025": false
+  },
+  {
+    "dataset": "ETTh1",
+    "backbone": "PatchTST",
+    "seed": 2303,
+    "kappa": 8,
+    "best_validation_MSE": 0.7793021375774468,
+    "checkpoint_reference": "experiments\\task026\\runs\\ETTh1\\PatchTST\\2303\\8\\best.pt",
+    "checkpoint_SHA256": "8e2522ee6ea18c40dadc47d5c97619553aefafca9f23297ec4c32212bcfc3442",
+    "reused_Task025": false
+  },
+  {
+    "dataset": "ETTh1",
+    "backbone": "PatchTST",
+    "seed": 2301,
+    "kappa": 32,
+    "best_validation_MSE": 0.7926464900856219,
+    "checkpoint_reference": "experiments\\task026\\runs\\ETTh1\\PatchTST\\2301\\32\\best.pt",
+    "checkpoint_SHA256": "858095da0f20bf3d75e0aee981c0af1c9c15d9f2b75c6a21fe19003403f79737",
+    "reused_Task025": false
+  },
+  {
+    "dataset": "ETTh1",
+    "backbone": "PatchTST",
+    "seed": 2302,
+    "kappa": 32,
+    "best_validation_MSE": 0.7755893054335646,
+    "checkpoint_reference": "experiments\\task026\\runs\\ETTh1\\PatchTST\\2302\\32\\best.pt",
+    "checkpoint_SHA256": "24a4a47424937645305260df82e32380c81048ec0cb0850ea27fad7a1e26f453",
+    "reused_Task025": false
+  },
+  {
+    "dataset": "ETTh1",
+    "backbone": "PatchTST",
+    "seed": 2303,
+    "kappa": 32,
+    "best_validation_MSE": 0.7885074916735869,
+    "checkpoint_reference": "experiments\\task026\\runs\\ETTh1\\PatchTST\\2303\\32\\best.pt",
+    "checkpoint_SHA256": "da56563e99cf8cb080169d1774dbc109c78f05d41b173177397873a3a1463a8b",
+    "reused_Task025": false
+  },
+  {
+    "dataset": "ETTh1",
+    "backbone": "PatchTST",
+    "seed": 2301,
+    "kappa": 96,
+    "best_validation_MSE": 0.7807507310688059,
+    "checkpoint_reference": "experiments\\task026\\runs\\ETTh1\\PatchTST\\2301\\96\\best.pt",
+    "checkpoint_SHA256": "be0617f68a6eb14c31b472c2e2332b3d39d1511213b2410443ee601b9b366905",
+    "reused_Task025": false
+  },
+  {
+    "dataset": "ETTh1",
+    "backbone": "PatchTST",
+    "seed": 2302,
+    "kappa": 96,
+    "best_validation_MSE": 0.7773658439141821,
+    "checkpoint_reference": "experiments\\task026\\runs\\ETTh1\\PatchTST\\2302\\96\\best.pt",
+    "checkpoint_SHA256": "e803c1f3c9078c625ce3323b60fc981eeff8c4c46f2d27e2fa9e5779eb5ffd8d",
+    "reused_Task025": false
+  },
+  {
+    "dataset": "ETTh1",
+    "backbone": "PatchTST",
+    "seed": 2303,
+    "kappa": 96,
+    "best_validation_MSE": 0.7947967944313815,
+    "checkpoint_reference": "experiments\\task026\\runs\\ETTh1\\PatchTST\\2303\\96\\best.pt",
+    "checkpoint_SHA256": "0fcfad0a23aed2e16258d9201a68e7a3555454fc807508060fca78f44f311143",
+    "reused_Task025": false
+  },
+  {
+    "dataset": "Weather",
+    "backbone": "DLinear",
+    "seed": 2301,
+    "kappa": 0,
+    "best_validation_MSE": 0.7522614725421537,
+    "checkpoint_reference": "experiments\\task025\\runs\\Weather\\DLinear\\2301\\M4\\best.pt",
+    "checkpoint_SHA256": "01d07889de35b8af468cdb7950fb2066daeffe08db4288c30706d9891f9fc1b0",
+    "reused_Task025": true
+  },
+  {
+    "dataset": "Weather",
+    "backbone": "DLinear",
+    "seed": 2302,
+    "kappa": 0,
+    "best_validation_MSE": 0.7631533225636238,
+    "checkpoint_reference": "experiments\\task025\\runs\\Weather\\DLinear\\2302\\M4\\best.pt",
+    "checkpoint_SHA256": "3e0f3d2b5662457779e46455aaf5cc2e7511ba17cbcf5f383e225bad6520bb60",
+    "reused_Task025": true
+  },
+  {
+    "dataset": "Weather",
+    "backbone": "DLinear",
+    "seed": 2303,
+    "kappa": 0,
+    "best_validation_MSE": 0.7821801768362554,
+    "checkpoint_reference": "experiments\\task025\\runs\\Weather\\DLinear\\2303\\M4\\best.pt",
+    "checkpoint_SHA256": "1639ac187c3ba218e787f5ec8a64acf3fd8bc67856633bb45553cc5264c56967",
+    "reused_Task025": true
+  },
+  {
+    "dataset": "Weather",
+    "backbone": "DLinear",
+    "seed": 2301,
+    "kappa": 8,
+    "best_validation_MSE": 0.7548050216198692,
+    "checkpoint_reference": "experiments\\task026\\runs\\Weather\\DLinear\\2301\\8\\best.pt",
+    "checkpoint_SHA256": "c342207de6e148a7ea8be09dc035ebce6ca9dcf443bfbde57b97488f274015e8",
+    "reused_Task025": false
+  },
+  {
+    "dataset": "Weather",
+    "backbone": "DLinear",
+    "seed": 2302,
+    "kappa": 8,
+    "best_validation_MSE": 0.7630104569371724,
+    "checkpoint_reference": "experiments\\task026\\runs\\Weather\\DLinear\\2302\\8\\best.pt",
+    "checkpoint_SHA256": "7b902165027e4bbc4fec3b766070689f576108ef93f56bb04d13739f77e108a9",
+    "reused_Task025": false
+  },
+  {
+    "dataset": "Weather",
+    "backbone": "DLinear",
+    "seed": 2303,
+    "kappa": 8,
+    "best_validation_MSE": 0.7746178184298151,
+    "checkpoint_reference": "experiments\\task026\\runs\\Weather\\DLinear\\2303\\8\\best.pt",
+    "checkpoint_SHA256": "0243e5542eff63679688aa69dd19f6b991e1196ac814fe218bc4e1263dabd6bc",
+    "reused_Task025": false
+  },
+  {
+    "dataset": "Weather",
+    "backbone": "DLinear",
+    "seed": 2301,
+    "kappa": 32,
+    "best_validation_MSE": 0.7397592830036452,
+    "checkpoint_reference": "experiments\\task026\\runs\\Weather\\DLinear\\2301\\32\\best.pt",
+    "checkpoint_SHA256": "92638db6aa099243b68776f9a93261fbbbd6c1a946decf7c1e29d8c3331d95c6",
+    "reused_Task025": false
+  },
+  {
+    "dataset": "Weather",
+    "backbone": "DLinear",
+    "seed": 2302,
+    "kappa": 32,
+    "best_validation_MSE": 0.7499592907491152,
+    "checkpoint_reference": "experiments\\task026\\runs\\Weather\\DLinear\\2302\\32\\best.pt",
+    "checkpoint_SHA256": "aa2b1283e1f2e69568e67d1a78c672a461d10aea59cb55b63a00b56c50a9566a",
+    "reused_Task025": false
+  },
+  {
+    "dataset": "Weather",
+    "backbone": "DLinear",
+    "seed": 2303,
+    "kappa": 32,
+    "best_validation_MSE": 0.7567499473965172,
+    "checkpoint_reference": "experiments\\task026\\runs\\Weather\\DLinear\\2303\\32\\best.pt",
+    "checkpoint_SHA256": "98d5db9c6411f0daf795d3ec083276a4528ec7b11fafb8d74bf28390efeed34f",
+    "reused_Task025": false
+  },
+  {
+    "dataset": "Weather",
+    "backbone": "DLinear",
+    "seed": 2301,
+    "kappa": 96,
+    "best_validation_MSE": 0.7387597529681144,
+    "checkpoint_reference": "experiments\\task026\\runs\\Weather\\DLinear\\2301\\96\\best.pt",
+    "checkpoint_SHA256": "96bdf441289ed05011d771050a1cfa343e70684b708f18ff33a958bf86aa5a23",
+    "reused_Task025": false
+  },
+  {
+    "dataset": "Weather",
+    "backbone": "DLinear",
+    "seed": 2302,
+    "kappa": 96,
+    "best_validation_MSE": 0.7479257582315348,
+    "checkpoint_reference": "experiments\\task026\\runs\\Weather\\DLinear\\2302\\96\\best.pt",
+    "checkpoint_SHA256": "e43a5bc10350c27e28d50d2bcdeae89a1adbb3fcea1965e6ae4d767f14cedd40",
+    "reused_Task025": false
+  },
+  {
+    "dataset": "Weather",
+    "backbone": "DLinear",
+    "seed": 2303,
+    "kappa": 96,
+    "best_validation_MSE": 0.757329793719944,
+    "checkpoint_reference": "experiments\\task026\\runs\\Weather\\DLinear\\2303\\96\\best.pt",
+    "checkpoint_SHA256": "a16f2d6974861891fdd7cfe8926abe301e2ce7fb8efd6790f2ccadcdc55795fc",
+    "reused_Task025": false
+  },
+  {
+    "dataset": "Weather",
+    "backbone": "PatchTST",
+    "seed": 2301,
+    "kappa": 0,
+    "best_validation_MSE": 0.6659625095853273,
+    "checkpoint_reference": "experiments\\task025\\runs\\Weather\\PatchTST\\2301\\M4\\best.pt",
+    "checkpoint_SHA256": "52da64ff7409e69895f3477eaad55079c68d35dcfbdb3a96b7fd647d4fece340",
+    "reused_Task025": true
+  },
+  {
+    "dataset": "Weather",
+    "backbone": "PatchTST",
+    "seed": 2302,
+    "kappa": 0,
+    "best_validation_MSE": 0.6804953863272761,
+    "checkpoint_reference": "experiments\\task025\\runs\\Weather\\PatchTST\\2302\\M4\\best.pt",
+    "checkpoint_SHA256": "a59a5f6ff897cb631eac4a999b55c4cca5998fd31318aabc016ba7b28d57e485",
+    "reused_Task025": true
+  },
+  {
+    "dataset": "Weather",
+    "backbone": "PatchTST",
+    "seed": 2303,
+    "kappa": 0,
+    "best_validation_MSE": 0.674764610502176,
+    "checkpoint_reference": "experiments\\task025\\runs\\Weather\\PatchTST\\2303\\M4\\best.pt",
+    "checkpoint_SHA256": "f1ffb3b65623798ff9afdbbc79fe1284fe0bfdb916aa390d8eea55cd9f780ec4",
+    "reused_Task025": true
+  },
+  {
+    "dataset": "Weather",
+    "backbone": "PatchTST",
+    "seed": 2301,
+    "kappa": 8,
+    "best_validation_MSE": 0.6393209004153216,
+    "checkpoint_reference": "experiments\\task026\\runs\\Weather\\PatchTST\\2301\\8\\best.pt",
+    "checkpoint_SHA256": "5ebd0d6ac775f8c3b5c9d6ab4303fff60c72710b81570bb75fbfca886ef72791",
+    "reused_Task025": false
+  },
+  {
+    "dataset": "Weather",
+    "backbone": "PatchTST",
+    "seed": 2302,
+    "kappa": 8,
+    "best_validation_MSE": 0.6429475598286306,
+    "checkpoint_reference": "experiments\\task026\\runs\\Weather\\PatchTST\\2302\\8\\best.pt",
+    "checkpoint_SHA256": "5af350f7c16d86b64fcc1d736d9f9018ade97e968ffff43c81264f1e7cac244e",
+    "reused_Task025": false
+  },
+  {
+    "dataset": "Weather",
+    "backbone": "PatchTST",
+    "seed": 2303,
+    "kappa": 8,
+    "best_validation_MSE": 0.6387352900230939,
+    "checkpoint_reference": "experiments\\task026\\runs\\Weather\\PatchTST\\2303\\8\\best.pt",
+    "checkpoint_SHA256": "e7ac873eeff6cab6db109298205c26efd167586f7ab8780769cb64c46f24b6c8",
+    "reused_Task025": false
+  },
+  {
+    "dataset": "Weather",
+    "backbone": "PatchTST",
+    "seed": 2301,
+    "kappa": 32,
+    "best_validation_MSE": 0.6137730048634334,
+    "checkpoint_reference": "experiments\\task026\\runs\\Weather\\PatchTST\\2301\\32\\best.pt",
+    "checkpoint_SHA256": "77cfa76b32ceed82312c8c6fb17457c25de277504772a210c870cd0b5cb6f676",
+    "reused_Task025": false
+  },
+  {
+    "dataset": "Weather",
+    "backbone": "PatchTST",
+    "seed": 2302,
+    "kappa": 32,
+    "best_validation_MSE": 0.6209771502807612,
+    "checkpoint_reference": "experiments\\task026\\runs\\Weather\\PatchTST\\2302\\32\\best.pt",
+    "checkpoint_SHA256": "668a7368449aa71795882523b418800d7fa9edfbf4257150089d9a2d101ba9e7",
+    "reused_Task025": false
+  },
+  {
+    "dataset": "Weather",
+    "backbone": "PatchTST",
+    "seed": 2303,
+    "kappa": 32,
+    "best_validation_MSE": 0.6213072107692651,
+    "checkpoint_reference": "experiments\\task026\\runs\\Weather\\PatchTST\\2303\\32\\best.pt",
+    "checkpoint_SHA256": "202a87a356d8652ae6b5892cfa0da446d6e19ba6f73a21e83402776caa30f28f",
+    "reused_Task025": false
+  },
+  {
+    "dataset": "Weather",
+    "backbone": "PatchTST",
+    "seed": 2301,
+    "kappa": 96,
+    "best_validation_MSE": 0.6091225962402681,
+    "checkpoint_reference": "experiments\\task026\\runs\\Weather\\PatchTST\\2301\\96\\best.pt",
+    "checkpoint_SHA256": "c77d0032aa50986d37d9b5f7edd9ae2db7cff4e6bfbb31cb523708e58b7a6f62",
+    "reused_Task025": false
+  },
+  {
+    "dataset": "Weather",
+    "backbone": "PatchTST",
+    "seed": 2302,
+    "kappa": 96,
+    "best_validation_MSE": 0.6155325861145045,
+    "checkpoint_reference": "experiments\\task026\\runs\\Weather\\PatchTST\\2302\\96\\best.pt",
+    "checkpoint_SHA256": "7078b3776f8d82e00b8a742ae32e4169f46903642a7004d4d34044d9ff7c70ba",
+    "reused_Task025": false
+  },
+  {
+    "dataset": "Weather",
+    "backbone": "PatchTST",
+    "seed": 2303,
+    "kappa": 96,
+    "best_validation_MSE": 0.6186583477517503,
+    "checkpoint_reference": "experiments\\task026\\runs\\Weather\\PatchTST\\2303\\96\\best.pt",
+    "checkpoint_SHA256": "b1304e329ce679890139f253dffa4c39f23483725252253462fabdec20554314",
+    "reused_Task025": false
+  }
+]

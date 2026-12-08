@@ -1,0 +1,102 @@
+[
+  {
+    "role": "train",
+    "condition": "point30",
+    "replicates": 12,
+    "n_obs": 67,
+    "mu_estimation_MSE": 0.0003440149032082466,
+    "scale_estimation_MSE": 0.0001255446419469109,
+    "within_window_mu_variance": 0.0003483521820543595,
+    "within_window_scale_variance": 0.00012484516303956088
+  },
+  {
+    "role": "train",
+    "condition": "block30",
+    "replicates": 12,
+    "n_obs": 67,
+    "mu_estimation_MSE": 0.0032636470287670943,
+    "scale_estimation_MSE": 0.0008377156714141263,
+    "within_window_mu_variance": 0.003211305245416239,
+    "within_window_scale_variance": 0.0007757390782570943
+  },
+  {
+    "role": "train",
+    "condition": "early",
+    "replicates": 1,
+    "n_obs": 67,
+    "mu_estimation_MSE": 0.007083208281098805,
+    "scale_estimation_MSE": 0.002232846792837631,
+    "within_window_mu_variance": null,
+    "within_window_scale_variance": null
+  },
+  {
+    "role": "train",
+    "condition": "middle",
+    "replicates": 1,
+    "n_obs": 67,
+    "mu_estimation_MSE": 0.004700649404243017,
+    "scale_estimation_MSE": 0.001031441431123362,
+    "within_window_mu_variance": null,
+    "within_window_scale_variance": null
+  },
+  {
+    "role": "train",
+    "condition": "late",
+    "replicates": 1,
+    "n_obs": 67,
+    "mu_estimation_MSE": 0.007507268366899524,
+    "scale_estimation_MSE": 0.0028290588444558834,
+    "within_window_mu_variance": null,
+    "within_window_scale_variance": null
+  },
+  {
+    "role": "validation",
+    "condition": "point30",
+    "replicates": 12,
+    "n_obs": 67,
+    "mu_estimation_MSE": 0.00034141714749098004,
+    "scale_estimation_MSE": 0.00017999502982415098,
+    "within_window_mu_variance": 0.00033992721196603713,
+    "within_window_scale_variance": 0.00018271971394230764
+  },
+  {
+    "role": "validation",
+    "condition": "block30",
+    "replicates": 12,
+    "n_obs": 67,
+    "mu_estimation_MSE": 0.00329318765365312,
+    "scale_estimation_MSE": 0.0009777657012871026,
+    "within_window_mu_variance": 0.003211907558723124,
+    "within_window_scale_variance": 0.0009106963224457792
+  },
+  {
+    "role": "validation",
+    "condition": "early",
+    "replicates": 1,
+    "n_obs": 67,
+    "mu_estimation_MSE": 0.005966631012436754,
+    "scale_estimation_MSE": 0.0019628791589208277,
+    "within_window_mu_variance": null,
+    "within_window_scale_variance": null
+  },
+  {
+    "role": "validation",
+    "condition": "middle",
+    "replicates": 1,
+    "n_obs": 67,
+    "mu_estimation_MSE": 0.0045303682317988985,
+    "scale_estimation_MSE": 0.0009939771331839188,
+    "within_window_mu_variance": null,
+    "within_window_scale_variance": null
+  },
+  {
+    "role": "validation",
+    "condition": "late",
+    "replicates": 1,
+    "n_obs": 67,
+    "mu_estimation_MSE": 0.006347360706543598,
+    "scale_estimation_MSE": 0.0018302376411991898,
+    "within_window_mu_variance": null,
+    "within_window_scale_variance": null
+  }
+]

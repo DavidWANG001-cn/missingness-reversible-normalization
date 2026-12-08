@@ -1,0 +1,22 @@
+{
+  "UTC": "2026-12-07T07:42:14.460752+00:00",
+  "url": "https://raw.githubusercontent.com/laiguokun/multivariate-time-series-data/7f402f185cc2435b5e66aed13a3b560ed142e023/traffic/traffic.txt.gz",
+  "bytes": 29310512,
+  "SHA256": "c7be5a00519d344a5ec0eabdbfec5ea0c7dd1eed5f9b1a3843a93bb88086a56d",
+  "git_blob_SHA1": "63ddb74bf7602568f36056a0b1a47aa407f0a6fe",
+  "shape_metadata": [
+    17544,
+    862
+  ],
+  "numerical_rows_parsed": 14035,
+  "test_rows_sealed": 3509,
+  "test_values_numerically_parsed": false,
+  "train_finite": true,
+  "train_nonfinite_count": 0,
+  "train_zero_values": 84338,
+  "zeros_are_observed": true,
+  "constant_train_channels": [],
+  "timestamp_column": false,
+  "time_axis": "Publisher-declared hourly row sequence, independent timestamp audit unavailable; no reindex or resampling",
+  "wall_s": 13.657630599918775
+}

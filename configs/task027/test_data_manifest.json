@@ -1,0 +1,32 @@
+{
+  "UTC": "2026-12-03T09:08:10.017119+00:00",
+  "parsed_rows": 57600,
+  "unused_tail_parsed": false,
+  "roles": [
+    "test"
+  ],
+  "columns": [
+    "date",
+    "HUFL",
+    "HULL",
+    "MUFL",
+    "MULL",
+    "LUFL",
+    "LULL",
+    "OT"
+  ],
+  "training_stats_only_rows": [
+    0,
+    34560
+  ],
+  "floor_train_q10": [
+    0.24646899104118347,
+    0.25669094920158386,
+    0.003162277629598975,
+    0.3170125484466553,
+    0.11673029512166977,
+    0.003162277629598975,
+    0.09671512991189957
+  ],
+  "private_local_assets": true
+}

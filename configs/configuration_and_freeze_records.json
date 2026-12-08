@@ -1,0 +1,372 @@
+{
+  "matched_training": {
+    "original_protocol_SHA256": "f712253c2e56b9566b62f988aca5a2a37efdacb897528bdba70b347ab1975f7d",
+    "configuration": {
+      "UTC": "2026-12-03T01:07:50.294543+00:00",
+      "datasets": [
+        "ETTh1",
+        "Weather"
+      ],
+      "seeds": [
+        2301,
+        2302,
+        2303
+      ],
+      "backbones": [
+        "DLinear",
+        "PatchTST"
+      ],
+      "methods": [
+        "M0",
+        "M1",
+        "M2",
+        "M3",
+        "M4"
+      ],
+      "L": 96,
+      "H": 96,
+      "conditions": [
+        "clean",
+        "point30",
+        "block30",
+        "early",
+        "middle",
+        "late"
+      ],
+      "mixture": "equal6cells deterministic(index+epoch+seed)%6; each window sees allcells in6epochs",
+      "mask_scope": "ALLsix conditions window-local;point and randomblock deleteexact29/96perchannel; seeds250000+modelseed+roleoffset; fixed maskbank perrole acrossmethods/backbones, noepochresampling; generated blocks8-24 until29, lasttruncate, adjacentmerge possible; early0:29,middle34:63,late67:96",
+      "LOCF": "window-local causalLOCF, trainmeanfallback atstart for ALLconditions; originaltimelineLOCF was different and not reinterpreted as this protocol",
+      "optimizer": "Adam",
+      "lr": 0.001,
+      "weight_decay": 0,
+      "max_epochs": 40,
+      "minimum_epochs": 8,
+      "patience": 6,
+      "min_delta": 1e-06,
+      "gradient_clip": 1.0,
+      "batch": {
+        "DLinear": 128,
+        "PatchTST": 64
+      },
+      "checkpoint_selection": "equal6validation-cell MSE in common training coordinates; noexplorationselection",
+      "M0_to_M3": "exploratory phase N0toN3 definitions unchanged; affineFalse, PatchinternalRevINFalse; support<2fallback0/1",
+      "M4": "n/(n+kappa) shrink observed first and second raw moments toward empirical global training standardized moments; variance=max(second-mean^2,0),sqrt(var+1e-5); n0fallback trainingmoments; affineFalse; no q10floor",
+      "kappa_candidates": [
+        0,
+        8,
+        32,
+        96
+      ],
+      "kappa_selection": "BEFORE anyfits/explorationscore, minimize average[(mu-mu_full)^2+(sd-sd_full)^2] over ALLsix frozen validationhistorycells,all3maskseeds,allwindows/channels; dataset-specific shared acrossbackbones/seeds; tie choose smallerk; nofuturetargets, not forecastvalidation-score search; all4costs retained",
+      "reliability": "first64train origins andfirst32validationorigins;12maskrepeatsper point/block,exact29missing; early/middle/late haveONEdeterministicmask, estimationvariance=null; fixedcounts67 acrossshapes; trainonlyfitregression andfeaturestandardization",
+      "R0": [
+        "n_obs"
+      ],
+      "R1": [
+        "n_obs",
+        "mu_obs",
+        "sd_obs",
+        "mu_train",
+        "sd_train"
+      ],
+      "R2_add": [
+        "longest_missing_run",
+        "trailing_missing_run",
+        "observed_time_span",
+        "coverage_q1",
+        "coverage_q2",
+        "coverage_q3",
+        "coverage_q4"
+      ],
+      "ridge": "alpha1fixed interceptunpenalized; predict squaredmuerror and squaredscaleerror separately; trainfitfeatures/targets,validationheldout; deterministicpositionsweight1, randomizedshapes12eachreported; nofutureoutcomes, no riskrouting",
+      "bootstrap": "200drawsmovingblocks8origins seed250025, paired sameorigins/seed; descriptiveCI,2%practicalnotpvalue",
+      "diagnostics": "all60checkpoints×sixcells; q0,q1 inverseactual/cleanstat; matchedmean-only/scale-only interventions,fullmu/sd OFFLINEonly; savecomponents,losses,allseeds",
+      "candidate_gate": "matchedlateorpoint/block recurring bothsources>=2/3seeds >2%oracleextra; M4lack>=2%deployablegainvsM2/M3; R2validationimprovesstats-errorMSEbothsources; mathematicalresidualspecified; candidateonly,nonoveltyclaim",
+      "fit_cap": 60,
+      "extra_hyperparameter_fits": 0,
+      "GPU_training_cap_s": 7200,
+      "CPU_diagnostic_cap_s": 3600,
+      "CPU_ridge_diagnostic_fits": 6,
+      "ETTm2": "sealednohashnodynamicaccess",
+      "stress70_90": "notrequired,omitpredeclared to prioritize matchedcore; noresultbasedselection",
+      "new_fulltext_cap": 4,
+      "forecast-selected historical phase_automatic": false
+    }
+  },
+  "forecast_selected_historical": {
+    "original_protocol_SHA256": "2b6e5ccf06a251132986d06eb22c2bd1112d778477c6744a4138b496ef135e37",
+    "configuration": {
+      "UTC": "2026-12-03T02:59:50.236236+00:00",
+      "datasets": [
+        "ETTh1",
+        "Weather"
+      ],
+      "backbones": [
+        "DLinear",
+        "PatchTST"
+      ],
+      "seeds": [
+        2301,
+        2302,
+        2303
+      ],
+      "kappa_candidates": [
+        0,
+        8,
+        32,
+        96
+      ],
+      "new_kappa": [
+        8,
+        32,
+        96
+      ],
+      "reused_kappa0": "matched-training phaseM4 checkpoint plus selected-best-validation metrics, no repeatedfit",
+      "training": "EXACTmatched-training phasesixcellmixture, windowlocalLOCF, cachedsameinput/masks/origins/targetcoordinates, sameAdam.001clip1batch128/64min8max40patience6delta1e-6; samebaseinitialhash",
+      "selection": "eachdataset/backbone meanof3seed bestvalidationMSE(equal6conditions); minimum, exacttie smallerkappa. Save immutable selection before anynewexplorationevaluation; no midexperiment score-basedstopping",
+      "exploration": "selectedkappa only; if0reusematched-training phasescores/diagnostics; unselectedpositivekappasvalidationonly, noexplorationselection",
+      "summary_metrics": [
+        "equal6MSE",
+        "equal5missingMSE",
+        "terminalMSE",
+        "cleanMSEandcost",
+        "MAE",
+        "perseed",
+        "statistic_estimationrisk",
+        "oracleextra",
+        "location_scaleinteraction",
+        "resources"
+      ],
+      "diagnostic_scope": "M2/M3reusematched-training phaseexactarrays; selectedM4onlynewforwardifpositive; completecompetitor simplificationnotassumed",
+      "primary_fit_cap": 36,
+      "competitor_fit_cap": 12,
+      "total_core_fit_cap": 48,
+      "GPU_training_total_cap_s": 10800,
+      "CPU_mechanism_cap_s": 3600,
+      "competitor_env_audit_cap_s": 3600,
+      "minimal_test_limit": "competitor CPUtests<=120s, GPUpreflight <=60s, zerooptimizerformal count; all charged separately",
+      "extra_hyperparameter_fits": 0,
+      "independent_confirmation": "ETTm2sealednodynamiclabelsorhashorscore; futureprotocolonly",
+      "data_scope": "ETTh1Weatheroldexploration, notindependentconfirmation",
+      "practical_threshold": 0.02,
+      "bootstrap": "200 paired8originblocks rng260026; dependentwindowCI descriptive",
+      "new_method": "noneautomatically; onlyifdeployablegapsremainbothsources>=2seeds andcoverageconnection andordinarycontrolinsufficiency",
+      "paper_form": "Aempiricaldefault,Bonlynecessitysupported, independentpapercontributionnotassumed",
+      "prospective phase_started": false
+    }
+  },
+  "prospective_confirmation": {
+    "original_protocol_SHA256": "e33a3d9a8491d7d193fdfbeaa75442d6b448cc0e89203fe6cacdca0bdd81eb2c",
+    "configuration": {
+      "UTC": "2026-12-03T08:58:19.941543+00:00",
+      "source": "initial data protocol official ETTm2 reserved CSV; CC BY-ND4.0 internal research only; no adapted-data redistribution",
+      "boundaries": [
+        34560,
+        46080,
+        57600
+      ],
+      "L": 96,
+      "tasks": [
+        [
+          "DLinear",
+          96
+        ],
+        [
+          "DLinear",
+          192
+        ],
+        [
+          "PatchTST",
+          96
+        ]
+      ],
+      "methods": [
+        "M0",
+        "M1",
+        "M2",
+        "M3",
+        "M4_0",
+        "M4_8",
+        "M4_32",
+        "M4_96"
+      ],
+      "seeds": [
+        2301,
+        2302,
+        2303
+      ],
+      "kappa_candidates": [
+        0,
+        8,
+        32,
+        96
+      ],
+      "conditions": [
+        "clean",
+        "point30",
+        "block30",
+        "early",
+        "middle",
+        "late"
+      ],
+      "mask": "EXACT matched-training phase masks generator;67support;seed250000+modelseed+roleoffset0/10000/20000; same history maskbank across horizons at common origins",
+      "origins": "range(start,end-H+1,stride); train start96, validation34560,test46080; train12,val/test24; all targets within role",
+      "fill": "matched-training phase window-local causalLOCF;zero=trainmeanfallback in training standardized coordinates",
+      "normalization": "reuse unmodified matched-training phase Model.statistics;M3 training q10scale;affineFalse;PatchinternalRevINFalse;M4rawmoment notM2",
+      "train": "Adam.001,clip1,min8,max40,patience6,min_delta1e-6,batchD128/P64;equal6epochrotation(index+epoch+seed)%6;same base initialization within task/seed",
+      "selection": "three-seed mean equal6 validation MSE; sharedkappa perbone/horizon; exacttie smaller; momentrisk same matched-training phase mean[(mu-mu_full)^2+(sd-sd_full)^2] over six validationcells/3seeds; freeze ALL prior to test opening",
+      "test": "one unified phase after ALLfits;M0-M3,M4kappa0,selectedM4only;unselected positive kappas excluded",
+      "H1": "PRIMARY ETTm2 DLinearH96 M2late fixedweights/fill;relativeextra>0.02 >=2of3seeds",
+      "H2": "PRIMARY selectedM4 vsM4_0 equal6 relativegain>0.02 >=2of3seeds AND meanpairedclean degradation<=0.02;selected0 fails",
+      "secondary": "DLinearH192/PatchTSTH96 sameeffectdefinitions;never rescue primary",
+      "bootstrap": "200 movingblock draws;H96block8,H192block12;seed260027;same pairedorigins;descriptive notpopulationpvalue",
+      "diagnostics": "late only M2/M3/selectedM4;fourlocation/scale paths and dual;DLinear W,b,c and Gram raw and /H;noaffineFalse formula for native CoIFNet",
+      "reliability": "first64train/32val histories;12point/block replicates,1fixedposition;matched-training phase seeds251000+rep+1000ifval;noR0R1R2fit",
+      "CoIFNet": {
+        "commit": "114c964945cbd1a1b1791ca403d08f827e3c9fe4",
+        "H96": true,
+        "H192": true,
+        "H192_basis": "native forecasting task concatenates history+prediction with independent linear output head; preliminarysource review supportsH192; pretest actual shape/backward preflight required; otherwise freeze cancellation before test",
+        "training": "same forecast-selected historical phase native model/task/loss,affineTrue,mask,zerofill,trueweekday/hour;visible-only reconstruction;Adam.001,batch64,min8max40patience6clip1;common6valMSE",
+        "fits": 6
+      },
+      "CRIB": "notexecuted license gap",
+      "fit_cap": 78,
+      "GPU_cap_s": 10800,
+      "CPU_diagnostic_cap_s": 3600,
+      "no_extra_tuning": true,
+      "test_role_dynamic_values_opened": false,
+      "failure": "illegal source/role/license stops;H1fail not confirmed,H2fail not confirmed,no replacement hypothesesornewmodules",
+      "data_opening": "after this freeze/hash verify fullbytes hash only; parse at most46080rows until alltraining+selectionfrozen; then one testphase parses prefix57600,unusedtail never parsed",
+      "subsequent reporting phase": false
+    }
+  },
+  "prospective_timing_and_choices": {
+    "all_training_and_forecast_selection_freeze_UTC": "2026-12-03T09:06:32.828870+00:00",
+    "moment_selection_freeze_UTC": "2026-12-03T09:07:25.928795+00:00",
+    "forecast_selection": [
+      {
+        "backbone": "DLinear",
+        "H": 96,
+        "chosen_kappa": 0,
+        "all_candidates": [
+          {
+            "kappa": 0,
+            "three_seed_validation_MSE": 0.14024848920112507
+          },
+          {
+            "kappa": 8,
+            "three_seed_validation_MSE": 0.1432768669968502
+          },
+          {
+            "kappa": 32,
+            "three_seed_validation_MSE": 0.14352901745525828
+          },
+          {
+            "kappa": 96,
+            "three_seed_validation_MSE": 0.142359073204373
+          }
+        ]
+      },
+      {
+        "backbone": "DLinear",
+        "H": 192,
+        "chosen_kappa": 0,
+        "all_candidates": [
+          {
+            "kappa": 0,
+            "three_seed_validation_MSE": 0.18358005754461335
+          },
+          {
+            "kappa": 8,
+            "three_seed_validation_MSE": 0.18853133509299172
+          },
+          {
+            "kappa": 32,
+            "three_seed_validation_MSE": 0.19238882811585367
+          },
+          {
+            "kappa": 96,
+            "three_seed_validation_MSE": 0.19147018903789656
+          }
+        ]
+      },
+      {
+        "backbone": "PatchTST",
+        "H": 96,
+        "chosen_kappa": 8,
+        "all_candidates": [
+          {
+            "kappa": 0,
+            "three_seed_validation_MSE": 0.14184171976961105
+          },
+          {
+            "kappa": 8,
+            "three_seed_validation_MSE": 0.1395272850400794
+          },
+          {
+            "kappa": 32,
+            "three_seed_validation_MSE": 0.14028427755860803
+          },
+          {
+            "kappa": 96,
+            "three_seed_validation_MSE": 0.1418614039231897
+          }
+        ]
+      }
+    ],
+    "moment_selection": [
+      {
+        "H": 96,
+        "chosen_kappa": 0,
+        "all_candidates": [
+          {
+            "kappa": 0,
+            "moment_risk": 0.0060474470406237345
+          },
+          {
+            "kappa": 8,
+            "moment_risk": 0.11288274120953348
+          },
+          {
+            "kappa": 32,
+            "moment_risk": 0.46891390283902484
+          },
+          {
+            "kappa": 96,
+            "moment_risk": 0.9990210698710548
+          }
+        ]
+      },
+      {
+        "H": 192,
+        "chosen_kappa": 0,
+        "all_candidates": [
+          {
+            "kappa": 0,
+            "moment_risk": 0.006038974023167599
+          },
+          {
+            "kappa": 8,
+            "moment_risk": 0.11207857355475426
+          },
+          {
+            "kappa": 32,
+            "moment_risk": 0.46570872598224217
+          },
+          {
+            "kappa": 96,
+            "moment_risk": 0.9923769003815122
+          }
+        ]
+      }
+    ],
+    "test_open_record": {
+      "UTC": "2026-12-03T09:08:08.271519+00:00",
+      "selection_SHA256": "0347825a7c8c3c82a99923e905eb779199784f688ef49e61507e904f522e0d74",
+      "test_start": 46080,
+      "test_end": 57600,
+      "single_unified_phase": true
+    }
+  }
+}

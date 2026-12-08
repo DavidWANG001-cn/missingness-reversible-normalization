@@ -1,0 +1,43 @@
+{
+  "model": "complete official CoIFNet+CoIFNetTask",
+  "commit": "114c964945cbd1a1b1791ca403d08f827e3c9fe4",
+  "source_model_unmodified": true,
+  "use_mask": true,
+  "use_RevON": true,
+  "revin_affine": true,
+  "use_feat_emb": true,
+  "hidden": 256,
+  "dropout": 0.1,
+  "use_reconstruct": true,
+  "use_head": true,
+  "loss": "native0.1forecastMAE+0.9observed-history-reconstructionMAE",
+  "hidden_history_reconstruction_supervision": false,
+  "native_task_entry_used": true,
+  "trainer_adaptation": "local paired six-cell epoch rotation identicalTask025; Adam.001,batch64,min8,max40,patience6,min_delta1e-6,clip1; external common-MSEvalidation selection; official model/task/lossunchanged, not historicalfulltrainerreproduction",
+  "calendar": [
+    {
+      "dataset": "ETTh1",
+      "path": "datasets\\task004\\ETTh1.csv",
+      "SHA256": "f18de3ad269cef59bb07b5438d79bb3042d3be49bdeecf01c1cd6d29695ee066",
+      "rows": 17420,
+      "calendar_from_actual_CSV": true
+    },
+    {
+      "dataset": "Weather",
+      "path": "datasets\\task005\\Weather.csv",
+      "SHA256": "34ee981d07313e51da2a50bb600072c8ae4a69cb4b0651f4cb93a069d7a2ba63",
+      "rows": 52696,
+      "calendar_from_actual_CSV": true
+    }
+  ],
+  "labels": "complete futureYtrain/validationlegal; reconstruction ONLY visible inputmask1, no hidden historical truth; eval internal yzero byofficialTask, external scorer usescomplete allowedY",
+  "seeds": [
+    2301,
+    2302,
+    2303
+  ],
+  "max_fits": 6,
+  "GPU_cap_s": 7200,
+  "small_test_limit_s": 120,
+  "tuning_fits": 0
+}

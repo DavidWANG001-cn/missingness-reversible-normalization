@@ -1,0 +1,11 @@
+{
+  "UTC": "2026-12-07T07:50:22.581713+00:00",
+  "protocol_sha256": "4ba5dbf17c36cd963ffb1a874517bef0d210a1ff29effe0efe30ee0e3b4e1931",
+  "source_hashes": {
+    "experiments\\task031\\core31.py": "2b3e9ac1f8b209e51a440e6dfced4c46e717d3b791bb926db6e713b28b0509b2",
+    "experiments\\task031\\prepare31.py": "dcc1a2bede66c5c8c6d8e38a59472e7e4b1b4d24622f385bb156c2d0d290f2d5",
+    "experiments\\task031\\vendor\\DLinear.py": "0893b53cb6473d6bdca7aeca514cb3ee12efa6df227c29c4469571c9711451cc",
+    "experiments\\task031\\acquire31.py": "73a45e5c2ebfa2c673c640e9eb27642722e5263b94bb6593c497462cf1a03ab2"
+  },
+  "test_numerically_opened": false
+}

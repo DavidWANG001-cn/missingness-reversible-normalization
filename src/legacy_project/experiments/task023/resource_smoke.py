@@ -1,0 +1,6 @@
+from core import *
+a=np.load(R/'data/Weather/prepared.npz');z=a['scaled'];o=a['train_origins'][:64];x=torch.tensor(np.stack([z[t-96:t] for t in o]),device='cuda');mask=torch.ones_like(x,dtype=torch.bool);torch.manual_seed(2301);model=Forecast('PatchTST',z.shape[1],'N1',a['scale_floor']).cuda();torch.cuda.reset_peak_memory_stats();sync();start=time.perf_counter()
+for i in range(3):
+ model.zero_grad(set_to_none=True);y=model(x,mask);loss=y.square().mean();loss.backward();assert torch.isfinite(y).all() and all(torch.isfinite(p.grad).all() for p in model.parameters() if p.grad is not None)
+sync();elapsed=time.perf_counter()-start;allocated=torch.cuda.max_memory_allocated();assert allocated<6*2**30;assert not model.base.revin
+save(R/'resource_smoke.json',{'passed':True,'backbone':'PatchTST reviewed historical2layer32dim','shape':list(y.shape),'parameters':sum(p.numel() for p in model.parameters()),'batch':64,'affine':False,'internal_RevIN_enabled':False,'forward_backward_no_optimizer_steps':3,'formal_fits':0,'wall_s':elapsed,'GPU_peak_allocated_MiB':allocated/2**20,'GPU_peak_reserved_MiB':torch.cuda.max_memory_reserved()/2**20});b=load(R/'budget.json');b['GPU_training_wall_s']+=elapsed;b['events'].append({'type':'GPU_preflight_no_fit','wall_s':elapsed});save(R/'budget.json',b);print('PATCHTST_SMOKE_PASS',elapsed,allocated/2**20)

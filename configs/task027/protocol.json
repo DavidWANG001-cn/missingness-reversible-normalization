@@ -1,0 +1,83 @@
+{
+  "UTC": "2026-12-03T08:58:19.941543+00:00",
+  "source": "Task013 official ETTm2 reserved CSV; CC BY-ND4.0 internal research only; no adapted-data redistribution",
+  "boundaries": [
+    34560,
+    46080,
+    57600
+  ],
+  "L": 96,
+  "tasks": [
+    [
+      "DLinear",
+      96
+    ],
+    [
+      "DLinear",
+      192
+    ],
+    [
+      "PatchTST",
+      96
+    ]
+  ],
+  "methods": [
+    "M0",
+    "M1",
+    "M2",
+    "M3",
+    "M4_0",
+    "M4_8",
+    "M4_32",
+    "M4_96"
+  ],
+  "seeds": [
+    2301,
+    2302,
+    2303
+  ],
+  "kappa_candidates": [
+    0,
+    8,
+    32,
+    96
+  ],
+  "conditions": [
+    "clean",
+    "point30",
+    "block30",
+    "early",
+    "middle",
+    "late"
+  ],
+  "mask": "EXACT Task025 masks generator;67support;seed250000+modelseed+roleoffset0/10000/20000; same history maskbank across horizons at common origins",
+  "origins": "range(start,end-H+1,stride); train start96, validation34560,test46080; train12,val/test24; all targets within role",
+  "fill": "Task025 window-local causalLOCF;zero=trainmeanfallback in training standardized coordinates",
+  "normalization": "reuse unmodified Task025 Model.statistics;M3 training q10scale;affineFalse;PatchinternalRevINFalse;M4rawmoment notM2",
+  "train": "Adam.001,clip1,min8,max40,patience6,min_delta1e-6,batchD128/P64;equal6epochrotation(index+epoch+seed)%6;same base initialization within task/seed",
+  "selection": "three-seed mean equal6 validation MSE; sharedkappa perbone/horizon; exacttie smaller; momentrisk same Task025 mean[(mu-mu_full)^2+(sd-sd_full)^2] over six validationcells/3seeds; freeze ALL prior to test opening",
+  "test": "one unified phase after ALLfits;M0-M3,M4kappa0,selectedM4only;unselected positive kappas excluded",
+  "H1": "PRIMARY ETTm2 DLinearH96 M2late fixedweights/fill;relativeextra>0.02 >=2of3seeds",
+  "H2": "PRIMARY selectedM4 vsM4_0 equal6 relativegain>0.02 >=2of3seeds AND meanpairedclean degradation<=0.02;selected0 fails",
+  "secondary": "DLinearH192/PatchTSTH96 sameeffectdefinitions;never rescue primary",
+  "bootstrap": "200 movingblock draws;H96block8,H192block12;seed260027;same pairedorigins;descriptive notpopulationpvalue",
+  "diagnostics": "late only M2/M3/selectedM4;fourlocation/scale paths and dual;DLinear W,b,c and Gram raw and /H;noaffineFalse formula for native CoIFNet",
+  "reliability": "first64train/32val histories;12point/block replicates,1fixedposition;Task025 seeds251000+rep+1000ifval;noR0R1R2fit",
+  "CoIFNet": {
+    "commit": "114c964945cbd1a1b1791ca403d08f827e3c9fe4",
+    "H96": true,
+    "H192": true,
+    "H192_basis": "native Task concatenates history+prediction with independent linear output head; preliminarysource review supportsH192; pretest actual shape/backward preflight required; otherwise freeze cancellation before test",
+    "training": "same Task026 native model/Task/loss,affineTrue,mask,zerofill,trueweekday/hour;visible-only reconstruction;Adam.001,batch64,min8max40patience6clip1;common6valMSE",
+    "fits": 6
+  },
+  "CRIB": "notexecuted license gap",
+  "fit_cap": 78,
+  "GPU_cap_s": 10800,
+  "CPU_diagnostic_cap_s": 3600,
+  "no_extra_tuning": true,
+  "test_role_dynamic_values_opened": false,
+  "failure": "illegal source/role/license stops;H1fail not confirmed,H2fail not confirmed,no replacement hypothesesornewmodules",
+  "data_opening": "after this freeze/hash verify fullbytes hash only; parse at most46080rows until alltraining+selectionfrozen; then one testphase parses prefix57600,unusedtail never parsed",
+  "Task028": false
+}

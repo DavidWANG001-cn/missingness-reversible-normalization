@@ -1,0 +1,8 @@
+{
+  "protocol_SHA256": "7b82b01d131b45785f57c0a6909b592f799400b003baf6caf4e5b00b6805a6b5",
+  "protocol_filesystem_mtime_UTC": "2026-12-03T03:17:46.667000+00:00",
+  "first_beforefit_mtime_UTC": "2026-12-03T03:17:47.742772+00:00",
+  "protocol_recorded_before_first_fit": true,
+  "minimum_validation_before_fits": true,
+  "selected_validation_rule": "equal six-cell forecastMSE, thresholds frozen, no exploration tuning"
+}

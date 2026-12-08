@@ -1,0 +1,10 @@
+{
+  "excluded_file": "src/legacy_project/experiments/task013/cosa_core.py",
+  "author_attribution": "Jeonghwan Im and Hyuk-Yoon Kwon (COSA source authors)",
+  "source_commit": "527c0feb9e997dd85af485ee027616b446e4ae77",
+  "license_source": "https://github.com/bigbases/COSA_ICLR2026/blob/527c0feb9e997dd85af485ee027616b446e4ae77/LICENSE",
+  "readme_source": "https://github.com/bigbases/COSA_ICLR2026/blob/527c0feb9e997dd85af485ee027616b446e4ae77/README.md",
+  "observed_LICENSE": "CC-BY-NC-SA-4.0",
+  "observed_readme": "MIT with commercial permission statement",
+  "decision": "Withheld pending separate derivation/license review. Do not apply own proposed MIT; no formal300-fit scientific record removed."
+}

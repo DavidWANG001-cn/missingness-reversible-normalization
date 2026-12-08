@@ -1,0 +1,21 @@
+{
+  "python": "3.13.9 (tags/v3.13.9:8183fa5, Oct 14 2025, 14:09:13) [MSC v.1944 64 bit (AMD64)]",
+  "executable": "[local environment path removed]",
+  "torch": "2.14.1+cu130",
+  "numpy": "2.5.5",
+  "CUDA_runtime": "13.0",
+  "GPU": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "total_GPU_bytes": 8546484224,
+  "actual_GPU_tensor_result": [
+    [
+      5.0,
+      14.0
+    ],
+    [
+      14.0,
+      50.0
+    ]
+  ],
+  "new_dependencies": 0,
+  "previous_env_unmodified": true
+}

@@ -1,0 +1,54 @@
+{
+  "frozen_utc": "2026-12-02T15:52:01.767773+00:00",
+  "datasets": [
+    "ETTh1",
+    "Weather"
+  ],
+  "checkpoints": 48,
+  "new_fits_default": 0,
+  "diagnostic_wall_cap_s": 5400,
+  "rates": [
+    0,
+    10,
+    20,
+    30,
+    50,
+    70,
+    90
+  ],
+  "old_reused_rates": [
+    0,
+    10,
+    30
+  ],
+  "new_rates": [
+    20,
+    50,
+    70,
+    90
+  ],
+  "patterns": [
+    "point",
+    "block"
+  ],
+  "imputers": [
+    "mean",
+    "ffill"
+  ],
+  "mask_scope": "original timeline for rate curves; exact per-channel removal count matched point/block over all finite rows; historical10/30 reused segment masks, not silently regenerated; per-window actual rates retained",
+  "new_mask_seed_rule": "240000+training_seed+rate; pervariable independent; blocks8-24 until exact target, final truncation permitted, merged blocks recorded",
+  "position_probe": "separate window-local30%,29/96positions singleblock early[0:29],middle[34:63],late[67:96], bothimputers; same counts, no timeline-rate pooling",
+  "repeated_mask_probe": "first32validation origins,12 masks/rate/pattern, no targets; n_obs fixed round((1-rate)*96), block8-24 until count; variance only within same window/channel across masks; seed240024",
+  "aggregation": "norms over96forecast steps per sample-channel; then equal variable mean withinorigin and equalorigin mean withincell; sources/seeds never treated as independent windows",
+  "bootstrap": "200 paired moving-block draws8origins, seed240024, conditional descriptive95% intervals",
+  "numerical_tolerance": {
+    "float64_identity_atol": 1e-09,
+    "float32_forward_atol": 0.0001,
+    "float32_forward_rtol": 1e-05
+  },
+  "resource_order": "original P10/P11 all48 first; pressure PatchTST thenDLinear; rates20,50,70,90; positions last; beforeeachcell stop at5200s; unrun cells explicitly omitted",
+  "shrinkage_gate": "No automatic fit; only if repeat-mask data show mean-estimation issue and N3 residual repeats bothsources>=2/3seeds >2%statistic extraMSE at same predeclared cell. If met, decide training necessity against OOD/fairness; frozen gains never count as retrained comparison.",
+  "paper_status": "V17.1 exploratory mechanism candidate, Task023B unchanged; algebra and cancellation index not novel; independent confirmation and direct competitors pending",
+  "sealed": "ETTm2 no dynamic access, no hash, no scoring",
+  "figure_authorization": "user explicitly requested Fig1theory schematic andFig2-5realresults; Figure1inProblemFormulation/othersEmpiricalandBoundary; draft assets for review, no final insertion approval inferred"
+}

@@ -1,0 +1,48 @@
+[
+  {
+    "dataset": "ETTh1",
+    "chosen_kappa": 0,
+    "all_candidates": [
+      {
+        "kappa": 0,
+        "validation_moment_risk": 0.024106775664682136
+      },
+      {
+        "kappa": 8,
+        "validation_moment_risk": 0.0687579336679644
+      },
+      {
+        "kappa": 32,
+        "validation_moment_risk": 0.2509588690267669
+      },
+      {
+        "kappa": 96,
+        "validation_moment_risk": 0.5648940751949946
+      }
+    ],
+    "no_forecast_targets_used": true
+  },
+  {
+    "dataset": "Weather",
+    "chosen_kappa": 0,
+    "all_candidates": [
+      {
+        "kappa": 0,
+        "validation_moment_risk": 0.08365896168273129
+      },
+      {
+        "kappa": 8,
+        "validation_moment_risk": 0.10730845843338305
+      },
+      {
+        "kappa": 32,
+        "validation_moment_risk": 0.23651145067479876
+      },
+      {
+        "kappa": 96,
+        "validation_moment_risk": 0.4735618697272407
+      }
+    ],
+    "no_forecast_targets_used": true
+  }
+]

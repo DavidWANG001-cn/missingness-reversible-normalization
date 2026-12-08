@@ -1,0 +1,51 @@
+{
+  "task": "Task023",
+  "created_utc": "2026-12-02T13:51:31.467493+00:00",
+  "new_sources": 0,
+  "data": [
+    "ETTh1",
+    "Weather"
+  ],
+  "sealed": "ETTm2 not opened, hashed, loaded or scored",
+  "window": 96,
+  "horizon": 96,
+  "seeds": [
+    2301,
+    2302,
+    2303
+  ],
+  "fulltext_cap": 6,
+  "fit_cap": 48,
+  "GPU_training_wall_cap_s": 14400,
+  "CPU_math_mechanism_cap_s": 5400,
+  "priority": [
+    "RevIN/RevON and math",
+    "DLinear N1/N2/N0/N3 (24 fits)",
+    "PatchTST N1/N2 (12 fits)",
+    "PatchTST N0/N3 if forecast resource check passes (12 fits)"
+  ],
+  "stage_stop": "Do not infer final harm from internal representation change; do not infer novelty from N2/N3 repair. Residual must recur on2sources and >=2seeds, relativeMSE2% descriptive threshold",
+  "frozen_math_tolerance": {
+    "float64_algebra_atol": 1e-09,
+    "finite_difference_atol": 2e-05,
+    "finite_difference_rtol": 0.0002,
+    "torch_float32_atol": 0.0001,
+    "float32_rtol": 1e-05
+  },
+  "training_definitions_pending_source_audit": true,
+  "no_Task024_automatic": true,
+  "closed": [
+    "V15 local association",
+    "V16 benchmark paper route",
+    "residual correction",
+    "risk routing",
+    "generic missingness feature concatenation"
+  ],
+  "paper_scope": "parallel evidence-grounded English draft, Method/Results/Abstract/Conclusion unsupported parts TODO; no publication promises",
+  "targets_only": {
+    "decision": "2026-12-05",
+    "core_experiments": "2026-12-12",
+    "English_draft": "2026-12-16",
+    "submission_readiness": "2026-12-20"
+  }
+}

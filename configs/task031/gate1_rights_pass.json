@@ -1,0 +1,7 @@
+{
+  "UTC": "2026-12-07T07:42:00.841873+00:00",
+  "decision": "PASS_LIMITED_LOCAL_RESEARCH",
+  "audit_SHA256": "b0da990e994c891667560b9383a5a83fe80c2abe61fc9efe988a079a166511b4",
+  "raw_or_derived_public_redistribution_authorized": false,
+  "dataset_values_downloaded_before_decision": false
+}

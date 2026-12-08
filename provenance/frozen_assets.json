@@ -1,0 +1,1290 @@
+{
+  "source": "V19.0 archive candidate / Submission-003-PRE audit",
+  "files": [
+    {
+      "file": "configs/configuration_and_freeze_records.json",
+      "original_file": "configs/configuration_and_freeze_records.json",
+      "sha256": "3b12faf8e598a6de64333d7df5f514cfd5fd5af60710af7bf518dbe5c1e22062",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "configs/data_source_hashes.json",
+      "original_file": "configs/data_source_hashes.json",
+      "sha256": "49f68caf9a1d8ffbca06137ceef6a12ef0ad68a439954578b0948b269df44cc0",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "configs/observed_environment_versions.json",
+      "original_file": "configs/observed_environment_versions.json",
+      "sha256": "c5fee456ce9276d1fc8a7e6a7bccbbd4c7d4cf5eb7396c088c71129851ba48f7",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "configs/prospective/all_training_and_selection_frozen.json",
+      "original_file": "configs/prospective/all_training_and_selection_frozen.json",
+      "sha256": "0347825a7c8c3c82a99923e905eb779199784f688ef49e61507e904f522e0d74",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "configs/prospective/hypotheses.json",
+      "original_file": "configs/prospective/hypotheses.json",
+      "sha256": "651e70a5b81085eaaf64964e08a9511cba0d0d38f0d8abe7d3c54ac5d7f1398b",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "configs/prospective/moment_selection_frozen.json",
+      "original_file": "configs/prospective/moment_selection_frozen.json",
+      "sha256": "9173cc557674cf1fc1d61e9227ff2a5db9e433472cca2399e5164bfa2b5e9644",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "configs/prospective/test_opened.json",
+      "original_file": "configs/prospective/test_opened.json",
+      "sha256": "82b29d84235d75d1231c046fedc0a99f131672d0f29345560fed028150545a8c",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "configs/task023/data_manifest.json",
+      "original_file": "configs/task023/data_manifest.json",
+      "sha256": "3aba0c2825b28783ed4e82c2612019a4086d4e5436717dc3e1ce74ea721fd1c0",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "configs/task023/entry_protocol.json",
+      "original_file": "configs/task023/entry_protocol.json",
+      "sha256": "875be3e8900d9b5dce9d6a86c2bd797b50371b68f8bbb662d05306da045adf1c",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "configs/task023/environment_validation.json",
+      "original_file": "configs/task023/environment_validation.json",
+      "sha256": "37b4a601423af16eaa4dba8123c78ab263928233eb3dfb714605fa105f963c32",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "configs/task023/training_complete.json",
+      "original_file": "configs/task023/training_complete.json",
+      "sha256": "1a826d7a6feca98461fe1b462ad023b8b59b96a0919603e0efd13c7bc5897a59",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "configs/task023/training_protocol_frozen.json",
+      "original_file": "configs/task023/training_protocol_frozen.json",
+      "sha256": "36995d47339bd709df134ed32a0dc3cabd0adc4fd898a0b3cd731ec54c80f155",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "configs/task024/protocol.json",
+      "original_file": "configs/task024/protocol.json",
+      "sha256": "21c9c35c2d07a87602aa8a041076b12ce3507e0deb55bd68dc829a6a8f423e95",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "configs/task025/kappa_selection.json",
+      "original_file": "configs/task025/kappa_selection.json",
+      "sha256": "f3f5c7fb44f38df7477c7b1845f2ef7e6dc1a2ce4b6875e13d74819a73536650",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "configs/task025/protocol.json",
+      "original_file": "configs/task025/protocol.json",
+      "sha256": "f712253c2e56b9566b62f988aca5a2a37efdacb897528bdba70b347ab1975f7d",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "configs/task025/training_complete.json",
+      "original_file": "configs/task025/training_complete.json",
+      "sha256": "07b66cbb5338780223bdc86899fd117fe1f5b6ec736b5319cd331769ce6b3c84",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "configs/task026/protocol.json",
+      "original_file": "configs/task026/protocol.json",
+      "sha256": "2b6e5ccf06a251132986d06eb22c2bd1112d778477c6744a4138b496ef135e37",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "configs/task026/selection_frozen.json",
+      "original_file": "configs/task026/selection_frozen.json",
+      "sha256": "4988e2e412c76c3956babee21c25823660573ba0a7e2dd513252bd7bc13e5655",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "configs/task026/training_complete.json",
+      "original_file": "configs/task026/training_complete.json",
+      "sha256": "3d93c126c1c329f4fba37e6865b5f27343f7e418c4cb85e0b5c4a83ffac63f16",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "configs/task027/all_training_and_selection_frozen.json",
+      "original_file": "configs/task027/all_training_and_selection_frozen.json",
+      "sha256": "0347825a7c8c3c82a99923e905eb779199784f688ef49e61507e904f522e0d74",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "configs/task027/hypotheses.json",
+      "original_file": "configs/task027/hypotheses.json",
+      "sha256": "651e70a5b81085eaaf64964e08a9511cba0d0d38f0d8abe7d3c54ac5d7f1398b",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "configs/task027/moment_selection_frozen.json",
+      "original_file": "configs/task027/moment_selection_frozen.json",
+      "sha256": "9173cc557674cf1fc1d61e9227ff2a5db9e433472cca2399e5164bfa2b5e9644",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "configs/task027/protocol.json",
+      "original_file": "configs/task027/protocol.json",
+      "sha256": "e33a3d9a8491d7d193fdfbeaa75442d6b448cc0e89203fe6cacdca0bdd81eb2c",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "configs/task027/test_data_manifest.json",
+      "original_file": "configs/task027/test_data_manifest.json",
+      "sha256": "a7375664b8526cee34df790711b533b85a0ea6a1517014ed35bec793681f2540",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "configs/task027/test_opened.json",
+      "original_file": "configs/task027/test_opened.json",
+      "sha256": "82b29d84235d75d1231c046fedc0a99f131672d0f29345560fed028150545a8c",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "configs/task027/train_validation_manifest.json",
+      "original_file": "configs/task027/train_validation_manifest.json",
+      "sha256": "a953392327d121684dffbd674551ccc04197547876b2cd99f659986d8e07800d",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "configs/task031/all_training_and_selection_frozen.json",
+      "original_file": "configs/task031/all_training_and_selection_frozen.json",
+      "sha256": "49798eb68ac84b58d0fdbdd442f98f62afb6e09aef6311d27d4d9b2669b5be30",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "configs/task031/data_access_manifest.json",
+      "original_file": "configs/task031/data_access_manifest.json",
+      "sha256": "ecdafaffd076b93918a062f327aa1f428f6a1bcde30e227e40f4d0174c4bc54e",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "configs/task031/environment.json",
+      "original_file": "configs/task031/environment.json",
+      "sha256": "c59534ae5b349280dc52e0ae7926720637b69e04a2fe169ed7c2ba6bd393539c",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "configs/task031/final_validation.json",
+      "original_file": "configs/task031/final_validation.json",
+      "sha256": "233b49f141e02a14bef6caf22e284d070d9b208e4e973e6ec8f2c85edc8ccde4",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "configs/task031/gate1_rights_pass.json",
+      "original_file": "configs/task031/gate1_rights_pass.json",
+      "sha256": "a51e5d3e4d6dd6c0a1018925c53653b3d2e24d5134c75c747be512b2add59a5e",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "configs/task031/protocol_initial_freeze.json",
+      "original_file": "configs/task031/protocol_initial_freeze.json",
+      "sha256": "8c28947d821bd48e80581046585056827578f1cea8d4c76db5417038f1602c21",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "configs/task031/reliability_summary.json",
+      "original_file": "configs/task031/reliability_summary.json",
+      "sha256": "ff781ae7bfe3961d5c6cf1c2d43b2d9c7cd50c73b20b8f730cf6072172ec572c",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "configs/task031/selection_frozen.json",
+      "original_file": "configs/task031/selection_frozen.json",
+      "sha256": "3c2c8d9a06c8796a83a4676ec9ef0b902ed491b413d6d49aa1a8d3e36b939762",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "configs/task031/sources/lstnet_traffic_directory.json",
+      "original_file": "configs/task031/sources/lstnet_traffic_directory.json",
+      "sha256": "9c736f9a90f61255ef9e6bcd9c87ffa0b959398cc5b9f4f45504509ab6e27c9d",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "configs/task031/test_complete.json",
+      "original_file": "configs/task031/test_complete.json",
+      "sha256": "da36bc03e670989aed59d992d8cd31e170b2a7560fad58c51631ab702b86d4c5",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "configs/task031/test_mask_manifest.json",
+      "original_file": "configs/task031/test_mask_manifest.json",
+      "sha256": "ae45f7b9199e7458e27317bd78bad09da22be09861cc8e5a27bbf89f632e639c",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "configs/task031/test_opened.json",
+      "original_file": "configs/task031/test_opened.json",
+      "sha256": "145d91aa92159b0bff8ebfd24e0d0a2e9191ce99a94e88d9e2d74637f8472446",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "configs/task031/train_validation_mask_manifest.json",
+      "original_file": "configs/task031/train_validation_mask_manifest.json",
+      "sha256": "6406218cfb231c94571e5a0673dbba8ef44bc86b3a8a83ad7ede55c90de698ee",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "configs/task031/training_entry_freeze.json",
+      "original_file": "configs/task031/training_entry_freeze.json",
+      "sha256": "36596d36d2c0618ff4a0f439bf03da5b8362ad9dcf5db87938baa9c1c4d4de88",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "configs/third_party_model_snapshots.json",
+      "original_file": "configs/third_party_model_snapshots.json",
+      "sha256": "52ea314d5988b78784ab35bbfb3bc5e419ee680b49519f48c7be430d46d0d12f",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "configs/upstream_task013_protocol.json",
+      "original_file": "configs/upstream_task013_protocol.json",
+      "sha256": "1163fa78683d741e2143ab6e856256ea211239be9541f0952afec27a0c10e71e",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "LICENSES/ETT_CC_BY_ND_4_0.txt",
+      "original_file": "licenses/ETT_CC_BY_ND_4_0.txt",
+      "sha256": "83cbb5c31415b1d0ee1d20d35dae3fda3a045b85fae9364cc57facc9cd6e0946",
+      "original_category": "THIRD_PARTY_CONDITIONAL"
+    },
+    {
+      "file": "LICENSES/RevIN_MIT_License.txt",
+      "original_file": "licenses/RevIN_MIT_License.txt",
+      "sha256": "ab055115ab4a3cba0df7453084ea890754fafef47371c040fcc5be04643349d6",
+      "original_category": "THIRD_PARTY_CONDITIONAL"
+    },
+    {
+      "file": "plotting/common30.py",
+      "original_file": "plotting/common30.py",
+      "sha256": "c0727f5cf7388be78e6e0305c4c0ff8f81e5e3ea9f03c66858bf63a1f4c35be5",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "plotting/figures30.py",
+      "original_file": "plotting/figures30.py",
+      "sha256": "89e7b0da5c8d9eebb0028b9f4d1bcdbee24cd3bd94af45812a5166c452d3ea7a",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "plotting_inputs/figure1_normalization_paths.csv",
+      "original_file": "plotting_inputs/figure1_normalization_paths.csv",
+      "sha256": "f9c3863774e56aafb0af23ab81b1e459e10bf7f5bebc876ef810b684ab8f1bd1",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "plotting_inputs/figure2_error_cancellation.csv",
+      "original_file": "plotting_inputs/figure2_error_cancellation.csv",
+      "sha256": "69f2f43ba5e2cee8199cd9743d051846182e654f0e795ff73b3cd0d463bd0b46",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "plotting_inputs/figure3_matched_forecasts.csv",
+      "original_file": "plotting_inputs/figure3_matched_forecasts.csv",
+      "sha256": "c7946f7553c70a8c361c3f1f099b91cb7fb16be659ee16624d9a60bcc4fd416f",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "plotting_inputs/figure4_statistic_reliability.csv",
+      "original_file": "plotting_inputs/figure4_statistic_reliability.csv",
+      "sha256": "a1cb538d28e7e1cb36ca6a5f6a25356af4cca9d904b1a100c869956827d2c6a0",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "plotting_inputs/figure5_objective_selection.csv",
+      "original_file": "plotting_inputs/figure5_objective_selection.csv",
+      "sha256": "cb2758b801bc795ed8fcfa5a19de7b9bfb51113fb5cb4a0abe8648e893a67921",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "plotting_inputs/figure6_independent_confirmation.csv",
+      "original_file": "plotting_inputs/figure6_independent_confirmation.csv",
+      "sha256": "a72cffe8d8699aec73eaa78acb81e966a9e3e33a709accd96b1476bc8324a94d",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "plotting_inputs/supplementary_pressure.csv",
+      "original_file": "plotting_inputs/supplementary_pressure.csv",
+      "sha256": "58953dc0212caf2a2c81865953bb994054a9cbe0f87377cecc4ea3703ce93ca0",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "requirements-plotting.txt",
+      "original_file": "requirements-plotting.txt",
+      "sha256": "0c010fc571defd624c8daaf75e43a30d9cd4d73d91bffc905f50b6d09c1282e0",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "results/figure_captions.md",
+      "original_file": "results/figure_captions.md",
+      "sha256": "927c87bba2cfadb3228de72d9ce022e289c171ae855695ff0d7608da76b2e032",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "results/formal_fit_records_228.json",
+      "original_file": "results/formal_fit_records_228.json",
+      "sha256": "400e864528230368858ff3be1a3d02a62e59dad9a525a9b44415302d55d5d988",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "results/frozen_figures/figure1_normalization_paths.pdf",
+      "original_file": "results/frozen_figures/figure1_normalization_paths.pdf",
+      "sha256": "47d7d69316bb9cc76d70887efd38a863a10a24b310d492071fdaf25e2178a6f9",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "results/frozen_figures/figure1_normalization_paths.svg",
+      "original_file": "results/frozen_figures/figure1_normalization_paths.svg",
+      "sha256": "262f37482e6bf299126833c14317c42f2447022c225e29cf8223b3d79b82299e",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "results/frozen_figures/figure2_error_cancellation.pdf",
+      "original_file": "results/frozen_figures/figure2_error_cancellation.pdf",
+      "sha256": "437c0128fa5fe9cc063b0577225c7f945bf49dcbebbe900c7428b81f8244207f",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "results/frozen_figures/figure2_error_cancellation.svg",
+      "original_file": "results/frozen_figures/figure2_error_cancellation.svg",
+      "sha256": "c1f0e68d8a439785bc9593d5bc2e4e731cea8b33e72749bc2336d31548c971d6",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "results/frozen_figures/figure3_matched_forecasts.pdf",
+      "original_file": "results/frozen_figures/figure3_matched_forecasts.pdf",
+      "sha256": "5aec9aaf69ae944679764571065f3ab0d0e5aaa486664625d90872999386d44e",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "results/frozen_figures/figure3_matched_forecasts.svg",
+      "original_file": "results/frozen_figures/figure3_matched_forecasts.svg",
+      "sha256": "46e67b394e314a009e7a0f9d9da15fffa765a09c5784cd840b30a5ec92b9d314",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "results/frozen_figures/figure4_statistic_reliability.pdf",
+      "original_file": "results/frozen_figures/figure4_statistic_reliability.pdf",
+      "sha256": "8679d67a2c37f1e30a50c2e572ae28973ee7f3c3b7d23ae62af4ec5a9dbb66ec",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "results/frozen_figures/figure4_statistic_reliability.svg",
+      "original_file": "results/frozen_figures/figure4_statistic_reliability.svg",
+      "sha256": "c31ab8b41947812a06376d61a5b99a29bfe441291beabaee269ec99fd68f9b72",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "results/frozen_figures/figure5_objective_selection.pdf",
+      "original_file": "results/frozen_figures/figure5_objective_selection.pdf",
+      "sha256": "a01a281c78817b14ad7bf002ff3454541487b30d611774d9aeb6e96154d617b1",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "results/frozen_figures/figure5_objective_selection.svg",
+      "original_file": "results/frozen_figures/figure5_objective_selection.svg",
+      "sha256": "d061eb5f48f987b3a756d7ac57b0e5a92f0c93a421abd20952c7a4fd80aa9ce0",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "results/frozen_figures/figure6_independent_confirmation.pdf",
+      "original_file": "results/frozen_figures/figure6_independent_confirmation.pdf",
+      "sha256": "eee7f9b2fb68f56eb696cf5820a5a175f50e3635114ef4287e8fb8cac390339a",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "results/frozen_figures/figure6_independent_confirmation.svg",
+      "original_file": "results/frozen_figures/figure6_independent_confirmation.svg",
+      "sha256": "fcde3227bf495c4376c2aa03e82ed183d9ff49d51033e0726054a39babea0460",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "results/frozen_figures/supplementary_pressure.pdf",
+      "original_file": "results/frozen_figures/supplementary_pressure.pdf",
+      "sha256": "648cf5de8d96885656e2d0f5f6bcb8b94972176bcb7d79c6e8731fb2f05b59aa",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "results/frozen_figures/supplementary_pressure.svg",
+      "original_file": "results/frozen_figures/supplementary_pressure.svg",
+      "sha256": "0e9368b6b41ec35bec9ee03ca3b92e920d77b87d9016bd068ba6944842fd0a18",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "results/historical/task023/aggregate_rows.json",
+      "original_file": "results/historical/task023/aggregate_rows.json",
+      "sha256": "c2e6b055520346e4595ae4f3f4e9b20edf745715aef54af9aa1f20a94516eb4f",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "results/historical/task023/decomposition_rows.json",
+      "original_file": "results/historical/task023/decomposition_rows.json",
+      "sha256": "531b09d13256149377e1104522f68f37e63340d11aa812af408f1f0768b22f0f",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "results/historical/task023/forecast_rows.json",
+      "original_file": "results/historical/task023/forecast_rows.json",
+      "sha256": "ff4c3a657660ef04ea6b28679c8846790e68e57d838047f7e5bb9423a9142ee9",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "results/historical/task024/rows.json",
+      "original_file": "results/historical/task024/rows.json",
+      "sha256": "04a184702315db99c405315141b9fd5f460e9a22190cd6cb84807dab23f978d0",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "results/historical/task024/stability_rows.json",
+      "original_file": "results/historical/task024/stability_rows.json",
+      "sha256": "02f23769b3c1c5ec52a43e268d8e77b304a53d560a108636d8e97f2ed9ae68af",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "results/historical/task024/structure_rows.json",
+      "original_file": "results/historical/task024/structure_rows.json",
+      "sha256": "d50595963c6be9d8b9b59ee6034ddb260667efb85fa2ff1a73f00c2359697758",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "results/historical/task025/kappa_selection.json",
+      "original_file": "results/historical/task025/kappa_selection.json",
+      "sha256": "f3f5c7fb44f38df7477c7b1845f2ef7e6dc1a2ce4b6875e13d74819a73536650",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "results/historical/task025/paired_comparisons.json",
+      "original_file": "results/historical/task025/paired_comparisons.json",
+      "sha256": "005b337835c4d88e5f1f4ef6f486ff323dda3d3b52130989b2768b386befe7fd",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "results/historical/task025/reliability_records.json",
+      "original_file": "results/historical/task025/reliability_records.json",
+      "sha256": "1770c9594886be5c04c47970890768f7e57c406b8734589992d1364469402c67",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "results/historical/task025/reliability_summary.json",
+      "original_file": "results/historical/task025/reliability_summary.json",
+      "sha256": "cc260bbbd10880a7b4a1b45c3f5436b123abd3e871a09ac7a0650a141e207481",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "results/historical/task026/paired_comparisons.json",
+      "original_file": "results/historical/task026/paired_comparisons.json",
+      "sha256": "f41db1b3c265565b33425dadc3da208e55a58834c679cf12ea7666c7de175c83",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "results/historical/task026/selection_frozen.json",
+      "original_file": "results/historical/task026/selection_frozen.json",
+      "sha256": "4988e2e412c76c3956babee21c25823660573ba0a7e2dd513252bd7bc13e5655",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "results/historical/task026/validation_candidates.json",
+      "original_file": "results/historical/task026/validation_candidates.json",
+      "sha256": "abae638d30f3ac9e569fb0fe2008a06560b66bac74db077b5a9c42b2454bb3be",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "results/historical_forecast_selected_all72_metrics.csv",
+      "original_file": "results/historical_forecast_selected_all72_metrics.csv",
+      "sha256": "88cb420969df51de2acde0847693e95af1226306ef6ef3e406aae7a94c7cfed8",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "results/historical_matched_all360_metrics.csv",
+      "original_file": "results/historical_matched_all360_metrics.csv",
+      "sha256": "c7946f7553c70a8c361c3f1f099b91cb7fb16be659ee16624d9a60bcc4fd416f",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "results/historical_native_CoIFNet_all36_metrics.csv",
+      "original_file": "results/historical_native_CoIFNet_all36_metrics.csv",
+      "sha256": "7a95ea8436a6b10c2d5fcfadb5d54234496b14226aeda6dd0d3edb68aec94e92",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "results/manuscript_tables.json",
+      "original_file": "results/manuscript_tables.json",
+      "sha256": "3c6e42fd72af20992dfeec9a0fcc5c6a8f67a51a62ac25e4e26405a076cce382",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "results/mathematical_equations.json",
+      "original_file": "results/mathematical_equations.json",
+      "sha256": "c8f5ad417a2bbc79e91ad3973708fdcb5f1a9ae975421c8bdc55c058ccf3ad8e",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "results/prospective/mechanism_results.json",
+      "original_file": "results/prospective/mechanism_results.json",
+      "sha256": "85ccffd837a2aa67be0ac31d7878df1b60699ae13129261ef528de7fd0dacc11",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "results/prospective/reliability_summary.json",
+      "original_file": "results/prospective/reliability_summary.json",
+      "sha256": "848008e867b7b3da8a5708d736f77f6398fbaeea05659951779dff0be7202265",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "results/prospective/seed_effects.json",
+      "original_file": "results/prospective/seed_effects.json",
+      "sha256": "d108b27ba174238f741b81d840be0a16762eb7084524f894a8f95235e30b4f18",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "results/prospective/test_results.json",
+      "original_file": "results/prospective/test_results.json",
+      "sha256": "b01f29c0ed78c113e4ffff9570ba104ca80d236dfe8f6e7ebc0b09a38164a36a",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "results/prospective_all324_metrics.csv",
+      "original_file": "results/prospective_all324_metrics.csv",
+      "sha256": "bf8730813ca7b16adf31782c47af60436ef8b59aadfd614938fd3e3360502c46",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "results/prospective_seed_effects.csv",
+      "original_file": "results/prospective_seed_effects.csv",
+      "sha256": "a72cffe8d8699aec73eaa78acb81e966a9e3e33a709accd96b1476bc8324a94d",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "results/task031/task031_all_deployable_metrics.csv",
+      "original_file": "results/task031/task031_all_deployable_metrics.csv",
+      "sha256": "0208828cc3bb6833814271b6330a89028c5536fcdfcd35d33ebdeb651048d831",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "results/task031/task031_all_mechanism_metrics.csv",
+      "original_file": "results/task031/task031_all_mechanism_metrics.csv",
+      "sha256": "b77394e55810bde8e8f7850a091468426fb6de42f74673a616b25b71a7b983a3",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "results/task031/task031_cross_domain_analysis.md",
+      "original_file": "results/task031/task031_cross_domain_analysis.md",
+      "sha256": "31f7fa8745d9915f1523bd2ee044a0a3aca99912ec430b3a6b8927704dd760a7",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "results/task031/task031_data_rights_audit.md",
+      "original_file": "results/task031/task031_data_rights_audit.md",
+      "sha256": "b0da990e994c891667560b9383a5a83fe80c2abe61fc9efe988a079a166511b4",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "results/task031/task031_deployable_seed_summary.csv",
+      "original_file": "results/task031/task031_deployable_seed_summary.csv",
+      "sha256": "af5ce5f63323679ffb6c9e783b3106660aa97c429a7362a51332ca29d5666aeb",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "results/task031/task031_deployable_selection_analysis.md",
+      "original_file": "results/task031/task031_deployable_selection_analysis.md",
+      "sha256": "cd5124f0fef0b68bc74f9c7233f1d48509f2a74ad4ab39d152dc7eff34d2c070",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "results/task031/task031_execution_report.md",
+      "original_file": "results/task031/task031_execution_report.md",
+      "sha256": "4b603c6bd4c12e9fb8ed9510fd1a532149ed6124dff3cd583c6ccf9184406cc8",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "results/task031/task031_experiment_matrix.csv",
+      "original_file": "results/task031/task031_experiment_matrix.csv",
+      "sha256": "a22d1f7f3678a543f57eb589a761acada80aadd67250d6ccfc363de7f05ceb98",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "results/task031/task031_final_go_nogo.md",
+      "original_file": "results/task031/task031_final_go_nogo.md",
+      "sha256": "35491b2c3fbb102cd21c6fd8555f8ba1eae0f287148b4e8e95a6a9e9fe25d42b",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "results/task031/task031_frozen_vs_matched.csv",
+      "original_file": "results/task031/task031_frozen_vs_matched.csv",
+      "sha256": "6ae659cf1045af89c3a767be5774fa9cf6ca10d92ccb3f06569ebec387367967",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "results/task031/task031_gradient_analysis.md",
+      "original_file": "results/task031/task031_gradient_analysis.md",
+      "sha256": "444279bdbe0f9dc564902871099c5d5e5e516a8a978bc4114f8fca68bd98059b",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "results/task031/task031_preregistration.md",
+      "original_file": "results/task031/task031_preregistration.md",
+      "sha256": "d013dfc0d5927e8db7766c59983f4caa08761e1c0dc1371d47d13b99cb9152b2",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "results/task031/task031_protocol.json",
+      "original_file": "results/task031/task031_protocol.json",
+      "sha256": "4ba5dbf17c36cd963ffb1a874517bef0d210a1ff29effe0efe30ee0e3b4e1931",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "results/task031/task031_resource_usage.md",
+      "original_file": "results/task031/task031_resource_usage.md",
+      "sha256": "e5aef983067489294b4f1b8b9e89fd0871042ae921e3dbba3c89e97190d35a2c",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "results/task031/task031_scientific_contribution_assessment.md",
+      "original_file": "results/task031/task031_scientific_contribution_assessment.md",
+      "sha256": "4566b95456a6f798dc8f50e266501654bbb7220b5a72e7145cdaff4b8fc4d541",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "results/task031/task031_training_ledger.csv",
+      "original_file": "results/task031/task031_training_ledger.csv",
+      "sha256": "9c89e18093e1ace7a1f7e7844c487beeefc63a31b36d28c54865410b0da1f9dd",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "results/training_ledger_228.csv",
+      "original_file": "results/training_ledger_228.csv",
+      "sha256": "3fa214af0fabd763857cc9231b11f530abdad145bc363a684bd70fef873e3ecc",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "results/training_ledger_300.csv",
+      "original_file": "results/training_ledger_300.csv",
+      "sha256": "c6744120e79e3d3992e6aa6c7432cc455312effd64abd732781153a90f43a1b6",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "results/v19_scalar_inputs/historical_deployable_cells_v19.csv",
+      "original_file": "results/v19_scalar_inputs/historical_deployable_cells_v19.csv",
+      "sha256": "ec43a07ddec125cd3e170aa2e61d30505701b285cd47c769d035c75ac32d1e2d",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "results/v19_scalar_inputs/historical_deployable_summary_v19.json",
+      "original_file": "results/v19_scalar_inputs/historical_deployable_summary_v19.json",
+      "sha256": "1169637e1266a2fbad8722fc7bdee075be4d0635796a533b741b6a7bf522ca8e",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "results/v19_scalar_inputs/task031_all_deployable_metrics.csv",
+      "original_file": "results/v19_scalar_inputs/task031_all_deployable_metrics.csv",
+      "sha256": "0208828cc3bb6833814271b6330a89028c5536fcdfcd35d33ebdeb651048d831",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "results/v19_scalar_inputs/task031_all_mechanism_metrics.csv",
+      "original_file": "results/v19_scalar_inputs/task031_all_mechanism_metrics.csv",
+      "sha256": "b77394e55810bde8e8f7850a091468426fb6de42f74673a616b25b71a7b983a3",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "results/v19_scalar_inputs/task031_deployable_seed_summary.csv",
+      "original_file": "results/v19_scalar_inputs/task031_deployable_seed_summary.csv",
+      "sha256": "af5ce5f63323679ffb6c9e783b3106660aa97c429a7362a51332ca29d5666aeb",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "results/v19_scalar_inputs/task031_experiment_matrix.csv",
+      "original_file": "results/v19_scalar_inputs/task031_experiment_matrix.csv",
+      "sha256": "a22d1f7f3678a543f57eb589a761acada80aadd67250d6ccfc363de7f05ceb98",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "results/v19_scalar_inputs/task031_frozen_vs_matched.csv",
+      "original_file": "results/v19_scalar_inputs/task031_frozen_vs_matched.csv",
+      "sha256": "6ae659cf1045af89c3a767be5774fa9cf6ca10d92ccb3f06569ebec387367967",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "results/v19_scalar_inputs/task031_protocol.json",
+      "original_file": "results/v19_scalar_inputs/task031_protocol.json",
+      "sha256": "4ba5dbf17c36cd963ffb1a874517bef0d210a1ff29effe0efe30ee0e3b4e1931",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "results/v19_scalar_inputs/task031_training_ledger.csv",
+      "original_file": "results/v19_scalar_inputs/task031_training_ledger.csv",
+      "sha256": "9c89e18093e1ace7a1f7e7844c487beeefc63a31b36d28c54865410b0da1f9dd",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "results/v19_scalar_inputs/traffic_reliability_summary.json",
+      "original_file": "results/v19_scalar_inputs/traffic_reliability_summary.json",
+      "sha256": "ff781ae7bfe3961d5c6cf1c2d43b2d9c7cd50c73b20b8f730cf6072172ec572c",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "SOURCE_MANIFEST.json",
+      "original_file": "SOURCE_MANIFEST.json",
+      "sha256": "31cfc24629fda840965bd61f8312e91257e7953a356291701a3f549adb7b229d",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "src/legacy_project/experiments/task005/vendor/dlinear/data_provider/data_loader.py",
+      "original_file": "src/legacy_project/experiments/task005/vendor/dlinear/data_provider/data_loader.py",
+      "sha256": "5ad8b4c7ef1c0b4ffa4446d0070a1d23d1f0bf2918dde3b5ae57f5fc91be6523",
+      "original_category": "THIRD_PARTY_CONDITIONAL"
+    },
+    {
+      "file": "src/legacy_project/experiments/task005/vendor/dlinear/LICENSE",
+      "original_file": "src/legacy_project/experiments/task005/vendor/dlinear/LICENSE",
+      "sha256": "195440db73029b048f34f3a8509add1611d6608e1edafb766eb398a65300f7a2",
+      "original_category": "THIRD_PARTY_CONDITIONAL"
+    },
+    {
+      "file": "src/legacy_project/experiments/task005/vendor/dlinear/models/DLinear.py",
+      "original_file": "src/legacy_project/experiments/task005/vendor/dlinear/models/DLinear.py",
+      "sha256": "0893b53cb6473d6bdca7aeca514cb3ee12efa6df227c29c4469571c9711451cc",
+      "original_category": "THIRD_PARTY_CONDITIONAL"
+    },
+    {
+      "file": "src/legacy_project/experiments/task005/vendor/patchtst/layers/PatchTST_backbone.py",
+      "original_file": "src/legacy_project/experiments/task005/vendor/patchtst/layers/PatchTST_backbone.py",
+      "sha256": "df67173153787c2356bdfb6491159cd754332ef7382986efe879e1fbea8ebf26",
+      "original_category": "THIRD_PARTY_CONDITIONAL"
+    },
+    {
+      "file": "src/legacy_project/experiments/task005/vendor/patchtst/layers/PatchTST_layers.py",
+      "original_file": "src/legacy_project/experiments/task005/vendor/patchtst/layers/PatchTST_layers.py",
+      "sha256": "21c06c70a90c60ee2a269b5c600c702834dea22cdfd72915e6b0f8b4a28db3f6",
+      "original_category": "THIRD_PARTY_CONDITIONAL"
+    },
+    {
+      "file": "src/legacy_project/experiments/task005/vendor/patchtst/layers/RevIN.py",
+      "original_file": "src/legacy_project/experiments/task005/vendor/patchtst/layers/RevIN.py",
+      "sha256": "e64c0ccded9228b347134e7368420d3fb10f70c75145b5ff2d8bdd8c3af59df6",
+      "original_category": "THIRD_PARTY_CONDITIONAL"
+    },
+    {
+      "file": "src/legacy_project/experiments/task005/vendor/patchtst/LICENSE",
+      "original_file": "src/legacy_project/experiments/task005/vendor/patchtst/LICENSE",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "original_category": "THIRD_PARTY_CONDITIONAL"
+    },
+    {
+      "file": "src/legacy_project/experiments/task007/task005_models_source_readonly_copy.py",
+      "original_file": "src/legacy_project/experiments/task007/task005_models_source_readonly_copy.py",
+      "sha256": "b4feef303e4f1d2e4722b9813fd9e639d84771dc472de9fded12f6b4bc0385d8",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "src/legacy_project/experiments/task013/analyze.py",
+      "original_file": "src/legacy_project/experiments/task013/analyze.py",
+      "sha256": "684ac444b571fbba1edc6bbae82948a91d6f3996d7c64065d919c13fc1ee0583",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "src/legacy_project/experiments/task013/competition_sources.py",
+      "original_file": "src/legacy_project/experiments/task013/competition_sources.py",
+      "sha256": "3cd7447f86f0964e71e7acfd14c7e8197c8922479cb68cb9d246719667ac9809",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "src/legacy_project/experiments/task013/engine.py",
+      "original_file": "src/legacy_project/experiments/task013/engine.py",
+      "sha256": "fef1c09c24c786b46a50b0e962e0f9ecdf94d7965d80d66f4511d908400ff19b",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "src/legacy_project/experiments/task013/finalize.py",
+      "original_file": "src/legacy_project/experiments/task013/finalize.py",
+      "sha256": "91b159761b9b7550e90c3c2dc95a784806ddd9081ff24b660ae3e76fd5b6e554",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "src/legacy_project/experiments/task013/integrity.py",
+      "original_file": "src/legacy_project/experiments/task013/integrity.py",
+      "sha256": "e75883a1fc597fac62f3e564bc95ac0645d2d6b33684db1b4e6a0e41d81329d8",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "src/legacy_project/experiments/task013/plots.py",
+      "original_file": "src/legacy_project/experiments/task013/plots.py",
+      "sha256": "399b6631fcada98f53980d3db6037475c41adfa99578a46e3612cbca2d97a8a4",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "src/legacy_project/experiments/task013/protocol.json",
+      "original_file": "src/legacy_project/experiments/task013/protocol.json",
+      "sha256": "1163fa78683d741e2143ab6e856256ea211239be9541f0952afec27a0c10e71e",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "src/legacy_project/experiments/task013/reports.py",
+      "original_file": "src/legacy_project/experiments/task013/reports.py",
+      "sha256": "39bbb325523c89759115f9c7944e177cd542cd1e0e75761cb34cb7431e6e33e4",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "src/legacy_project/experiments/task013/retrieve.py",
+      "original_file": "src/legacy_project/experiments/task013/retrieve.py",
+      "sha256": "af9091c3b3eefee632b46e5ec20adfb84630afebf4df55abd60ba0f56ab91219",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "src/legacy_project/experiments/task013/run.py",
+      "original_file": "src/legacy_project/experiments/task013/run.py",
+      "sha256": "d370244d217b5ffc039aceba66c5da8ca0eb725b67d2e2cbdba840d32459d7b9",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "src/legacy_project/experiments/task013/timing_audit.py",
+      "original_file": "src/legacy_project/experiments/task013/timing_audit.py",
+      "sha256": "c429b01fa4d54213ab62a8104250e28645cc4e3758b4ad75fdc65813a43e809f",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "src/legacy_project/experiments/task013/verify.py",
+      "original_file": "src/legacy_project/experiments/task013/verify.py",
+      "sha256": "a075a162bf715b44be67bf48064bcb4154e530ed458998356209dcdad1b8ac8b",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "src/legacy_project/experiments/task023/analyze.py",
+      "original_file": "src/legacy_project/experiments/task023/analyze.py",
+      "sha256": "fd3ef54a48ada21849339a85acc4deecbcdea53ba2bce1d5ec67be33933b6200",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "src/legacy_project/experiments/task023/common.py",
+      "original_file": "src/legacy_project/experiments/task023/common.py",
+      "sha256": "c272845d1887ec8dd034d308693f39072573a80339ec85a8952d0ed36889219a",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "src/legacy_project/experiments/task023/core.py",
+      "original_file": "src/legacy_project/experiments/task023/core.py",
+      "sha256": "83ce734fdc3cfe3886b758c60042b57c4d9b83f1df24351419b1cae43061eed0",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "src/legacy_project/experiments/task023/data_manifest.json",
+      "original_file": "src/legacy_project/experiments/task023/data_manifest.json",
+      "sha256": "3aba0c2825b28783ed4e82c2612019a4086d4e5436717dc3e1ce74ea721fd1c0",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "src/legacy_project/experiments/task023/entry_protocol.json",
+      "original_file": "src/legacy_project/experiments/task023/entry_protocol.json",
+      "sha256": "875be3e8900d9b5dce9d6a86c2bd797b50371b68f8bbb662d05306da045adf1c",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "src/legacy_project/experiments/task023/freeze_training.py",
+      "original_file": "src/legacy_project/experiments/task023/freeze_training.py",
+      "sha256": "680209b80b6fdec45b18d2d957661f61c87926022c373aac5aa6fb542c9b3acc",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "src/legacy_project/experiments/task023/implementation_checks.py",
+      "original_file": "src/legacy_project/experiments/task023/implementation_checks.py",
+      "sha256": "4319562a7c7153c2ebc774c2c41592c8ccb1d556f8381449011eccb7bbd66b66",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "src/legacy_project/experiments/task023/math_check.py",
+      "original_file": "src/legacy_project/experiments/task023/math_check.py",
+      "sha256": "15bafb5fc6a2d1b08b764aa2c8dd7f8ccbc83f5e67882baf1cd5585835f1a181",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "src/legacy_project/experiments/task023/prepare.py",
+      "original_file": "src/legacy_project/experiments/task023/prepare.py",
+      "sha256": "f87f438d998b89cb6f90d4be84a568b5cac74ec9f854647e1d689390b4e44bd0",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "src/legacy_project/experiments/task023/process_memory.py",
+      "original_file": "src/legacy_project/experiments/task023/process_memory.py",
+      "sha256": "4933381c2216e67a3f5a6712638a973bd32f3aca829bbaffbf0aabd9d2d52543",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "src/legacy_project/experiments/task023/resource_smoke.py",
+      "original_file": "src/legacy_project/experiments/task023/resource_smoke.py",
+      "sha256": "8c3443d1bd2e2def8f4a4a913a09b76b2a9906a851749bc2b2b29652431f3fe8",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "src/legacy_project/experiments/task023/revin_fallback.py",
+      "original_file": "src/legacy_project/experiments/task023/revin_fallback.py",
+      "sha256": "a03768e4ef6131c338931139f7a348a2ebf287c1ec51d87da0dfc2181b6b9e0d",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "src/legacy_project/experiments/task023/summarize.py",
+      "original_file": "src/legacy_project/experiments/task023/summarize.py",
+      "sha256": "04c229ae569f9c78ccbc7428502522f24cfc64c7820c696228ab1a9a4638b224",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "src/legacy_project/experiments/task023/train.py",
+      "original_file": "src/legacy_project/experiments/task023/train.py",
+      "sha256": "720ba61f987526b26d801b68d7ba604bbbc573040b9311c6e6e4433037a461d7",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "src/legacy_project/experiments/task023/training_protocol_frozen.json",
+      "original_file": "src/legacy_project/experiments/task023/training_protocol_frozen.json",
+      "sha256": "36995d47339bd709df134ed32a0dc3cabd0adc4fd898a0b3cd731ec54c80f155",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "src/legacy_project/experiments/task024/protocol.json",
+      "original_file": "src/legacy_project/experiments/task024/protocol.json",
+      "sha256": "21c9c35c2d07a87602aa8a041076b12ce3507e0deb55bd68dc829a6a8f423e95",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "src/legacy_project/experiments/task024/run.py",
+      "original_file": "src/legacy_project/experiments/task024/run.py",
+      "sha256": "39437b4de750a466da0b835a503f98749bec1b5b995b49e8151a5814971965e4",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "src/legacy_project/experiments/task024/run_helpers.py",
+      "original_file": "src/legacy_project/experiments/task024/run_helpers.py",
+      "sha256": "3284620283476a1640bfb0861ac9a70d478e42c12fda6bb91bcce7362da37825",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "src/legacy_project/experiments/task024/stability.py",
+      "original_file": "src/legacy_project/experiments/task024/stability.py",
+      "sha256": "4c5cdcfb2e5a59e58b3cac68439ea79b1f7d08c10a1584f5cd798fd55a086c3b",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "src/legacy_project/experiments/task024/windows_tool_compat.py",
+      "original_file": "src/legacy_project/experiments/task024/windows_tool_compat.py",
+      "sha256": "d59e0861bd29098fa040db368d0d47512a80066e21b7bdcec2b971c6402dc69d",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "src/legacy_project/experiments/task025/core25.py",
+      "original_file": "src/legacy_project/experiments/task025/core25.py",
+      "sha256": "288e7c829d2f87ba76d2b741b3fc8996074b8517ce6d56dc3d6c5c54455fe68d",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "src/legacy_project/experiments/task025/coverage_numeric_check.py",
+      "original_file": "src/legacy_project/experiments/task025/coverage_numeric_check.py",
+      "sha256": "8589a116a7fe6a5f9319bde12da2da28aa2a3d7ede28de5dca036a156fe7b033",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "src/legacy_project/experiments/task025/diagnose.py",
+      "original_file": "src/legacy_project/experiments/task025/diagnose.py",
+      "sha256": "459026fb8dd017aa223f06faf365063826b98a1e03482385b3ab1c4470806f06",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "src/legacy_project/experiments/task025/protocol.json",
+      "original_file": "src/legacy_project/experiments/task025/protocol.json",
+      "sha256": "f712253c2e56b9566b62f988aca5a2a37efdacb897528bdba70b347ab1975f7d",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "src/legacy_project/experiments/task025/reliability.py",
+      "original_file": "src/legacy_project/experiments/task025/reliability.py",
+      "sha256": "436e8dac66b8f2b06683fcdd8146cb0c1ba3648e1de7dc5ba8d765039bb70082",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "src/legacy_project/experiments/task025/train.py",
+      "original_file": "src/legacy_project/experiments/task025/train.py",
+      "sha256": "2711ad0c8b76d94f7042133fdbc818aa0409d391dd5cd89d44db885454bc7ca7",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "src/legacy_project/experiments/task025/windows_tool_compat.py",
+      "original_file": "src/legacy_project/experiments/task025/windows_tool_compat.py",
+      "sha256": "d59e0861bd29098fa040db368d0d47512a80066e21b7bdcec2b971c6402dc69d",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "src/legacy_project/experiments/task026/affine_check.py",
+      "original_file": "src/legacy_project/experiments/task026/affine_check.py",
+      "sha256": "07a5a9f9b73b8f44b6dd88dba5127f6314eff58c750087af04a5e57cef28ea22",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "src/legacy_project/experiments/task026/competitors/protocol.json",
+      "original_file": "src/legacy_project/experiments/task026/competitors/protocol.json",
+      "sha256": "7b82b01d131b45785f57c0a6909b592f799400b003baf6caf4e5b00b6805a6b5",
+      "original_category": "THIRD_PARTY_CONDITIONAL"
+    },
+    {
+      "file": "src/legacy_project/experiments/task026/competitors/protocol_freeze_evidence.json",
+      "original_file": "src/legacy_project/experiments/task026/competitors/protocol_freeze_evidence.json",
+      "sha256": "8daaaeb43bd2ccad8b5da9d2e780e97ac8853f60f1b7b3ed63bcf356c95a10e3",
+      "original_category": "THIRD_PARTY_CONDITIONAL"
+    },
+    {
+      "file": "src/legacy_project/experiments/task026/competitors/run.py",
+      "original_file": "src/legacy_project/experiments/task026/competitors/run.py",
+      "sha256": "bfc40faed4fdab28e1eb4aab50250b963904926e6f179a51d8865a2ddce8c95b",
+      "original_category": "THIRD_PARTY_CONDITIONAL"
+    },
+    {
+      "file": "src/legacy_project/experiments/task026/competitors/source_manifest.json",
+      "original_file": "src/legacy_project/experiments/task026/competitors/source_manifest.json",
+      "sha256": "93f7c18b04994a48fadeafd60f619a695564a20a862605cb157df5b4b397eacc",
+      "original_category": "THIRD_PARTY_CONDITIONAL"
+    },
+    {
+      "file": "src/legacy_project/experiments/task026/competitors/training_complete.json",
+      "original_file": "src/legacy_project/experiments/task026/competitors/training_complete.json",
+      "sha256": "e82970eaeff47487c283e242a693c681c433e7fcf3c93654e35a6c9c444c3f20",
+      "original_category": "THIRD_PARTY_CONDITIONAL"
+    },
+    {
+      "file": "src/legacy_project/experiments/task026/competitors/vendor/conf/model/CoIFNet.yaml",
+      "original_file": "src/legacy_project/experiments/task026/competitors/vendor/conf/model/CoIFNet.yaml",
+      "sha256": "bfb435545d32f965c69b8625a91d6f4e1a59ddf2905d62716c836d81b4c52b3c",
+      "original_category": "THIRD_PARTY_CONDITIONAL"
+    },
+    {
+      "file": "src/legacy_project/experiments/task026/competitors/vendor/LICENSE",
+      "original_file": "src/legacy_project/experiments/task026/competitors/vendor/LICENSE",
+      "sha256": "c6344bfbb87e14b47e00fab617c6b4deb0904ec541a5b408052e06c627abbcff",
+      "original_category": "THIRD_PARTY_CONDITIONAL"
+    },
+    {
+      "file": "src/legacy_project/experiments/task026/competitors/vendor/model/__init__.py",
+      "original_file": "src/legacy_project/experiments/task026/competitors/vendor/model/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "original_category": "THIRD_PARTY_CONDITIONAL"
+    },
+    {
+      "file": "src/legacy_project/experiments/task026/competitors/vendor/model/attend.py",
+      "original_file": "src/legacy_project/experiments/task026/competitors/vendor/model/attend.py",
+      "sha256": "652b2c750ce5bab5d85ed9399432e7c87ffb93f55b859bef023b128cb844fd74",
+      "original_category": "THIRD_PARTY_CONDITIONAL"
+    },
+    {
+      "file": "src/legacy_project/experiments/task026/competitors/vendor/model/base.py",
+      "original_file": "src/legacy_project/experiments/task026/competitors/vendor/model/base.py",
+      "sha256": "6ab23c2c1065e04faa633503715d2bb79c2f06906a07e47e15eaa6f405e32312",
+      "original_category": "THIRD_PARTY_CONDITIONAL"
+    },
+    {
+      "file": "src/legacy_project/experiments/task026/competitors/vendor/model/CoIFNet.py",
+      "original_file": "src/legacy_project/experiments/task026/competitors/vendor/model/CoIFNet.py",
+      "sha256": "1232a875cc87c6e171296b4df1b4766f65ee18bd8cc5ffa96a00c8b0d9107f5e",
+      "original_category": "THIRD_PARTY_CONDITIONAL"
+    },
+    {
+      "file": "src/legacy_project/experiments/task026/competitors/vendor/model/CoIFNetTask.py",
+      "original_file": "src/legacy_project/experiments/task026/competitors/vendor/model/CoIFNetTask.py",
+      "sha256": "2b2f2bb67cb988b7443a21d2f2a1bcfceafcc88754fef2ab8cedf9eeffd67a1d",
+      "original_category": "THIRD_PARTY_CONDITIONAL"
+    },
+    {
+      "file": "src/legacy_project/experiments/task026/competitors/vendor/model/RevIN.py",
+      "original_file": "src/legacy_project/experiments/task026/competitors/vendor/model/RevIN.py",
+      "sha256": "4b32c8a41607c5108316d419c0813a14f4961d708f280c7bd5feea9e67881a88",
+      "original_category": "THIRD_PARTY_CONDITIONAL"
+    },
+    {
+      "file": "src/legacy_project/experiments/task026/competitors/vendor/model/RevON.py",
+      "original_file": "src/legacy_project/experiments/task026/competitors/vendor/model/RevON.py",
+      "sha256": "3af89123fc72595056604e80843406df179ffbe9b23e050957edbf7f874ec653",
+      "original_category": "THIRD_PARTY_CONDITIONAL"
+    },
+    {
+      "file": "src/legacy_project/experiments/task026/competitors/vendor/utils/__init__.py",
+      "original_file": "src/legacy_project/experiments/task026/competitors/vendor/utils/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "original_category": "THIRD_PARTY_CONDITIONAL"
+    },
+    {
+      "file": "src/legacy_project/experiments/task026/competitors/vendor/utils/metric.py",
+      "original_file": "src/legacy_project/experiments/task026/competitors/vendor/utils/metric.py",
+      "sha256": "e8e1a770e1a39912f1cce88fad397ca0f08962dd45cf301d6b7aad19bfe30a4e",
+      "original_category": "THIRD_PARTY_CONDITIONAL"
+    },
+    {
+      "file": "src/legacy_project/experiments/task026/core26.py",
+      "original_file": "src/legacy_project/experiments/task026/core26.py",
+      "sha256": "736fa01c2d2a71bbfc6d5e1d819f439dd514dbeac8e3432c897a2f0a1f7f7c51",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "src/legacy_project/experiments/task026/evaluate.py",
+      "original_file": "src/legacy_project/experiments/task026/evaluate.py",
+      "sha256": "b33d830a04b9aa34d419a83528f095d548a19f55831b64dff342949318afdfdb",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "src/legacy_project/experiments/task026/protocol.json",
+      "original_file": "src/legacy_project/experiments/task026/protocol.json",
+      "sha256": "2b6e5ccf06a251132986d06eb22c2bd1112d778477c6744a4138b496ef135e37",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "src/legacy_project/experiments/task026/train.py",
+      "original_file": "src/legacy_project/experiments/task026/train.py",
+      "sha256": "bf901191fc1569841a4576382a34b1bc2f310e6430ff15077a9000e4609b566d",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "src/legacy_project/experiments/task026/windows_tool_compat.py",
+      "original_file": "src/legacy_project/experiments/task026/windows_tool_compat.py",
+      "sha256": "d59e0861bd29098fa040db368d0d47512a80066e21b7bdcec2b971c6402dc69d",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "src/legacy_project/experiments/task027/core27.py",
+      "original_file": "src/legacy_project/experiments/task027/core27.py",
+      "sha256": "827b7753cc590323dcb7c2c1a931e9edfb91f7d7dda32fee8f8e12ad0646d623",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "src/legacy_project/experiments/task027/evaluate.py",
+      "original_file": "src/legacy_project/experiments/task027/evaluate.py",
+      "sha256": "d107a47aad0bfb079ba61b7779781b571292e805876215a4b29f524a5588e1c8",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "src/legacy_project/experiments/task027/make_validation.py",
+      "original_file": "src/legacy_project/experiments/task027/make_validation.py",
+      "sha256": "3c9cdeb748b499238ada11a68a5b827ae7e524b12ee6b46532530c1d1a9be95a",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "src/legacy_project/experiments/task027/pretest_diagnostics.py",
+      "original_file": "src/legacy_project/experiments/task027/pretest_diagnostics.py",
+      "sha256": "edc7f4c0f05ddad825d57753d5b9ea250974893a23e222e9e118a773ae109ca4",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "src/legacy_project/experiments/task027/protocol.json",
+      "original_file": "src/legacy_project/experiments/task027/protocol.json",
+      "sha256": "e33a3d9a8491d7d193fdfbeaa75442d6b448cc0e89203fe6cacdca0bdd81eb2c",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "src/legacy_project/experiments/task027/protocol.sha256",
+      "original_file": "src/legacy_project/experiments/task027/protocol.sha256",
+      "sha256": "db3734ff257ac2eb095bbaee8ff97ab8cdfcfc081f75403c6aca92513bb49b9c",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "src/legacy_project/experiments/task027/train.py",
+      "original_file": "src/legacy_project/experiments/task027/train.py",
+      "sha256": "f07b87235962228e6c973a67b56cb91e25e4e60fca4ee5e20a49ad1cffe29eb6",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "src/legacy_project/experiments/task027/windows_tool_compat.py",
+      "original_file": "src/legacy_project/experiments/task027/windows_tool_compat.py",
+      "sha256": "d59e0861bd29098fa040db368d0d47512a80066e21b7bdcec2b971c6402dc69d",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "src/legacy_project/experiments/task031/acquire31.py",
+      "original_file": "src/legacy_project/experiments/task031/acquire31.py",
+      "sha256": "73a45e5c2ebfa2c673c640e9eb27642722e5263b94bb6593c497462cf1a03ab2",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "src/legacy_project/experiments/task031/analyse31.py",
+      "original_file": "src/legacy_project/experiments/task031/analyse31.py",
+      "sha256": "4b1e6ca6d07f99247d1d756be4cc95a2ad28353ab4b32bdf26e3a297bff1ff69",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "src/legacy_project/experiments/task031/bootstrap31.py",
+      "original_file": "src/legacy_project/experiments/task031/bootstrap31.py",
+      "sha256": "dbee62d98fff2750da26fb7a4fd94ddc90ab9893a0d13b54c5941d517a772931",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "src/legacy_project/experiments/task031/core31.py",
+      "original_file": "src/legacy_project/experiments/task031/core31.py",
+      "sha256": "54daa37989e20b26b2c060bb8da32bd67d1602c8816ed0adcb854ae6ef6e9832",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "src/legacy_project/experiments/task031/evaluate31.py",
+      "original_file": "src/legacy_project/experiments/task031/evaluate31.py",
+      "sha256": "58636dd5651a09eaca156e1bd034f6f0b61474b806f19082efae71566f4070a7",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "src/legacy_project/experiments/task031/freeze_test31.py",
+      "original_file": "src/legacy_project/experiments/task031/freeze_test31.py",
+      "sha256": "fe69a5db4dc524928a714b6b7a59489861e49368ba71ef3534eddd4c44ccd88b",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "src/legacy_project/experiments/task031/make_masks31.py",
+      "original_file": "src/legacy_project/experiments/task031/make_masks31.py",
+      "sha256": "5762112058d8de7eecfb21ef9f3990123c659e2812819b2f8834416a941dbfc7",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "src/legacy_project/experiments/task031/preflight31.py",
+      "original_file": "src/legacy_project/experiments/task031/preflight31.py",
+      "sha256": "3c93d9dbed42bf3bacef73316ddc02eb47b08f05ca1e9ce974c701ca05f6a2f1",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "src/legacy_project/experiments/task031/prepare31.py",
+      "original_file": "src/legacy_project/experiments/task031/prepare31.py",
+      "sha256": "dcc1a2bede66c5c8c6d8e38a59472e7e4b1b4d24622f385bb156c2d0d290f2d5",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "src/legacy_project/experiments/task031/reliability31.py",
+      "original_file": "src/legacy_project/experiments/task031/reliability31.py",
+      "sha256": "76699f6d8fbec41a67eeafc4182de043ae5d7e2445c56d9c0a430c8a499d5076",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "src/legacy_project/experiments/task031/select31.py",
+      "original_file": "src/legacy_project/experiments/task031/select31.py",
+      "sha256": "2b2b9dec971e03630e8bf31f20c3aee929731ee35cb6afab06ce8bf4e06746b9",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "src/legacy_project/experiments/task031/train31.py",
+      "original_file": "src/legacy_project/experiments/task031/train31.py",
+      "sha256": "15ff093ed1174b11b6b45d34e55e9330a2a77c3592d911c99752ce8e8383f542",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "src/legacy_project/experiments/task031/validate31.py",
+      "original_file": "src/legacy_project/experiments/task031/validate31.py",
+      "sha256": "f753c89723ee644466401714a1dd9f7c819e0abb94ebc997aad1de66fc755451",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    },
+    {
+      "file": "src/upstream_preprocessing_reference.py",
+      "original_file": "src/upstream_preprocessing_reference.py",
+      "sha256": "60ca250d6251d3aba66af742ddacc0b4773ed210d87cad3bd38513e985a5346f",
+      "original_category": "FIRST_PARTY_RELEASE_CANDIDATE"
+    }
+  ],
+  "scientific_values_modified": false
+}

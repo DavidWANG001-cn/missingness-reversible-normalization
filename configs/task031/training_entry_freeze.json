@@ -1,0 +1,15 @@
+{
+  "UTC": "2026-12-07T08:19:27.067941+00:00",
+  "test_opened": false,
+  "files": {
+    "results/task031/task031_protocol.json": "4ba5dbf17c36cd963ffb1a874517bef0d210a1ff29effe0efe30ee0e3b4e1931",
+    "results/task031/task031_preregistration.md": "d013dfc0d5927e8db7766c59983f4caa08761e1c0dc1371d47d13b99cb9152b2",
+    "results/task031/task031_experiment_matrix.csv": "52c8d6175e1bff3c6ed37fbc0ad2aef6cb6b7f767168975e76b42449ad0219df",
+    "experiments/task031/core31.py": "54daa37989e20b26b2c060bb8da32bd67d1602c8816ed0adcb854ae6ef6e9832",
+    "experiments/task031/train31.py": "15ff093ed1174b11b6b45d34e55e9330a2a77c3592d911c99752ce8e8383f542",
+    "experiments/task031/preflight31.py": "3c93d9dbed42bf3bacef73316ddc02eb47b08f05ca1e9ce974c701ca05f6a2f1",
+    "experiments/task031/make_masks31.py": "5762112058d8de7eecfb21ef9f3990123c659e2812819b2f8834416a941dbfc7",
+    "experiments/task031/vendor/DLinear.py": "0893b53cb6473d6bdca7aeca514cb3ee12efa6df227c29c4469571c9711451cc",
+    "experiments/task031/train_validation_mask_manifest.json": "6406218cfb231c94571e5a0673dbba8ef44bc86b3a8a83ad7ede55c90de698ee"
+  }
+}

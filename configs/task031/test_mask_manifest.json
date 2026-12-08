@@ -1,0 +1,132 @@
+{
+  "files": [
+    {
+      "path": "experiments/task031/data/masks_test_2301_29_block.npy",
+      "seed": 2301,
+      "deleted_count": 29,
+      "observed_per_window_channel": 67,
+      "sha256": "02c3fa8ee25e1d58cded6ed5d468c90bfb6fb9bfddf97006a0d213901ff67863"
+    },
+    {
+      "path": "experiments/task031/data/masks_test_2301_29_point.npy",
+      "seed": 2301,
+      "deleted_count": 29,
+      "observed_per_window_channel": 67,
+      "sha256": "0eb2ba75e1d49cfc2e41ec3be39c3749d2f8c88117f001d3548519b411335f30"
+    },
+    {
+      "path": "experiments/task031/data/masks_test_2301_48_block.npy",
+      "seed": 2301,
+      "deleted_count": 48,
+      "observed_per_window_channel": 48,
+      "sha256": "befd3102ecf203ebc0c6e5e60051a5d187e9b9e7019ce472d97c8b03e80a1c5c"
+    },
+    {
+      "path": "experiments/task031/data/masks_test_2301_48_point.npy",
+      "seed": 2301,
+      "deleted_count": 48,
+      "observed_per_window_channel": 48,
+      "sha256": "46b8799ae8547c906232a36020677f2f437dc59cf723304c1cca396fbc0ccc83"
+    },
+    {
+      "path": "experiments/task031/data/masks_test_2301_67_block.npy",
+      "seed": 2301,
+      "deleted_count": 67,
+      "observed_per_window_channel": 29,
+      "sha256": "026a4770598df6ca2c7296f2ba5243b318db213e216ee7b2f2d3bc60f942ce4c"
+    },
+    {
+      "path": "experiments/task031/data/masks_test_2301_67_point.npy",
+      "seed": 2301,
+      "deleted_count": 67,
+      "observed_per_window_channel": 29,
+      "sha256": "40a538b8c6822a0bd4cbb9ccba12db0003059cf1f474beb76952f41f6c168644"
+    },
+    {
+      "path": "experiments/task031/data/masks_test_2302_29_block.npy",
+      "seed": 2302,
+      "deleted_count": 29,
+      "observed_per_window_channel": 67,
+      "sha256": "76721bea16cabb268e2e3f3c07d48b628921936fd8f225a5365bd050f376f270"
+    },
+    {
+      "path": "experiments/task031/data/masks_test_2302_29_point.npy",
+      "seed": 2302,
+      "deleted_count": 29,
+      "observed_per_window_channel": 67,
+      "sha256": "647832f4000d9e7a1c9e5bcafa132774b46d04326fd0871b5d2e1d5921f1c34b"
+    },
+    {
+      "path": "experiments/task031/data/masks_test_2302_48_block.npy",
+      "seed": 2302,
+      "deleted_count": 48,
+      "observed_per_window_channel": 48,
+      "sha256": "aaf7d0880a5e09f265d842ce9c1fb1a36c5d865eb92a8603cbeae68822658f00"
+    },
+    {
+      "path": "experiments/task031/data/masks_test_2302_48_point.npy",
+      "seed": 2302,
+      "deleted_count": 48,
+      "observed_per_window_channel": 48,
+      "sha256": "248e77497e6ff3e1453b2c8f09717c071227e79a969d098df422eb1df2be9d30"
+    },
+    {
+      "path": "experiments/task031/data/masks_test_2302_67_block.npy",
+      "seed": 2302,
+      "deleted_count": 67,
+      "observed_per_window_channel": 29,
+      "sha256": "20bc96c8fea3d99039d75637daebf7469c59625cd9d3023e71daed55d0d3039d"
+    },
+    {
+      "path": "experiments/task031/data/masks_test_2302_67_point.npy",
+      "seed": 2302,
+      "deleted_count": 67,
+      "observed_per_window_channel": 29,
+      "sha256": "13929d498b0897435f00dcc661e92b6af6c0132f5135f5074a76493d3394611f"
+    },
+    {
+      "path": "experiments/task031/data/masks_test_2303_29_block.npy",
+      "seed": 2303,
+      "deleted_count": 29,
+      "observed_per_window_channel": 67,
+      "sha256": "0391348a6a59e9ebc6dfdf7e5d24c6701bb74b2a72492d84c165a624def2a125"
+    },
+    {
+      "path": "experiments/task031/data/masks_test_2303_29_point.npy",
+      "seed": 2303,
+      "deleted_count": 29,
+      "observed_per_window_channel": 67,
+      "sha256": "f61a44331860a801a05ede2a8fca92b737a7bd13e2a4085720afb870be0113d5"
+    },
+    {
+      "path": "experiments/task031/data/masks_test_2303_48_block.npy",
+      "seed": 2303,
+      "deleted_count": 48,
+      "observed_per_window_channel": 48,
+      "sha256": "d4f318235b31846f5ffc0a6e9597cbec68b034d12b723c1d42b1b15c2be3f320"
+    },
+    {
+      "path": "experiments/task031/data/masks_test_2303_48_point.npy",
+      "seed": 2303,
+      "deleted_count": 48,
+      "observed_per_window_channel": 48,
+      "sha256": "a4b826329728aa305f1c089e8b9bc39140b24d835c8617006a809bb2e9a50f69"
+    },
+    {
+      "path": "experiments/task031/data/masks_test_2303_67_block.npy",
+      "seed": 2303,
+      "deleted_count": 67,
+      "observed_per_window_channel": 29,
+      "sha256": "634a6a38eff83102d8d5d48004b15a907878a8f02b8ab0f80175b50f2f7a27de"
+    },
+    {
+      "path": "experiments/task031/data/masks_test_2303_67_point.npy",
+      "seed": 2303,
+      "deleted_count": 67,
+      "observed_per_window_channel": 29,
+      "sha256": "32f186f8a195b2163cddbedeb1eea4fac881ac015a40bfe8747be3b0cabaafc3"
+    }
+  ],
+  "exact_counts_verified": true,
+  "same_role_seed_rate_file_shared_across_training_rates": true
+}

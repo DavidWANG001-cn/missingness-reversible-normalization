@@ -1,0 +1,22 @@
+{
+  "Python": "3.13.9",
+  "CUDA_runtime": "13.0",
+  "OS": "Windows; process_memory.py uses Win32 counters",
+  "observed": {
+    "training": {
+      "matplotlib": "3.11.2",
+      "numpy": "2.5.5",
+      "packaging": "26.4",
+      "pillow": "13.0.0",
+      "torch": "2.14.1+cu130"
+    },
+    "CoIFNet_local_dependencies": {
+      "antlr4-python3-runtime": "4.9.3",
+      "einops": "0.8.1",
+      "omegaconf": "2.3.0",
+      "packaging": "25.0",
+      "PyYAML": "6.0.4"
+    }
+  },
+  "model_environment_recreated_in_this_task": false
+}

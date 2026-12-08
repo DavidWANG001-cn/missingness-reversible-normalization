@@ -1,0 +1,50 @@
+{
+  "commit": "114c964945cbd1a1b1791ca403d08f827e3c9fe4",
+  "files": [
+    {
+      "name": "model/CoIFNet.py",
+      "SHA256": "1232a875cc87c6e171296b4df1b4766f65ee18bd8cc5ffa96a00c8b0d9107f5e",
+      "bytes": 6680
+    },
+    {
+      "name": "model/CoIFNetTask.py",
+      "SHA256": "2b2f2bb67cb988b7443a21d2f2a1bcfceafcc88754fef2ab8cedf9eeffd67a1d",
+      "bytes": 2657
+    },
+    {
+      "name": "model/RevON.py",
+      "SHA256": "3af89123fc72595056604e80843406df179ffbe9b23e050957edbf7f874ec653",
+      "bytes": 3653
+    },
+    {
+      "name": "model/RevIN.py",
+      "SHA256": "4b32c8a41607c5108316d419c0813a14f4961d708f280c7bd5feea9e67881a88",
+      "bytes": 2267
+    },
+    {
+      "name": "model/attend.py",
+      "SHA256": "652b2c750ce5bab5d85ed9399432e7c87ffb93f55b859bef023b128cb844fd74",
+      "bytes": 4380
+    },
+    {
+      "name": "model/base.py",
+      "SHA256": "6ab23c2c1065e04faa633503715d2bb79c2f06906a07e47e15eaa6f405e32312",
+      "bytes": 1728
+    },
+    {
+      "name": "utils/metric.py",
+      "SHA256": "e8e1a770e1a39912f1cce88fad397ca0f08962dd45cf301d6b7aad19bfe30a4e",
+      "bytes": 383
+    },
+    {
+      "name": "conf/model/CoIFNet.yaml",
+      "SHA256": "bfb435545d32f965c69b8625a91d6f4e1a59ddf2905d62716c836d81b4c52b3c",
+      "bytes": 337
+    },
+    {
+      "name": "LICENSE",
+      "SHA256": "c6344bfbb87e14b47e00fab617c6b4deb0904ec541a5b408052e06c627abbcff",
+      "bytes": 1068
+    }
+  ]
+}

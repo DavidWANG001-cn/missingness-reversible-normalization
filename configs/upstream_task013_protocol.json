@@ -1,0 +1,118 @@
+{
+  "date": "2026-11-28",
+  "task012": "not found; not claimed complete",
+  "status": "exploratory MVP; novelty unconfirmed",
+  "datasets": {
+    "ETTh1": [
+      8640,
+      10080,
+      12600,
+      14160,
+      17420
+    ],
+    "Weather": [
+      36887,
+      39521,
+      44800,
+      47400,
+      52696
+    ]
+  },
+  "boundaries_mean": "base train end, base validation end, corrector train end, corrector validation end, exploration end; target windows fully contained",
+  "L": 96,
+  "H": 96,
+  "base_model": "reviewed official DLinear shared weights",
+  "train_seeds": [
+    2027,
+    2028,
+    2029
+  ],
+  "base_training": {
+    "distribution": "complete observations only",
+    "max_epochs": 20,
+    "min_epochs": 5,
+    "patience": 4,
+    "batch": 128,
+    "lr": 0.001,
+    "selection": "base validation MSE",
+    "stride_ETTh1": 4,
+    "stride_Weather": 12
+  },
+  "origin_stride": 24,
+  "imputation": [
+    "mean",
+    "ffill"
+  ],
+  "conditions": [
+    "clean",
+    "point10",
+    "point30",
+    "block10",
+    "block30"
+  ],
+  "masks": "one full original-axis mask per source/seed/condition, matched exact counts per variable per declared segment; per-window counts can differ and are recorded, not called exactly matched locally",
+  "block_lengths": [
+    8,
+    24
+  ],
+  "corruption_seeds": [
+    13027,
+    13028,
+    13029
+  ],
+  "mask_seed_paired_with_base_seed": "yes; no independent attribution of these two random effects",
+  "primary_feedback": "trusted synthetic feedback; target at index s revealed at s; only s<issue origin may be used",
+  "secondary_feedback": "target may be missing according to original-axis observation mask and delayed96; hidden truth never supplies residuals; conditional extension only",
+  "features_A": [
+    "forecast",
+    "lead/96",
+    "filled_history_last",
+    "filled_history_mean",
+    "filled_history_std",
+    "filled_history_slope",
+    "sin_time_of_day",
+    "cos_time_of_day"
+  ],
+  "quality_B": [
+    "window_missing_rate",
+    "longest_missing_run/96",
+    "distance_since_latest_valid/96"
+  ],
+  "residual_C": [
+    "latest_mature_residual",
+    "EWMA_mature_residual",
+    "mean_last3_mature",
+    "has_mature_residual",
+    "mature_residual_age/96"
+  ],
+  "correctors": [
+    "N",
+    "A",
+    "B",
+    "C",
+    "D",
+    "historical_mean",
+    "EWMA",
+    "RLS"
+  ],
+  "ridge_grid": [
+    1,
+    10,
+    100
+  ],
+  "ridge": "shared across leads/variables; train-only feature scaling; standardization and coefficients fit only corrector train, alpha selected only corrector validation; no variable embeddings",
+  "delta_clip": 3,
+  "EWMA_alpha": 0.2,
+  "RLS_forgetting": 0.99,
+  "RLS_initial_covariance": 10,
+  "effective_capacity": "A8 B11 C13 D16 features plus intercept, different effective capacities explicitly reported; same samples, solver and three-alpha budget; no claim capacity fully matched",
+  "RQ_gate": "For each source, at least one predeclared corrupted condition/imputer has D beating B and C in at least2/3 seeds and positive mean I; furthermore D improves on N in >=half all source condition/imputer cells. This is a descriptive screening gate, not practical significance or novelty proof.",
+  "conditional_extensions": "only if primary gate passes: one additional PatchTST check and delayed/missing feedback selected clean/point30/block30 ffill; no MLP without separate evidence",
+  "practical_effect_threshold": null,
+  "practical_threshold_reason": "no application loss/cost supplied; do not label arbitrary percentage important",
+  "independent_confirmation": "ETTm2 reserve only, canonical future base train0:34560 validation34560:46080 test46080:57600; remaining tail unused; no fits/predictions/scores this task",
+  "no_new_spikes_drift": "D/E not executed in initial minimum; no generator masks supplied as deployable features",
+  "GPU_limit_seconds": 10800,
+  "GPU_memory_soft_bytes": 6442450944,
+  "source_assets_readonly": true
+}

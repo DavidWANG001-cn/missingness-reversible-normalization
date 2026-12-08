@@ -1,0 +1,59 @@
+{
+  "scope": "Attribution/evidence only; no full webpages or datasets redistributed",
+  "evidence": [
+    {
+      "withheld_file": "configs/task031/sources/caltrans_conditions.html",
+      "SHA256": "2407d28dbbbb019044bba1f4856ecaa66ddfd5562bd5ae280a187652f4f55257",
+      "source_url": "https://dot.ca.gov/conditions-of-use",
+      "reason": "Full third-party webpage or associated receipt withheld; retain concise attributed source evidence."
+    },
+    {
+      "withheld_file": "configs/task031/sources/caltrans_conditions.html.json",
+      "SHA256": "1f98dbe3629c356247c47de0d5476731666b161cef87c4793d5812b192632d29",
+      "source_url": "https://dot.ca.gov/conditions-of-use",
+      "reason": "Full third-party webpage or associated receipt withheld; retain concise attributed source evidence."
+    },
+    {
+      "withheld_file": "configs/task031/sources/cc_by4_legalcode.html",
+      "SHA256": "af85d252aa55c8ccc33d2a89f2e16b766a1868e634f1d0ba1d401ab69320eca2",
+      "source_url": "https://creativecommons.org/licenses/by/4.0/legalcode.en",
+      "reason": "Full third-party webpage or associated receipt withheld; retain concise attributed source evidence."
+    },
+    {
+      "withheld_file": "configs/task031/sources/cc_by4_legalcode.html.json",
+      "SHA256": "9ea365ddf2fca018de66141e96e866817007def8f3b716b1b778079ab5f13f9a",
+      "source_url": "https://creativecommons.org/licenses/by/4.0/legalcode.en",
+      "reason": "Full third-party webpage or associated receipt withheld; retain concise attributed source evidence."
+    },
+    {
+      "withheld_file": "configs/task031/sources/lstnet_README.md",
+      "SHA256": "f8654087ebdb16e0c03adb1c3cb46c954e285db5a0e1524797dc4993853c9fc9",
+      "source_url": "https://github.com/laiguokun/multivariate-time-series-data/blob/7f402f185cc2435b5e66aed13a3b560ed142e023/README.md",
+      "reason": "Verbatim third-party README; complete redistribution permission not established. Attributed source and fixed commit replace full copy."
+    },
+    {
+      "withheld_file": "configs/task031/sources/monash_traffic_record.html",
+      "SHA256": "8cca23b0249ee277d443921ae3aaa3039e493bfee32b855e669184e6e718a0fd",
+      "source_url": "https://zenodo.org/records/4656132",
+      "reason": "Full third-party webpage or associated receipt withheld; retain concise attributed source evidence."
+    },
+    {
+      "withheld_file": "configs/task031/sources/monash_traffic_record.html.json",
+      "SHA256": "fa339c4d445e833c20f105d054c91cb74f82115d00a141d4ad32ddc7273d672d",
+      "source_url": "https://zenodo.org/records/4656132",
+      "reason": "Full third-party webpage or associated receipt withheld; retain concise attributed source evidence."
+    },
+    {
+      "withheld_file": "configs/task031/sources/pems_current.html",
+      "SHA256": "311cb4e098267924d26c9d7cc4991a9f8b029adeacf47991c8c11c800680b26e",
+      "source_url": "https://pems.dot.ca.gov/",
+      "reason": "Full third-party webpage or associated receipt withheld; retain concise attributed source evidence."
+    },
+    {
+      "withheld_file": "configs/task031/sources/pems_current.html.json",
+      "SHA256": "5d8e1c88e6a29fdd7f0664e46059b971771ea7ab733c6310b58141eb67b69b9d",
+      "source_url": "https://pems.dot.ca.gov/",
+      "reason": "Full third-party webpage or associated receipt withheld; retain concise attributed source evidence."
+    }
+  ]
+}

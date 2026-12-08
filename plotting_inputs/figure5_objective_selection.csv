@@ -1,0 +1,32 @@
+source,objective,kappa,score,stage,seed_SD
+ETTh1,moment,0,0.024106775664682136,,
+ETTh1,moment,8,0.0687579336679644,,
+ETTh1,moment,32,0.2509588690267669,,
+ETTh1,moment,96,0.5648940751949946,,
+Weather,moment,0,0.08365896168273129,,
+Weather,moment,8,0.10730845843338305,,
+Weather,moment,32,0.23651145067479876,,
+Weather,moment,96,0.4735618697272407,,
+ETTm2,moment,0,0.0060474470406237345,,
+ETTm2,moment,8,0.11288274120953348,,
+ETTm2,moment,32,0.46891390283902484,,
+ETTm2,moment,96,0.9990210698710548,,
+ETTh1,forecast DLinear H96,0,0.82632568841426,,
+ETTh1,forecast DLinear H96,8,0.801228205401098,,
+ETTh1,forecast DLinear H96,32,0.7813174178958899,,
+ETTh1,forecast DLinear H96,96,0.7869000976239787,,
+Weather,forecast DLinear H96,0,0.7658649906473443,,
+Weather,forecast DLinear H96,8,0.7641444323289522,,
+Weather,forecast DLinear H96,32,0.7488228403830925,,
+Weather,forecast DLinear H96,96,0.7480051016398644,,
+ETTm2,forecast DLinear H96,0,0.14024848920112507,,
+ETTm2,forecast DLinear H96,8,0.1432768669968502,,
+ETTm2,forecast DLinear H96,32,0.14352901745525828,,
+ETTm2,forecast DLinear H96,96,0.142359073204373,,
+ETTh1 / DLinear,paired actual six-condition gain vs kappa0,,0.02061561259020928,Historical exploration,0.001978246132768566
+ETTh1 / PatchTST,paired actual six-condition gain vs kappa0,,0.022317602427500093,Historical exploration,0.0066739000615580486
+Weather / DLinear,paired actual six-condition gain vs kappa0,,-0.05462196431870467,Historical exploration,0.003191752246625617
+Weather / PatchTST,paired actual six-condition gain vs kappa0,,0.049427736027582166,Historical exploration,0.012754993305733674
+ETTm2 / DLinear H96,paired actual six-condition gain vs kappa0,,0.0,Prospective,0.0
+ETTm2 / DLinear H192,paired actual six-condition gain vs kappa0,,0.0,Prospective,0.0
+ETTm2 / PatchTST H96,paired actual six-condition gain vs kappa0,,0.011907913214492747,Prospective,0.01666667202573752

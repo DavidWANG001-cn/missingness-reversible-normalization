@@ -1,0 +1,274 @@
+[
+  {
+    "dataset": "ETTh1",
+    "backbone": "DLinear",
+    "normalization": "N0",
+    "seeds": 3,
+    "corrupted_MSE_mean": 0.5946660614397232,
+    "corrupted_MSE_sample_std": 0.0023069107437503037,
+    "clean_MSE_mean": 0.5335056886694747,
+    "statistics_path_relative_extra_mean": 0.0,
+    "statistics_path_relative_extra_by_seed": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "seeds_exceed_2percent_extra": 0,
+    "mean_representation_RMSE": 0.0
+  },
+  {
+    "dataset": "ETTh1",
+    "backbone": "DLinear",
+    "normalization": "N1",
+    "seeds": 3,
+    "corrupted_MSE_mean": 0.599938538785223,
+    "corrupted_MSE_sample_std": 0.003977547803333962,
+    "clean_MSE_mean": 0.5414000393956558,
+    "statistics_path_relative_extra_mean": -0.003790577709771662,
+    "statistics_path_relative_extra_by_seed": [
+      -0.005766503761960656,
+      -0.0007551540438049234,
+      -0.004850075323549407
+    ],
+    "seeds_exceed_2percent_extra": 0,
+    "mean_representation_RMSE": 0.23718534512691258
+  },
+  {
+    "dataset": "ETTh1",
+    "backbone": "DLinear",
+    "normalization": "N2",
+    "seeds": 3,
+    "corrupted_MSE_mean": 0.5909710363630882,
+    "corrupted_MSE_sample_std": 0.004253603222707024,
+    "clean_MSE_mean": 0.5411401121323368,
+    "statistics_path_relative_extra_mean": 0.008992715289085856,
+    "statistics_path_relative_extra_by_seed": [
+      0.009057956568039356,
+      0.007567426837308657,
+      0.010352762461909555
+    ],
+    "seeds_exceed_2percent_extra": 0,
+    "mean_representation_RMSE": 0.0980153029869932
+  },
+  {
+    "dataset": "ETTh1",
+    "backbone": "DLinear",
+    "normalization": "N3",
+    "seeds": 3,
+    "corrupted_MSE_mean": 0.5908809081502651,
+    "corrupted_MSE_sample_std": 0.004259707121608663,
+    "clean_MSE_mean": 0.5410652839797917,
+    "statistics_path_relative_extra_mean": 0.00898182806800013,
+    "statistics_path_relative_extra_by_seed": [
+      0.009049881443311302,
+      0.007548651759420633,
+      0.01034695100126846
+    ],
+    "seeds_exceed_2percent_extra": 0,
+    "mean_representation_RMSE": 0.09263148753912821
+  },
+  {
+    "dataset": "ETTh1",
+    "backbone": "PatchTST",
+    "normalization": "N0",
+    "seeds": 3,
+    "corrupted_MSE_mean": 0.5626249205168216,
+    "corrupted_MSE_sample_std": 0.011810063950430261,
+    "clean_MSE_mean": 0.5105460316588293,
+    "statistics_path_relative_extra_mean": 0.0,
+    "statistics_path_relative_extra_by_seed": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "seeds_exceed_2percent_extra": 0,
+    "mean_representation_RMSE": 0.0
+  },
+  {
+    "dataset": "ETTh1",
+    "backbone": "PatchTST",
+    "normalization": "N1",
+    "seeds": 3,
+    "corrupted_MSE_mean": 0.5772260597912208,
+    "corrupted_MSE_sample_std": 0.03133102616273745,
+    "clean_MSE_mean": 0.5234343448338072,
+    "statistics_path_relative_extra_mean": 0.0011347165293428404,
+    "statistics_path_relative_extra_by_seed": [
+      0.01289812873378044,
+      -0.010778526833602685,
+      0.0012845476878507673
+    ],
+    "seeds_exceed_2percent_extra": 0,
+    "mean_representation_RMSE": 0.23718534512691258
+  },
+  {
+    "dataset": "ETTh1",
+    "backbone": "PatchTST",
+    "normalization": "N2",
+    "seeds": 3,
+    "corrupted_MSE_mean": 0.5677524007604007,
+    "corrupted_MSE_sample_std": 0.003998796932550972,
+    "clean_MSE_mean": 0.5241618084564097,
+    "statistics_path_relative_extra_mean": 0.009272558286874505,
+    "statistics_path_relative_extra_by_seed": [
+      0.009731483922842668,
+      0.007373400984552069,
+      0.010712789953228783
+    ],
+    "seeds_exceed_2percent_extra": 0,
+    "mean_representation_RMSE": 0.0980153029869932
+  },
+  {
+    "dataset": "ETTh1",
+    "backbone": "PatchTST",
+    "normalization": "N3",
+    "seeds": 3,
+    "corrupted_MSE_mean": 0.5658664353561426,
+    "corrupted_MSE_sample_std": 0.00380638991615857,
+    "clean_MSE_mean": 0.5214576262487669,
+    "statistics_path_relative_extra_mean": 0.009015089172807378,
+    "statistics_path_relative_extra_by_seed": [
+      0.008468653155007775,
+      0.0075262348659506095,
+      0.011050379497463746
+    ],
+    "seeds_exceed_2percent_extra": 0,
+    "mean_representation_RMSE": 0.09263148753912821
+  },
+  {
+    "dataset": "Weather",
+    "backbone": "DLinear",
+    "normalization": "N0",
+    "seeds": 3,
+    "corrupted_MSE_mean": 0.29919788338163394,
+    "corrupted_MSE_sample_std": 0.0014581398491630493,
+    "clean_MSE_mean": 0.26589517271663754,
+    "statistics_path_relative_extra_mean": 0.0,
+    "statistics_path_relative_extra_by_seed": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "seeds_exceed_2percent_extra": 0,
+    "mean_representation_RMSE": 0.0
+  },
+  {
+    "dataset": "Weather",
+    "backbone": "DLinear",
+    "normalization": "N1",
+    "seeds": 3,
+    "corrupted_MSE_mean": 0.28690157785724163,
+    "corrupted_MSE_sample_std": 0.003385030824747032,
+    "clean_MSE_mean": 0.26724105488676103,
+    "statistics_path_relative_extra_mean": -0.026734603476317,
+    "statistics_path_relative_extra_by_seed": [
+      -0.04434619465571056,
+      -0.0165554006235445,
+      -0.019302215149695944
+    ],
+    "seeds_exceed_2percent_extra": 0,
+    "mean_representation_RMSE": 0.3778005969262992
+  },
+  {
+    "dataset": "Weather",
+    "backbone": "DLinear",
+    "normalization": "N2",
+    "seeds": 3,
+    "corrupted_MSE_mean": 0.27810038113034025,
+    "corrupted_MSE_sample_std": 0.0017494655889215582,
+    "clean_MSE_mean": 0.2661889210013118,
+    "statistics_path_relative_extra_mean": 0.0025831495803784552,
+    "statistics_path_relative_extra_by_seed": [
+      0.0015178419045697685,
+      0.0019354318899321681,
+      0.004296174946633429
+    ],
+    "seeds_exceed_2percent_extra": 0,
+    "mean_representation_RMSE": 0.1321913537484011
+  },
+  {
+    "dataset": "Weather",
+    "backbone": "DLinear",
+    "normalization": "N3",
+    "seeds": 3,
+    "corrupted_MSE_mean": 0.2782543783443452,
+    "corrupted_MSE_sample_std": 0.0017438722965650718,
+    "clean_MSE_mean": 0.2664251178809918,
+    "statistics_path_relative_extra_mean": 0.0025693604681211258,
+    "statistics_path_relative_extra_by_seed": [
+      0.001507999756700759,
+      0.0019337568050898446,
+      0.004266324842572774
+    ],
+    "seeds_exceed_2percent_extra": 0,
+    "mean_representation_RMSE": 0.10925335845726973
+  },
+  {
+    "dataset": "Weather",
+    "backbone": "PatchTST",
+    "normalization": "N0",
+    "seeds": 3,
+    "corrupted_MSE_mean": 0.27087344996474144,
+    "corrupted_MSE_sample_std": 0.005636571838818177,
+    "clean_MSE_mean": 0.2460054873255045,
+    "statistics_path_relative_extra_mean": 0.0,
+    "statistics_path_relative_extra_by_seed": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "seeds_exceed_2percent_extra": 0,
+    "mean_representation_RMSE": 0.0
+  },
+  {
+    "dataset": "Weather",
+    "backbone": "PatchTST",
+    "normalization": "N1",
+    "seeds": 3,
+    "corrupted_MSE_mean": 0.26143365084474723,
+    "corrupted_MSE_sample_std": 0.004542038065062845,
+    "clean_MSE_mean": 0.24464157653217955,
+    "statistics_path_relative_extra_mean": 0.021891113717236774,
+    "statistics_path_relative_extra_by_seed": [
+      0.02742771579859688,
+      0.020616097393879245,
+      0.017629527959234198
+    ],
+    "seeds_exceed_2percent_extra": 2,
+    "mean_representation_RMSE": 0.3778005969262992
+  },
+  {
+    "dataset": "Weather",
+    "backbone": "PatchTST",
+    "normalization": "N2",
+    "seeds": 3,
+    "corrupted_MSE_mean": 0.2602201928601019,
+    "corrupted_MSE_sample_std": 0.0027654428211947527,
+    "clean_MSE_mean": 0.2572875966954958,
+    "statistics_path_relative_extra_mean": -0.0008088081085377025,
+    "statistics_path_relative_extra_by_seed": [
+      -0.0019186358967600717,
+      0.00025292836177585713,
+      -0.000760716790628893
+    ],
+    "seeds_exceed_2percent_extra": 0,
+    "mean_representation_RMSE": 0.1321913537484011
+  },
+  {
+    "dataset": "Weather",
+    "backbone": "PatchTST",
+    "normalization": "N3",
+    "seeds": 3,
+    "corrupted_MSE_mean": 0.25823269108369595,
+    "corrupted_MSE_sample_std": 0.00413068499547299,
+    "clean_MSE_mean": 0.2549179359192229,
+    "statistics_path_relative_extra_mean": -0.0008313073463557513,
+    "statistics_path_relative_extra_by_seed": [
+      -0.0018062927589890072,
+      -0.00015903166219592097,
+      -0.0005285976178823256
+    ],
+    "seeds_exceed_2percent_extra": 0,
+    "mean_representation_RMSE": 0.10925335845726973
+  }
+]

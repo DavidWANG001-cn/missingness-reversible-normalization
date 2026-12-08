@@ -1,0 +1,965 @@
+[
+  {
+    "backbone": "DLinear",
+    "H": 96,
+    "seed": 2301,
+    "method": "M2",
+    "condition": "late",
+    "actual_MSE": 0.24318298135552632,
+    "reference_MSE_OFFLINE": 0.23434560850989009,
+    "extra_MSE": 0.008837372845636312,
+    "relative_extra_MSE": 0.03771085322157146,
+    "extra_CI_low": 0.005271617812291663,
+    "extra_CI_high": 0.012995650015661784,
+    "relative_CI_low": 0.026823627069731015,
+    "relative_CI_high": 0.04869483250734359,
+    "mean_only_extra": 0.008595505180649426,
+    "scale_only_extra": 0.00020111145700019457,
+    "interaction_extra": 4.075620798669151e-05,
+    "dual_identity_max_abs": 6.106226635438361e-16,
+    "affine_displacement_max_abs": 2.503357098060377e-06,
+    "Gram_G_raw": [
+      [
+        19.05790199146443,
+        2.6625343524359657
+      ],
+      [
+        2.6625343524359657,
+        0.7981771163546754
+      ]
+    ],
+    "Gram_G_per_H": [
+      [
+        0.19851981241108782,
+        0.027734732837874643
+      ],
+      [
+        0.027734732837874643,
+        0.008314344962027868
+      ]
+    ],
+    "sensitivity_weighted_displacement_MSE": 0.00248121040132463,
+    "original_error_interaction": 0.0063561650432180875,
+    "weighted_loss_prediction": 0.008837375444542717,
+    "weighted_loss_identity_error": 2.5989064043191457e-09
+  },
+  {
+    "backbone": "DLinear",
+    "H": 96,
+    "seed": 2301,
+    "method": "M3",
+    "condition": "late",
+    "actual_MSE": 0.24326353883832194,
+    "reference_MSE_OFFLINE": 0.234448789568867,
+    "extra_MSE": 0.008814749269454938,
+    "relative_extra_MSE": 0.03759775977374237,
+    "extra_CI_low": 0.005273157767537681,
+    "extra_CI_high": 0.012945018879916368,
+    "relative_CI_low": 0.02681095142128804,
+    "relative_CI_high": 0.04837014270988445,
+    "mean_only_extra": 0.008572930327815063,
+    "scale_only_extra": 0.00019886061083663974,
+    "interaction_extra": 4.2958330803234426e-05,
+    "dual_identity_max_abs": 8.881784197001252e-16,
+    "affine_displacement_max_abs": 2.4535417367244072e-06,
+    "Gram_G_raw": [
+      [
+        18.99685301685539,
+        2.825215608306008
+      ],
+      [
+        2.825215608306008,
+        0.8837932018586536
+      ]
+    ],
+    "Gram_G_per_H": [
+      [
+        0.19788388559224365,
+        0.029429329253187583
+      ],
+      [
+        0.029429329253187583,
+        0.009206179186027641
+      ]
+    ],
+    "sensitivity_weighted_displacement_MSE": 0.002472098482611202,
+    "original_error_interaction": 0.006342652231685762,
+    "weighted_loss_prediction": 0.008814750714296965,
+    "weighted_loss_identity_error": 1.4448420272705764e-09
+  },
+  {
+    "backbone": "DLinear",
+    "H": 96,
+    "seed": 2301,
+    "method": "M4_0",
+    "condition": "late",
+    "actual_MSE": 0.24318300916112937,
+    "reference_MSE_OFFLINE": 0.2343456309574125,
+    "extra_MSE": 0.008837378203716868,
+    "relative_extra_MSE": 0.03771087247332927,
+    "extra_CI_low": 0.005271603505341432,
+    "extra_CI_high": 0.012995638074622886,
+    "relative_CI_low": 0.02682377926362691,
+    "relative_CI_high": 0.04869482065419012,
+    "mean_only_extra": 0.008595503813847728,
+    "scale_only_extra": 0.0002011141483010549,
+    "interaction_extra": 4.076024156808362e-05,
+    "dual_identity_max_abs": 8.881784197001252e-16,
+    "affine_displacement_max_abs": 2.190016310271714e-06,
+    "Gram_G_raw": [
+      [
+        19.05790989380439,
+        2.6626512063418133
+      ],
+      [
+        2.6626512063418133,
+        0.7982215806930313
+      ]
+    ],
+    "Gram_G_per_H": [
+      [
+        0.19851989472712905,
+        0.027735950066060555
+      ],
+      [
+        0.027735950066060555,
+        0.008314808132219076
+      ]
+    ],
+    "sensitivity_weighted_displacement_MSE": 0.0024812163094161113,
+    "original_error_interaction": 0.006356161019517239,
+    "weighted_loss_prediction": 0.00883737732893335,
+    "weighted_loss_identity_error": 8.747835181927011e-10
+  },
+  {
+    "backbone": "DLinear",
+    "H": 96,
+    "seed": 2302,
+    "method": "M2",
+    "condition": "late",
+    "actual_MSE": 0.24213275121968322,
+    "reference_MSE_OFFLINE": 0.23274178005608967,
+    "extra_MSE": 0.00939097116359355,
+    "relative_extra_MSE": 0.04034931399652598,
+    "extra_CI_low": 0.005719642823112983,
+    "extra_CI_high": 0.013804720255134779,
+    "relative_CI_low": 0.028896038194923725,
+    "relative_CI_high": 0.05179268650849879,
+    "mean_only_extra": 0.009156134854375608,
+    "scale_only_extra": 0.00019319189764987625,
+    "interaction_extra": 4.1644411568064754e-05,
+    "dual_identity_max_abs": 8.881784197001252e-16,
+    "affine_displacement_max_abs": 2.4326745865499433e-06,
+    "Gram_G_raw": [
+      [
+        20.30752100389079,
+        2.720529943392568
+      ],
+      [
+        2.720529943392568,
+        0.7855626687278154
+      ]
+    ],
+    "Gram_G_per_H": [
+      [
+        0.2115366771238624,
+        0.028338853577005916
+      ],
+      [
+        0.028338853577005916,
+        0.008182944465914744
+      ]
+    ],
+    "sensitivity_weighted_displacement_MSE": 0.00263798399745338,
+    "original_error_interaction": 0.006752989665509692,
+    "weighted_loss_prediction": 0.009390973662963072,
+    "weighted_loss_identity_error": 2.499369522110384e-09
+  },
+  {
+    "backbone": "DLinear",
+    "H": 96,
+    "seed": 2302,
+    "method": "M3",
+    "condition": "late",
+    "actual_MSE": 0.24220833964612193,
+    "reference_MSE_OFFLINE": 0.23284164718752945,
+    "extra_MSE": 0.009366692458592524,
+    "relative_extra_MSE": 0.04022773662586504,
+    "extra_CI_low": 0.005706248401016453,
+    "extra_CI_high": 0.013752369680799023,
+    "relative_CI_low": 0.028874617854716587,
+    "relative_CI_high": 0.05146012944002117,
+    "mean_only_extra": 0.009132707160036224,
+    "scale_only_extra": 0.00019016194083411908,
+    "interaction_extra": 4.3823357722182764e-05,
+    "dual_identity_max_abs": 8.881784197001252e-16,
+    "affine_displacement_max_abs": 2.3313386432466388e-06,
+    "Gram_G_raw": [
+      [
+        20.241306332652904,
+        2.8820737547655417
+      ],
+      [
+        2.8820737547655417,
+        0.866655861551013
+      ]
+    ],
+    "Gram_G_per_H": [
+      [
+        0.21084694096513443,
+        0.03002160161214106
+      ],
+      [
+        0.03002160161214106,
+        0.00902766522448972
+      ]
+    ],
+    "sensitivity_weighted_displacement_MSE": 0.002628089943726963,
+    "original_error_interaction": 0.006738604225714773,
+    "weighted_loss_prediction": 0.009366694169441737,
+    "weighted_loss_identity_error": 1.7108492122996921e-09
+  },
+  {
+    "backbone": "DLinear",
+    "H": 96,
+    "seed": 2302,
+    "method": "M4_0",
+    "condition": "late",
+    "actual_MSE": 0.24213277916049478,
+    "reference_MSE_OFFLINE": 0.23274180617007165,
+    "extra_MSE": 0.009390972990423109,
+    "relative_extra_MSE": 0.04034931731844014,
+    "extra_CI_low": 0.0057196347947034275,
+    "extra_CI_high": 0.013804704251554148,
+    "relative_CI_low": 0.028896174376914944,
+    "relative_CI_high": 0.051792651047649504,
+    "mean_only_extra": 0.009156130618974348,
+    "scale_only_extra": 0.0001931939068258394,
+    "interaction_extra": 4.164846462292219e-05,
+    "dual_identity_max_abs": 8.881784197001252e-16,
+    "affine_displacement_max_abs": 1.893535393517054e-06,
+    "Gram_G_raw": [
+      [
+        20.307517400170525,
+        2.720645691669137
+      ],
+      [
+        2.720645691669137,
+        0.785606559393033
+      ]
+    ],
+    "Gram_G_per_H": [
+      [
+        0.21153663958510963,
+        0.028340059288220174
+      ],
+      [
+        0.028340059288220174,
+        0.008183401660344094
+      ]
+    ],
+    "sensitivity_weighted_displacement_MSE": 0.002637988456573726,
+    "original_error_interaction": 0.0067529836939758375,
+    "weighted_loss_prediction": 0.009390972150549563,
+    "weighted_loss_identity_error": 8.398735457104678e-10
+  },
+  {
+    "backbone": "DLinear",
+    "H": 96,
+    "seed": 2303,
+    "method": "M2",
+    "condition": "late",
+    "actual_MSE": 0.24305880024268772,
+    "reference_MSE_OFFLINE": 0.23513315849402572,
+    "extra_MSE": 0.007925641748662076,
+    "relative_extra_MSE": 0.03370703561940819,
+    "extra_CI_low": 0.004750548320609852,
+    "extra_CI_high": 0.011677783000028396,
+    "relative_CI_low": 0.025094467804150006,
+    "relative_CI_high": 0.04278820809088816,
+    "mean_only_extra": 0.0077153572806120145,
+    "scale_only_extra": 0.00018007605193025216,
+    "interaction_extra": 3.020841611980738e-05,
+    "dual_identity_max_abs": 6.661338147750939e-16,
+    "affine_displacement_max_abs": 2.3188461029666207e-06,
+    "Gram_G_raw": [
+      [
+        14.797491322214448,
+        1.9734954609974098
+      ],
+      [
+        1.9734954609974098,
+        0.6751292915823244
+      ]
+    ],
+    "Gram_G_per_H": [
+      [
+        0.1541405346064005,
+        0.020557244385389684
+      ],
+      [
+        0.020557244385389684,
+        0.007032596787315879
+      ]
+    ],
+    "sensitivity_weighted_displacement_MSE": 0.0019286221316231185,
+    "original_error_interaction": 0.0059970221406446264,
+    "weighted_loss_prediction": 0.007925644272267746,
+    "weighted_loss_identity_error": 2.5236056699212694e-09
+  },
+  {
+    "backbone": "DLinear",
+    "H": 96,
+    "seed": 2303,
+    "method": "M3",
+    "condition": "late",
+    "actual_MSE": 0.24312392696879126,
+    "reference_MSE_OFFLINE": 0.2352226639191937,
+    "extra_MSE": 0.007901263049597571,
+    "relative_extra_MSE": 0.033590568689043934,
+    "extra_CI_low": 0.004757119034759567,
+    "extra_CI_high": 0.011626121351221723,
+    "relative_CI_low": 0.02506830110587965,
+    "relative_CI_high": 0.042570892524607426,
+    "mean_only_extra": 0.0076908831457497915,
+    "scale_only_extra": 0.00017870452442221089,
+    "interaction_extra": 3.167537942556853e-05,
+    "dual_identity_max_abs": 8.881784197001252e-16,
+    "affine_displacement_max_abs": 2.0754676494649793e-06,
+    "Gram_G_raw": [
+      [
+        14.740949799101724,
+        2.083243383119873
+      ],
+      [
+        2.083243383119873,
+        0.742002920524812
+      ]
+    ],
+    "Gram_G_per_H": [
+      [
+        0.15355156040730963,
+        0.02170045190749868
+      ],
+      [
+        0.02170045190749868,
+        0.0077291970888001245
+      ]
+    ],
+    "sensitivity_weighted_displacement_MSE": 0.0019196090875577836,
+    "original_error_interaction": 0.005981655465841739,
+    "weighted_loss_prediction": 0.007901264553399522,
+    "weighted_loss_identity_error": 1.5038019510194012e-09
+  },
+  {
+    "backbone": "DLinear",
+    "H": 96,
+    "seed": 2303,
+    "method": "M4_0",
+    "condition": "late",
+    "actual_MSE": 0.24305882613167132,
+    "reference_MSE_OFFLINE": 0.23513317904508,
+    "extra_MSE": 0.007925647086591313,
+    "relative_extra_MSE": 0.033707055375080855,
+    "extra_CI_low": 0.004750573316009195,
+    "extra_CI_high": 0.011677772649136931,
+    "relative_CI_low": 0.025094378923675765,
+    "relative_CI_high": 0.04278824609017179,
+    "mean_only_extra": 0.007715354596890398,
+    "scale_only_extra": 0.0001800812459475321,
+    "interaction_extra": 3.0211243753384396e-05,
+    "dual_identity_max_abs": 8.881784197001252e-16,
+    "affine_displacement_max_abs": 1.5236764943707404e-06,
+    "Gram_G_raw": [
+      [
+        14.79749214553054,
+        1.9735875455322422
+      ],
+      [
+        1.9735875455322422,
+        0.6751695629556687
+      ]
+    ],
+    "Gram_G_per_H": [
+      [
+        0.1541405431826098,
+        0.02055820359929419
+      ],
+      [
+        0.02055820359929419,
+        0.007033016280788215
+      ]
+    ],
+    "sensitivity_weighted_displacement_MSE": 0.0019286264054767831,
+    "original_error_interaction": 0.005997019234493749,
+    "weighted_loss_prediction": 0.007925645639970532,
+    "weighted_loss_identity_error": 1.4466207814978205e-09
+  },
+  {
+    "backbone": "DLinear",
+    "H": 192,
+    "seed": 2301,
+    "method": "M2",
+    "condition": "late",
+    "actual_MSE": 0.29818618293448484,
+    "reference_MSE_OFFLINE": 0.29213001678452666,
+    "extra_MSE": 0.006056166149958226,
+    "relative_extra_MSE": 0.020731064259052908,
+    "extra_CI_low": 0.0034571630769354047,
+    "extra_CI_high": 0.00857342242340288,
+    "relative_CI_low": 0.013907843774844948,
+    "relative_CI_high": 0.026350988542654302,
+    "mean_only_extra": 0.005636557315744581,
+    "scale_only_extra": 0.0003804085333420153,
+    "interaction_extra": 3.920030087163076e-05,
+    "dual_identity_max_abs": 8.881784197001252e-16,
+    "affine_displacement_max_abs": 2.069511857771822e-06,
+    "Gram_G_raw": [
+      [
+        25.131722029374032,
+        5.088879741366331
+      ],
+      [
+        5.088879741366331,
+        2.6546126785588777
+      ]
+    ],
+    "Gram_G_per_H": [
+      [
+        0.1308943855696564,
+        0.026504581986282975
+      ],
+      [
+        0.026504581986282975,
+        0.013826107700827489
+      ]
+    ],
+    "sensitivity_weighted_displacement_MSE": 0.0017086897576314584,
+    "original_error_interaction": 0.004347479327794045,
+    "weighted_loss_prediction": 0.006056169085425504,
+    "weighted_loss_identity_error": 2.9354672772402557e-09
+  },
+  {
+    "backbone": "DLinear",
+    "H": 192,
+    "seed": 2301,
+    "method": "M3",
+    "condition": "late",
+    "actual_MSE": 0.2982305395952406,
+    "reference_MSE_OFFLINE": 0.29224734918693673,
+    "extra_MSE": 0.005983190408303844,
+    "relative_extra_MSE": 0.020473035683470586,
+    "extra_CI_low": 0.0034621855355509543,
+    "extra_CI_high": 0.00848089036230946,
+    "relative_CI_low": 0.013788494297214125,
+    "relative_CI_high": 0.026062733779062056,
+    "mean_only_extra": 0.0056221478566285165,
+    "scale_only_extra": 0.00032049279338429394,
+    "interaction_extra": 4.054975829103461e-05,
+    "dual_identity_max_abs": 8.881784197001252e-16,
+    "affine_displacement_max_abs": 1.9401124074502896e-06,
+    "Gram_G_raw": [
+      [
+        25.06410324968668,
+        5.3148835571215125
+      ],
+      [
+        5.3148835571215125,
+        2.829589192849877
+      ]
+    ],
+    "Gram_G_per_H": [
+      [
+        0.13054220442545147,
+        0.027681685193341212
+      ],
+      [
+        0.027681685193341212,
+        0.014737443712759776
+      ]
+    ],
+    "sensitivity_weighted_displacement_MSE": 0.0016967407569952345,
+    "original_error_interaction": 0.004286451790377097,
+    "weighted_loss_prediction": 0.0059831925473723315,
+    "weighted_loss_identity_error": 2.1390684874431076e-09
+  },
+  {
+    "backbone": "DLinear",
+    "H": 192,
+    "seed": 2301,
+    "method": "M4_0",
+    "condition": "late",
+    "actual_MSE": 0.29818624084307255,
+    "reference_MSE_OFFLINE": 0.2921300754470692,
+    "extra_MSE": 0.006056165396003341,
+    "relative_extra_MSE": 0.020731057515167253,
+    "extra_CI_low": 0.0034571291087370356,
+    "extra_CI_high": 0.00857345648920047,
+    "relative_CI_low": 0.013907651095224195,
+    "relative_CI_high": 0.026350965005775013,
+    "mean_only_extra": 0.005636561569594496,
+    "scale_only_extra": 0.00038040113505549277,
+    "interaction_extra": 3.9202691353352525e-05,
+    "dual_identity_max_abs": 8.881784197001252e-16,
+    "affine_displacement_max_abs": 1.6495268445743116e-06,
+    "Gram_G_raw": [
+      [
+        25.131793006061077,
+        5.089117089137859
+      ],
+      [
+        5.089117089137859,
+        2.6547943791136444
+      ]
+    ],
+    "Gram_G_per_H": [
+      [
+        0.13089475523990143,
+        0.026505818172593013
+      ],
+      [
+        0.026505818172593013,
+        0.013827054057883564
+      ]
+    ],
+    "sensitivity_weighted_displacement_MSE": 0.0017087017097878045,
+    "original_error_interaction": 0.004347462133410878,
+    "weighted_loss_prediction": 0.006056163843198683,
+    "weighted_loss_identity_error": 1.552804658293272e-09
+  },
+  {
+    "backbone": "DLinear",
+    "H": 192,
+    "seed": 2302,
+    "method": "M2",
+    "condition": "late",
+    "actual_MSE": 0.2973679612317081,
+    "reference_MSE_OFFLINE": 0.2911490727663402,
+    "extra_MSE": 0.006218888465367887,
+    "relative_extra_MSE": 0.021359808589735112,
+    "extra_CI_low": 0.003688365502652898,
+    "extra_CI_high": 0.0087062449334049,
+    "relative_CI_low": 0.014778918687287734,
+    "relative_CI_high": 0.026839724143323786,
+    "mean_only_extra": 0.005836680557400911,
+    "scale_only_extra": 0.00034533039554833343,
+    "interaction_extra": 3.6877512418642815e-05,
+    "dual_identity_max_abs": 8.881784197001252e-16,
+    "affine_displacement_max_abs": 2.433742381180437e-06,
+    "Gram_G_raw": [
+      [
+        24.912570283289078,
+        4.787382034725873
+      ],
+      [
+        4.787382034725873,
+        2.2763339959656803
+      ]
+    ],
+    "Gram_G_per_H": [
+      [
+        0.12975297022546395,
+        0.02493428143086392
+      ],
+      [
+        0.02493428143086392,
+        0.011855906228987918
+      ]
+    ],
+    "sensitivity_weighted_displacement_MSE": 0.0016804246334337423,
+    "original_error_interaction": 0.004538466447778879,
+    "weighted_loss_prediction": 0.006218891081212621,
+    "weighted_loss_identity_error": 2.6158447335306034e-09
+  },
+  {
+    "backbone": "DLinear",
+    "H": 192,
+    "seed": 2302,
+    "method": "M3",
+    "condition": "late",
+    "actual_MSE": 0.297399695678278,
+    "reference_MSE_OFFLINE": 0.29124907698272984,
+    "extra_MSE": 0.006150618695548166,
+    "relative_extra_MSE": 0.021118071031390354,
+    "extra_CI_low": 0.003690741550519668,
+    "extra_CI_high": 0.008621653522559601,
+    "relative_CI_low": 0.014770912960048796,
+    "relative_CI_high": 0.026572820578748803,
+    "mean_only_extra": 0.005822121796689098,
+    "scale_only_extra": 0.0002903426215154679,
+    "interaction_extra": 3.815427734360056e-05,
+    "dual_identity_max_abs": 8.881784197001252e-16,
+    "affine_displacement_max_abs": 2.0881171603481796e-06,
+    "Gram_G_raw": [
+      [
+        24.8430104825664,
+        5.000893021208173
+      ],
+      [
+        5.000893021208173,
+        2.4323216456941052
+      ]
+    ],
+    "Gram_G_per_H": [
+      [
+        0.1293906795967,
+        0.026046317818792564
+      ],
+      [
+        0.026046317818792564,
+        0.012668341904656799
+      ]
+    ],
+    "sensitivity_weighted_displacement_MSE": 0.0016697276576613533,
+    "original_error_interaction": 0.004480893231791909,
+    "weighted_loss_prediction": 0.006150620889453263,
+    "weighted_loss_identity_error": 2.1939050966549023e-09
+  },
+  {
+    "backbone": "DLinear",
+    "H": 192,
+    "seed": 2302,
+    "method": "M4_0",
+    "condition": "late",
+    "actual_MSE": 0.2973680164981661,
+    "reference_MSE_OFFLINE": 0.2911491307870993,
+    "extra_MSE": 0.006218885711066782,
+    "relative_extra_MSE": 0.021359794873007185,
+    "extra_CI_low": 0.0036883309457070978,
+    "extra_CI_high": 0.008706273451285416,
+    "relative_CI_low": 0.01477876512089401,
+    "relative_CI_high": 0.026839707827337113,
+    "mean_only_extra": 0.005836680237072791,
+    "scale_only_extra": 0.0003453250884750172,
+    "interaction_extra": 3.6880385518973095e-05,
+    "dual_identity_max_abs": 8.881784197001252e-16,
+    "affine_displacement_max_abs": 1.8446112692235839e-06,
+    "Gram_G_raw": [
+      [
+        24.91260897811906,
+        4.787602954757673
+      ],
+      [
+        4.787602954757673,
+        2.2764937586473954
+      ]
+    ],
+    "Gram_G_per_H": [
+      [
+        0.12975317176103676,
+        0.024935432056029546
+      ],
+      [
+        0.024935432056029546,
+        0.011856738326288517
+      ]
+    ],
+    "sensitivity_weighted_displacement_MSE": 0.0016804338079773557,
+    "original_error_interaction": 0.004538450745467303,
+    "weighted_loss_prediction": 0.006218884553444658,
+    "weighted_loss_identity_error": 1.1576221240275353e-09
+  },
+  {
+    "backbone": "DLinear",
+    "H": 192,
+    "seed": 2303,
+    "method": "M2",
+    "condition": "late",
+    "actual_MSE": 0.29739531598279706,
+    "reference_MSE_OFFLINE": 0.29097161163579255,
+    "extra_MSE": 0.006423704347004489,
+    "relative_extra_MSE": 0.022076739070493935,
+    "extra_CI_low": 0.003825251225809151,
+    "extra_CI_high": 0.008989103520935538,
+    "relative_CI_low": 0.015342322122188378,
+    "relative_CI_high": 0.027738407023075073,
+    "mean_only_extra": 0.006041532125223304,
+    "scale_only_extra": 0.0003437877357628554,
+    "interaction_extra": 3.838448601832966e-05,
+    "dual_identity_max_abs": 8.881784197001252e-16,
+    "affine_displacement_max_abs": 2.361004329931582e-06,
+    "Gram_G_raw": [
+      [
+        26.62909457991619,
+        4.983051583758351
+      ],
+      [
+        4.983051583758351,
+        2.296530450960015
+      ]
+    ],
+    "Gram_G_per_H": [
+      [
+        0.1386932009370635,
+        0.025953393665408078
+      ],
+      [
+        0.025953393665408078,
+        0.011961096098750077
+      ]
+    ],
+    "sensitivity_weighted_displacement_MSE": 0.0017907949065571417,
+    "original_error_interaction": 0.004632911908494079,
+    "weighted_loss_prediction": 0.006423706815051221,
+    "weighted_loss_identity_error": 2.468046732262419e-09
+  },
+  {
+    "backbone": "DLinear",
+    "H": 192,
+    "seed": 2303,
+    "method": "M3",
+    "condition": "late",
+    "actual_MSE": 0.29742656551633956,
+    "reference_MSE_OFFLINE": 0.2910725585996348,
+    "extra_MSE": 0.006354006916704735,
+    "relative_extra_MSE": 0.021829632265144443,
+    "extra_CI_low": 0.0038273616103033114,
+    "extra_CI_high": 0.008900849443683837,
+    "relative_CI_low": 0.015326261402601689,
+    "relative_CI_high": 0.02750123271140869,
+    "mean_only_extra": 0.006025978830461789,
+    "scale_only_extra": 0.00028829540414159914,
+    "interaction_extra": 3.97326821013459e-05,
+    "dual_identity_max_abs": 8.881784197001252e-16,
+    "affine_displacement_max_abs": 2.3886388635374622e-06,
+    "Gram_G_raw": [
+      [
+        26.551111950116436,
+        5.2077699689246995
+      ],
+      [
+        5.2077699689246995,
+        2.448785869662829
+      ]
+    ],
+    "Gram_G_per_H": [
+      [
+        0.13828704140685644,
+        0.02712380192148281
+      ],
+      [
+        0.02712380192148281,
+        0.012754093071160566
+      ]
+    ],
+    "sensitivity_weighted_displacement_MSE": 0.0017794332213863745,
+    "original_error_interaction": 0.004574575783568315,
+    "weighted_loss_prediction": 0.00635400900495469,
+    "weighted_loss_identity_error": 2.088249954901311e-09
+  },
+  {
+    "backbone": "DLinear",
+    "H": 192,
+    "seed": 2303,
+    "method": "M4_0",
+    "condition": "late",
+    "actual_MSE": 0.29739537072501265,
+    "reference_MSE_OFFLINE": 0.29097167051207473,
+    "extra_MSE": 0.006423700212937936,
+    "relative_extra_MSE": 0.022076720395607603,
+    "extra_CI_low": 0.0038252151962325114,
+    "extra_CI_high": 0.008989130026078842,
+    "relative_CI_low": 0.015342162165094092,
+    "relative_CI_high": 0.027738411897970272,
+    "mean_only_extra": 0.00604153071113553,
+    "scale_only_extra": 0.00034378214484996616,
+    "interaction_extra": 3.8387356952440205e-05,
+    "dual_identity_max_abs": 8.881784197001252e-16,
+    "affine_displacement_max_abs": 1.6769550827567398e-06,
+    "Gram_G_raw": [
+      [
+        26.62913880854188,
+        4.983285460855418
+      ],
+      [
+        4.983285460855418,
+        2.2966866060919844
+      ]
+    ],
+    "Gram_G_per_H": [
+      [
+        0.13869343129448897,
+        0.025954611775288638
+      ],
+      [
+        0.025954611775288638,
+        0.011961909406729086
+      ]
+    ],
+    "sensitivity_weighted_displacement_MSE": 0.001790804440120204,
+    "original_error_interaction": 0.004632894468378213,
+    "weighted_loss_prediction": 0.006423698908498417,
+    "weighted_loss_identity_error": 1.3044395182071344e-09
+  },
+  {
+    "backbone": "PatchTST",
+    "H": 96,
+    "seed": 2301,
+    "method": "M2",
+    "condition": "late",
+    "actual_MSE": 0.24330380258125234,
+    "reference_MSE_OFFLINE": 0.2243811271303309,
+    "extra_MSE": 0.018922675450921383,
+    "relative_extra_MSE": 0.08433274087232043,
+    "extra_CI_low": 0.012678469517495216,
+    "extra_CI_high": 0.02756598969616741,
+    "relative_CI_low": 0.06545128842046358,
+    "relative_CI_high": 0.1028907071501013,
+    "mean_only_extra": 0.019772264123143403,
+    "scale_only_extra": -0.0004844836583210292,
+    "interaction_extra": -0.00036510501390099045,
+    "dual_identity_max_abs": 8.881784197001252e-16
+  },
+  {
+    "backbone": "PatchTST",
+    "H": 96,
+    "seed": 2301,
+    "method": "M3",
+    "condition": "late",
+    "actual_MSE": 0.24261596525088502,
+    "reference_MSE_OFFLINE": 0.22555994756754275,
+    "extra_MSE": 0.017056017683342303,
+    "relative_extra_MSE": 0.07561633998977131,
+    "extra_CI_low": 0.011702290239393943,
+    "extra_CI_high": 0.02420523050422175,
+    "relative_CI_low": 0.05829452463687725,
+    "relative_CI_high": 0.09236376851817892,
+    "mean_only_extra": 0.01837217150259596,
+    "scale_only_extra": -0.0011268548440812641,
+    "interaction_extra": -0.00018929897517239535,
+    "dual_identity_max_abs": 8.881784197001252e-16
+  },
+  {
+    "backbone": "PatchTST",
+    "H": 96,
+    "seed": 2301,
+    "method": "M4_8",
+    "condition": "late",
+    "actual_MSE": 0.24826508921704674,
+    "reference_MSE_OFFLINE": 0.23606346910039744,
+    "extra_MSE": 0.012201620116649324,
+    "relative_extra_MSE": 0.05168787937899867,
+    "extra_CI_low": 0.008047318680751214,
+    "extra_CI_high": 0.017485846037588057,
+    "relative_CI_low": 0.035636272010392704,
+    "relative_CI_high": 0.06682792181425766,
+    "mean_only_extra": 0.013402396583310335,
+    "scale_only_extra": -0.0010146200226844146,
+    "interaction_extra": -0.00018615644397659763,
+    "dual_identity_max_abs": 8.881784197001252e-16
+  },
+  {
+    "backbone": "PatchTST",
+    "H": 96,
+    "seed": 2302,
+    "method": "M2",
+    "condition": "late",
+    "actual_MSE": 0.24893204304458105,
+    "reference_MSE_OFFLINE": 0.22298938506885652,
+    "extra_MSE": 0.02594265797572455,
+    "relative_extra_MSE": 0.11634032699679298,
+    "extra_CI_low": 0.018446388880964622,
+    "extra_CI_high": 0.03791026091970599,
+    "relative_CI_low": 0.09598573487631507,
+    "relative_CI_high": 0.13799323686764317,
+    "mean_only_extra": 0.025880742031763104,
+    "scale_only_extra": -0.00023446468347046974,
+    "interaction_extra": 0.00029638062743191415,
+    "dual_identity_max_abs": 9.43689570931383e-16
+  },
+  {
+    "backbone": "PatchTST",
+    "H": 96,
+    "seed": 2302,
+    "method": "M3",
+    "condition": "late",
+    "actual_MSE": 0.2454040396878446,
+    "reference_MSE_OFFLINE": 0.22516678768870543,
+    "extra_MSE": 0.020237251999139165,
+    "relative_extra_MSE": 0.0898767185288325,
+    "extra_CI_low": 0.014189033904240048,
+    "extra_CI_high": 0.029380415749724408,
+    "relative_CI_low": 0.07496847111540468,
+    "relative_CI_high": 0.10604229147128758,
+    "mean_only_extra": 0.02090724215563898,
+    "scale_only_extra": -0.000189507826145207,
+    "interaction_extra": -0.00048048233035461005,
+    "dual_identity_max_abs": 8.881784197001252e-16
+  },
+  {
+    "backbone": "PatchTST",
+    "H": 96,
+    "seed": 2302,
+    "method": "M4_8",
+    "condition": "late",
+    "actual_MSE": 0.24149886657897066,
+    "reference_MSE_OFFLINE": 0.22681793074294843,
+    "extra_MSE": 0.014680935836022284,
+    "relative_extra_MSE": 0.064725640463849,
+    "extra_CI_low": 0.010268946797135923,
+    "extra_CI_high": 0.020363616286733444,
+    "relative_CI_low": 0.049286110808454145,
+    "relative_CI_high": 0.0800702552811257,
+    "mean_only_extra": 0.015396943284467616,
+    "scale_only_extra": -0.000567845989973193,
+    "interaction_extra": -0.00014816145847214217,
+    "dual_identity_max_abs": 6.661338147750939e-16
+  },
+  {
+    "backbone": "PatchTST",
+    "H": 96,
+    "seed": 2303,
+    "method": "M2",
+    "condition": "late",
+    "actual_MSE": 0.24172352881087147,
+    "reference_MSE_OFFLINE": 0.22283613806584976,
+    "extra_MSE": 0.018887390745021743,
+    "relative_extra_MSE": 0.08475910105496612,
+    "extra_CI_low": 0.01290559448285712,
+    "extra_CI_high": 0.027476878599696018,
+    "relative_CI_low": 0.06538704474589521,
+    "relative_CI_high": 0.10412066136064332,
+    "mean_only_extra": 0.020069019235391287,
+    "scale_only_extra": -0.001236434386370547,
+    "interaction_extra": 5.480589600100243e-05,
+    "dual_identity_max_abs": 8.881784197001252e-16
+  },
+  {
+    "backbone": "PatchTST",
+    "H": 96,
+    "seed": 2303,
+    "method": "M3",
+    "condition": "late",
+    "actual_MSE": 0.24114841288861105,
+    "reference_MSE_OFFLINE": 0.22522124045734887,
+    "extra_MSE": 0.015927172431262144,
+    "relative_extra_MSE": 0.07071789676195457,
+    "extra_CI_low": 0.010961738064143044,
+    "extra_CI_high": 0.02311853190615947,
+    "relative_CI_low": 0.0574972946190673,
+    "relative_CI_high": 0.08478815428618326,
+    "mean_only_extra": 0.01613602117328079,
+    "scale_only_extra": -8.719777508696672e-05,
+    "interaction_extra": -0.00012165096693167519,
+    "dual_identity_max_abs": 8.881784197001252e-16
+  },
+  {
+    "backbone": "PatchTST",
+    "H": 96,
+    "seed": 2303,
+    "method": "M4_8",
+    "condition": "late",
+    "actual_MSE": 0.24123127278817313,
+    "reference_MSE_OFFLINE": 0.22955732878016316,
+    "extra_MSE": 0.011673944008009998,
+    "relative_extra_MSE": 0.05085415512562273,
+    "extra_CI_low": 0.007579083436892619,
+    "extra_CI_high": 0.01691358292248633,
+    "relative_CI_low": 0.03754136248532238,
+    "relative_CI_high": 0.06483946308462092,
+    "mean_only_extra": 0.011965032644469027,
+    "scale_only_extra": -0.00034933299078732864,
+    "interaction_extra": 5.8244354328298087e-05,
+    "dual_identity_max_abs": 8.881784197001252e-16
+  }
+]

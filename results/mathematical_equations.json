@@ -1,0 +1,56 @@
+[
+  {
+    "kind": "equation",
+    "tex": "z_j=(x_{\\mathrm{imp}}-\\mu_j)/\\sigma_j,\\qquad q_j=f_\\theta(z_j),\\qquad p_j=\\sigma_j\\odot q_j+\\mu_j.",
+    "word": "z_j=(x_imp−μ_j)/σ_j,   q_j=f_θ(z_j),   p_j=σ_j⊙q_j+μ_j",
+    "number": 1
+  },
+  {
+    "kind": "equation",
+    "tex": "\\Delta p=A+B+C_{\\mathrm{path}}.",
+    "word": "Δp=A+B+C_path",
+    "number": 2
+  },
+  {
+    "kind": "equation",
+    "tex": "A=\\sigma_0\\odot\\Delta q,\\quad B=\\Delta\\sigma\\odot q_0+\\Delta\\mu,\\quad C_{\\mathrm{path}}=\\Delta\\sigma\\odot\\Delta q.",
+    "word": "A=σ_0⊙Δq,   B=Δσ⊙q_0+Δμ,   C_path=Δσ⊙Δq",
+    "number": 3
+  },
+  {
+    "kind": "equation",
+    "tex": "\\Delta\\mathrm{MSE}=\\frac{\\lVert p_1-y\\rVert_F^2-\\lVert p_0-y\\rVert_F^2}{N}=\\frac{\\lVert\\Delta p\\rVert_F^2-2\\langle e_0,\\Delta p\\rangle_F}{N}.",
+    "word": "ΔMSE=(‖p_1−y‖_F^2−‖p_0−y‖_F^2)/N=(‖Δp‖_F^2−2⟨e_0,Δp⟩_F)/N",
+    "number": 4
+  },
+  {
+    "kind": "equation",
+    "tex": "L_{11}-L_{00}=(L_{10}-L_{00})+(L_{01}-L_{00})+(L_{11}-L_{10}-L_{01}+L_{00}).",
+    "word": "L_11−L_00=(L_10−L_00)+(L_01−L_00)+(L_11−L_10−L_01+L_00)",
+    "number": 5
+  },
+  {
+    "kind": "equation",
+    "tex": "p=Wx_{\\mathrm{imp}}+\\sigma b+\\mu c,\\qquad c=\\mathbf1_H-W\\mathbf1_L,\\qquad\\Delta p=c\\Delta\\mu+b\\Delta\\sigma.",
+    "word": "p=Wx_imp+σb+μc,   c=1_H−W1_L,   Δp=cΔμ+bΔσ",
+    "number": 6
+  },
+  {
+    "kind": "equation",
+    "tex": "G=\\begin{bmatrix}c^\\top c&c^\\top b\\\\b^\\top c&b^\\top b\\end{bmatrix},\\qquad\\frac{\\lVert\\Delta p\\rVert_2^2}{H}=\\frac{[\\Delta\\mu,\\Delta\\sigma]G[\\Delta\\mu,\\Delta\\sigma]^\\top}{H}.",
+    "word": "G=[■(c^T c&c^T b@b^T c&b^T b)],   ‖Δp‖_2^2/H=([Δμ,Δσ]G[Δμ,Δσ]^T)/H",
+    "number": 7
+  },
+  {
+    "kind": "equation",
+    "tex": "\\operatorname{Var}_{X}\\!\\left(\\frac1{n_{\\mathrm{obs}}}\\sum_{i\\in\\mathcal O}X_{t_i}\\right)=\\frac1{n_{\\mathrm{obs}}^2}\\sum_{i,j\\in\\mathcal O}K(t_i,t_j).",
+    "word": "Var_X((∑_(i∈O) X_(t_i))/n_obs)=(∑_(i,j∈O) K(t_i,t_j))/(n_obs^2)",
+    "number": 8
+  },
+  {
+    "kind": "equation",
+    "tex": "\\lambda=\\frac{n_{\\mathrm{obs}}}{n_{\\mathrm{obs}}+\\kappa},\\quad\\mu=\\lambda\\mu_{\\mathrm{obs}}+(1-\\lambda)\\mu_{\\mathrm{train}},\\quad r_2=\\lambda r_{2,\\mathrm{obs}}+(1-\\lambda)r_{2,\\mathrm{train}}.",
+    "word": "λ=n_obs/(n_obs+κ),   μ=λμ_obs+(1−λ)μ_train,   r_2=λr_(2,obs)+(1−λ)r_(2,train)",
+    "number": 9
+  }
+]

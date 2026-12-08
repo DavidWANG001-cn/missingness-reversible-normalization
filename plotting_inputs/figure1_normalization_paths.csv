@@ -1,0 +1,12 @@
+node,x,y
+"Available history $x,m$",1.25,5.5
+Shared filled input $x_{\mathrm{imp}}$,1.25,3
+Complete history OFFLINE only,1.25,0.5
+"Actual statistics $\mu_1,\sigma_1$",4.9,5.5
+"Reference statistics $\mu_0,\sigma_0$",4.9,0.5
+Normalize $z_1=(x_{\mathrm{imp}}-\mu_1)/\sigma_1$,4.9,4.1
+Normalize $z_0=(x_{\mathrm{imp}}-\mu_0)/\sigma_0$,4.9,1.9
+Frozen backbone $q_1=f_\theta(z_1)$,8.15,4.1
+Frozen backbone $q_0=f_\theta(z_0)$,8.15,1.9
+Inverse transform $p_1=\sigma_1q_1+\mu_1$,11.4,4.1
+Inverse transform $p_0=\sigma_0q_0+\mu_0$,11.4,1.9

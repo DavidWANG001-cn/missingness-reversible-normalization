@@ -1,0 +1,110 @@
+[
+  {
+    "model": "dlinear",
+    "url": "https://raw.githubusercontent.com/cure-lab/LTSF-Linear/main/models/DLinear.py",
+    "file": "experiments\\task005\\vendor\\dlinear\\models\\DLinear.py",
+    "sha256": "0893b53cb6473d6bdca7aeca514cb3ee12efa6df227c29c4469571c9711451cc",
+    "license": "Apache-2.0",
+    "version_basis": "official main-branch file snapshot SHA256; commit identifier not claimed",
+    "original_task004_file": "experiments\\task004\\vendor\\dlinear\\models\\DLinear.py",
+    "copied_file_sha256": "0893b53cb6473d6bdca7aeca514cb3ee12efa6df227c29c4469571c9711451cc",
+    "copied_bytes_equal_original": true,
+    "third_party_scripts_executed": false
+  },
+  {
+    "model": "dlinear",
+    "url": "https://raw.githubusercontent.com/cure-lab/LTSF-Linear/main/LICENSE",
+    "file": "experiments\\task005\\vendor\\dlinear\\LICENSE",
+    "sha256": "195440db73029b048f34f3a8509add1611d6608e1edafb766eb398a65300f7a2",
+    "license": "Apache-2.0",
+    "version_basis": "official main-branch file snapshot SHA256; commit identifier not claimed",
+    "original_task004_file": "experiments\\task004\\vendor\\dlinear\\LICENSE",
+    "copied_file_sha256": "195440db73029b048f34f3a8509add1611d6608e1edafb766eb398a65300f7a2",
+    "copied_bytes_equal_original": true,
+    "third_party_scripts_executed": false
+  },
+  {
+    "model": "dlinear",
+    "url": "https://raw.githubusercontent.com/cure-lab/LTSF-Linear/main/data_provider/data_loader.py",
+    "file": "experiments\\task005\\vendor\\dlinear\\data_provider\\data_loader.py",
+    "sha256": "5ad8b4c7ef1c0b4ffa4446d0070a1d23d1f0bf2918dde3b5ae57f5fc91be6523",
+    "license": "Apache-2.0",
+    "version_basis": "official main-branch file snapshot SHA256; commit identifier not claimed",
+    "original_task004_file": "experiments\\task004\\vendor\\dlinear\\data_provider\\data_loader.py",
+    "copied_file_sha256": "5ad8b4c7ef1c0b4ffa4446d0070a1d23d1f0bf2918dde3b5ae57f5fc91be6523",
+    "copied_bytes_equal_original": true,
+    "third_party_scripts_executed": false
+  },
+  {
+    "model": "patchtst",
+    "url": "https://raw.githubusercontent.com/yuqinie98/PatchTST/main/LICENSE",
+    "file": "experiments\\task005\\vendor\\patchtst\\LICENSE",
+    "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "license": "Apache-2.0",
+    "version_basis": "official main-branch file snapshot SHA256; commit identifier not claimed",
+    "original_task004_file": "experiments\\task004\\vendor\\patchtst\\LICENSE",
+    "copied_file_sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "copied_bytes_equal_original": true,
+    "third_party_scripts_executed": false
+  },
+  {
+    "model": "patchtst",
+    "url": "https://raw.githubusercontent.com/yuqinie98/PatchTST/main/PatchTST_supervised/layers/PatchTST_backbone.py",
+    "file": "experiments\\task005\\vendor\\patchtst\\layers\\PatchTST_backbone.py",
+    "sha256": "df67173153787c2356bdfb6491159cd754332ef7382986efe879e1fbea8ebf26",
+    "license": "Apache-2.0",
+    "version_basis": "official main-branch file snapshot SHA256; commit identifier not claimed",
+    "original_task004_file": "experiments\\task004\\vendor\\patchtst\\layers\\PatchTST_backbone.py",
+    "copied_file_sha256": "df67173153787c2356bdfb6491159cd754332ef7382986efe879e1fbea8ebf26",
+    "copied_bytes_equal_original": true,
+    "third_party_scripts_executed": false
+  },
+  {
+    "model": "patchtst",
+    "url": "https://raw.githubusercontent.com/yuqinie98/PatchTST/main/PatchTST_supervised/layers/PatchTST_layers.py",
+    "file": "experiments\\task005\\vendor\\patchtst\\layers\\PatchTST_layers.py",
+    "sha256": "21c06c70a90c60ee2a269b5c600c702834dea22cdfd72915e6b0f8b4a28db3f6",
+    "license": "Apache-2.0",
+    "version_basis": "official main-branch file snapshot SHA256; commit identifier not claimed",
+    "original_task004_file": "experiments\\task004\\vendor\\patchtst\\layers\\PatchTST_layers.py",
+    "copied_file_sha256": "21c06c70a90c60ee2a269b5c600c702834dea22cdfd72915e6b0f8b4a28db3f6",
+    "copied_bytes_equal_original": true,
+    "third_party_scripts_executed": false
+  },
+  {
+    "model": "patchtst",
+    "url": "https://raw.githubusercontent.com/yuqinie98/PatchTST/main/PatchTST_supervised/layers/RevIN.py",
+    "file": "experiments\\task005\\vendor\\patchtst\\layers\\RevIN.py",
+    "sha256": "e64c0ccded9228b347134e7368420d3fb10f70c75145b5ff2d8bdd8c3af59df6",
+    "license": "Apache-2.0",
+    "version_basis": "official main-branch file snapshot SHA256; commit identifier not claimed",
+    "original_task004_file": "experiments\\task004\\vendor\\patchtst\\layers\\RevIN.py",
+    "copied_file_sha256": "e64c0ccded9228b347134e7368420d3fb10f70c75145b5ff2d8bdd8c3af59df6",
+    "copied_bytes_equal_original": true,
+    "third_party_scripts_executed": false
+  },
+  {
+    "model": "itransformer",
+    "url": "https://raw.githubusercontent.com/thuml/iTransformer/main/LICENSE",
+    "file": "experiments\\task005\\vendor\\itransformer\\LICENSE",
+    "sha256": "29d2a4c09fa577780522219dc248466977f77cd420354c5e9a0e86550be2b849",
+    "license": "MIT",
+    "version_basis": "official main-branch file snapshot SHA256; commit identifier not claimed",
+    "original_task004_file": "experiments\\task004\\vendor\\itransformer\\LICENSE",
+    "copied_file_sha256": "29d2a4c09fa577780522219dc248466977f77cd420354c5e9a0e86550be2b849",
+    "copied_bytes_equal_original": true,
+    "third_party_scripts_executed": false
+  },
+  {
+    "model": "itransformer",
+    "url": "https://raw.githubusercontent.com/thuml/iTransformer/main/model/iTransformer.py",
+    "file": "experiments\\task005\\vendor\\itransformer\\model\\iTransformer.py",
+    "sha256": "6f34777a5a12c253a293f79e7e1fd5b6f79ac100b443951e051e269e7e2542db",
+    "license": "MIT",
+    "version_basis": "official main-branch file snapshot SHA256; commit identifier not claimed",
+    "original_task004_file": "experiments\\task004\\vendor\\itransformer\\model\\iTransformer.py",
+    "copied_file_sha256": "6f34777a5a12c253a293f79e7e1fd5b6f79ac100b443951e051e269e7e2542db",
+    "copied_bytes_equal_original": true,
+    "third_party_scripts_executed": false
+  }
+]

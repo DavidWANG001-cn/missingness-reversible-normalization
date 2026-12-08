@@ -1,0 +1,59 @@
+{
+  "UTC": "2026-12-03T02:59:50.236236+00:00",
+  "datasets": [
+    "ETTh1",
+    "Weather"
+  ],
+  "backbones": [
+    "DLinear",
+    "PatchTST"
+  ],
+  "seeds": [
+    2301,
+    2302,
+    2303
+  ],
+  "kappa_candidates": [
+    0,
+    8,
+    32,
+    96
+  ],
+  "new_kappa": [
+    8,
+    32,
+    96
+  ],
+  "reused_kappa0": "Task025M4 checkpoint plus selected-best-validation metrics, no repeatedfit",
+  "training": "EXACTTask025sixcellmixture, windowlocalLOCF, cachedsameinput/masks/origins/targetcoordinates, sameAdam.001clip1batch128/64min8max40patience6delta1e-6; samebaseinitialhash",
+  "selection": "eachdataset/backbone meanof3seed bestvalidationMSE(equal6conditions); minimum, exacttie smallerkappa. Save immutable selection before anynewexplorationevaluation; no midexperiment score-basedstopping",
+  "exploration": "selectedkappa only; if0reuseTask025scores/diagnostics; unselectedpositivekappasvalidationonly, noexplorationselection",
+  "summary_metrics": [
+    "equal6MSE",
+    "equal5missingMSE",
+    "terminalMSE",
+    "cleanMSEandcost",
+    "MAE",
+    "perseed",
+    "statistic_estimationrisk",
+    "oracleextra",
+    "location_scaleinteraction",
+    "resources"
+  ],
+  "diagnostic_scope": "M2/M3reuseTask025exactarrays; selectedM4onlynewforwardifpositive; completecompetitor simplificationnotassumed",
+  "primary_fit_cap": 36,
+  "competitor_fit_cap": 12,
+  "total_core_fit_cap": 48,
+  "GPU_training_total_cap_s": 10800,
+  "CPU_mechanism_cap_s": 3600,
+  "competitor_env_audit_cap_s": 3600,
+  "minimal_test_limit": "competitor CPUtests<=120s, GPUpreflight <=60s, zerooptimizerformal count; all charged separately",
+  "extra_hyperparameter_fits": 0,
+  "independent_confirmation": "ETTm2sealednodynamiclabelsorhashorscore; futureprotocolonly",
+  "data_scope": "ETTh1Weatheroldexploration, notindependentconfirmation",
+  "practical_threshold": 0.02,
+  "bootstrap": "200 paired8originblocks rng260026; dependentwindowCI descriptive",
+  "new_method": "noneautomatically; onlyifdeployablegapsremainbothsources>=2seeds andcoverageconnection andordinarycontrolinsufficiency",
+  "paper_form": "Aempiricaldefault,Bonlynecessitysupported, independentpapercontributionnotassumed",
+  "Task027_started": false
+}

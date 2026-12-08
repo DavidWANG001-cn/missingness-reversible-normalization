@@ -1,0 +1,13 @@
+# OBSERVED environment only, not a tested universal installation lock.
+# Standard-library static verifier needs none of these dependencies.
+# Python 3.13.9 / Windows / CUDA 13.0 observed; wheel availability unverified.
+torch==2.14.1+cu130
+numpy==2.5.5
+matplotlib==3.11.2
+Pillow==13.0.0
+einops==0.8.1
+omegaconf==2.3.0
+PyYAML==6.0.4
+antlr4-python3-runtime==4.9.3
+packaging==25.0
+# CoIFNet local packaging 25.0; common environment recorded 26.4.

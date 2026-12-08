@@ -1,0 +1,509 @@
+[
+  {
+    "kind": "table",
+    "title": "Notation",
+    "columns": [
+      "Symbol",
+      "Definition"
+    ],
+    "rows": [
+      [
+        "L, H, C",
+        "History steps, forecast steps and channels; L=96 and H=96 or 192."
+      ],
+      [
+        "M, N",
+        "Evaluated forecast origins and total forecast elements; N=MHC."
+      ],
+      [
+        "x, m, x_imp, y",
+        "Complete history, observation mask, shared filled history and future target."
+      ],
+      [
+        "μⱼ, σⱼ",
+        "Per-channel statistic vectors; j=0 offline reference and j=1 available-history path."
+      ],
+      [
+        "zⱼ, qⱼ, pⱼ",
+        "Normalized L×C input, H×C backbone output and H×C forecast."
+      ],
+      [
+        "Δp, e₀",
+        "p₁−p₀ and y−p₀, concatenated over evaluated origins when scoring."
+      ],
+      [
+        "A, B, C_path",
+        "Backbone-output, inverse-statistic and interaction displacement terms."
+      ],
+      [
+        "1_L, 1_H",
+        "All-one column vectors of lengths L and H."
+      ],
+      [
+        "W, b, c, G",
+        "Fixed H×L temporal operator, H-vector bias, H-vector location sensitivity and 2×2 Gram matrix."
+      ],
+      [
+        "O, n_obs",
+        "Fixed set of observed time indices and its cardinality, per window/channel."
+      ],
+      [
+        "κ, λ, ε",
+        "Shrinkage parameter, count weight and numerical stabilizer ε=10⁻⁵."
+      ]
+    ],
+    "widths": [
+      1.2,
+      5.3
+    ]
+  },
+  {
+    "kind": "table",
+    "title": "Table 1. Variables and nominal physical durations",
+    "columns": [
+      "Dataset",
+      "Channels",
+      "Nominal interval",
+      "L=96 history",
+      "H=96 forecast",
+      "H=192 forecast"
+    ],
+    "rows": [
+      [
+        "ETTh1",
+        "7",
+        "1 hour",
+        "96 hours",
+        "96 hours",
+        "not evaluated"
+      ],
+      [
+        "Weather",
+        "21",
+        "10 minutes",
+        "16 hours",
+        "16 hours",
+        "not evaluated"
+      ],
+      [
+        "ETTm2",
+        "7",
+        "15 minutes",
+        "24 hours",
+        "24 hours",
+        "48 hours"
+      ]
+    ],
+    "widths": [
+      0.8,
+      0.8,
+      0.95,
+      1,
+      1.1,
+      1.1
+    ]
+  },
+  {
+    "kind": "table",
+    "title": "Table 2. Temporal roles and evaluated origins",
+    "columns": [
+      "Source / H",
+      "Train end",
+      "Validation end",
+      "Eval interval",
+      "Origins train / val / eval"
+    ],
+    "rows": [
+      [
+        "ETTh1 / 96",
+        "8640",
+        "10080",
+        "14160:17420",
+        "2113 / 57 / 132"
+      ],
+      [
+        "Weather / 96",
+        "36887",
+        "39521",
+        "47400:52696",
+        "2810 / 106 / 217"
+      ],
+      [
+        "ETTm2 / 96",
+        "34560",
+        "46080",
+        "46080:57600",
+        "2865 / 477 / 477"
+      ],
+      [
+        "ETTm2 / 192",
+        "34560",
+        "46080",
+        "46080:57600",
+        "2857 / 473 / 473"
+      ]
+    ],
+    "widths": null
+  },
+  {
+    "kind": "table",
+    "title": "Table 3. Frozen κ choices by selection objective",
+    "columns": [
+      "Source",
+      "Backbone",
+      "H",
+      "Moment kappa",
+      "Forecast kappa"
+    ],
+    "rows": [
+      [
+        "ETTh1",
+        "DLinear",
+        "96",
+        "0",
+        "32"
+      ],
+      [
+        "ETTh1",
+        "PatchTST",
+        "96",
+        "0",
+        "8"
+      ],
+      [
+        "Weather",
+        "DLinear",
+        "96",
+        "0",
+        "96"
+      ],
+      [
+        "Weather",
+        "PatchTST",
+        "96",
+        "0",
+        "96"
+      ],
+      [
+        "ETTm2",
+        "DLinear",
+        "96",
+        "0",
+        "0"
+      ],
+      [
+        "ETTm2",
+        "DLinear",
+        "192",
+        "0",
+        "0"
+      ],
+      [
+        "ETTm2",
+        "PatchTST",
+        "96",
+        "0",
+        "8"
+      ]
+    ],
+    "widths": null
+  },
+  {
+    "kind": "table",
+    "title": "Table 4. Representative complete pipelines, equal-condition means",
+    "columns": [
+      "Dataset / H",
+      "Backbone",
+      "Method",
+      "MSE",
+      "MAE"
+    ],
+    "rows": [
+      [
+        "ETTh1 / 96",
+        "DLinear",
+        "M2",
+        "0.590173",
+        "0.512346"
+      ],
+      [
+        "ETTh1 / 96",
+        "DLinear",
+        "M4 selected",
+        "0.578005",
+        "0.506320"
+      ],
+      [
+        "ETTh1 / 96",
+        "PatchTST",
+        "M2",
+        "0.567036",
+        "0.511156"
+      ],
+      [
+        "ETTh1 / 96",
+        "PatchTST",
+        "M4 selected",
+        "0.554619",
+        "0.502102"
+      ],
+      [
+        "ETTh1 / 96",
+        "CoIFNet",
+        "native",
+        "0.593105",
+        "0.516181"
+      ],
+      [
+        "Weather / 96",
+        "DLinear",
+        "M2",
+        "0.278724",
+        "0.289959"
+      ],
+      [
+        "Weather / 96",
+        "DLinear",
+        "M4 selected",
+        "0.293946",
+        "0.332798"
+      ],
+      [
+        "Weather / 96",
+        "PatchTST",
+        "M2",
+        "0.265705",
+        "0.279615"
+      ],
+      [
+        "Weather / 96",
+        "PatchTST",
+        "M4 selected",
+        "0.248764",
+        "0.288806"
+      ],
+      [
+        "Weather / 96",
+        "CoIFNet",
+        "native",
+        "0.226724",
+        "0.244299"
+      ],
+      [
+        "ETTm2 / 96",
+        "DLinear",
+        "M2",
+        "0.196746",
+        "0.281936"
+      ],
+      [
+        "ETTm2 / 96",
+        "DLinear",
+        "M4 selected",
+        "0.196746",
+        "0.281937"
+      ],
+      [
+        "ETTm2 / 96",
+        "PatchTST",
+        "M2",
+        "0.204742",
+        "0.287960"
+      ],
+      [
+        "ETTm2 / 96",
+        "PatchTST",
+        "M4 selected",
+        "0.198071",
+        "0.290479"
+      ],
+      [
+        "ETTm2 / 96",
+        "CoIFNet",
+        "native",
+        "0.180213",
+        "0.258576"
+      ],
+      [
+        "ETTm2 / 192",
+        "DLinear",
+        "M2",
+        "0.260852",
+        "0.322777"
+      ],
+      [
+        "ETTm2 / 192",
+        "DLinear",
+        "M4 selected",
+        "0.260851",
+        "0.322777"
+      ],
+      [
+        "ETTm2 / 192",
+        "PatchTST",
+        "M2",
+        "not evaluated",
+        "not evaluated"
+      ],
+      [
+        "ETTm2 / 192",
+        "PatchTST",
+        "M4 selected",
+        "not evaluated",
+        "not evaluated"
+      ],
+      [
+        "ETTm2 / 192",
+        "CoIFNet",
+        "native",
+        "0.243255",
+        "0.299412"
+      ]
+    ],
+    "widths": [
+      1.05,
+      0.9,
+      1.3,
+      0.85,
+      0.85
+    ]
+  },
+  {
+    "kind": "table",
+    "title": "Table 5. Primary and secondary paired effects (%)",
+    "columns": [
+      "Task",
+      "Seed",
+      "H1 extra",
+      "Kappa",
+      "H2 gain",
+      "Clean cost"
+    ],
+    "rows": [
+      [
+        "DLinear H96",
+        "2301",
+        "3.77109",
+        "0",
+        "0.000",
+        "0.000"
+      ],
+      [
+        "DLinear H96",
+        "2302",
+        "4.03493",
+        "0",
+        "0.000",
+        "0.000"
+      ],
+      [
+        "DLinear H96",
+        "2303",
+        "3.37070",
+        "0",
+        "0.000",
+        "0.000"
+      ],
+      [
+        "DLinear H192",
+        "2301",
+        "2.07311",
+        "0",
+        "0.000",
+        "0.000"
+      ],
+      [
+        "DLinear H192",
+        "2302",
+        "2.13598",
+        "0",
+        "0.000",
+        "0.000"
+      ],
+      [
+        "DLinear H192",
+        "2303",
+        "2.20767",
+        "0",
+        "0.000",
+        "0.000"
+      ],
+      [
+        "PatchTST H96",
+        "2301",
+        "8.43327",
+        "8",
+        "-0.144",
+        "-2.786"
+      ],
+      [
+        "PatchTST H96",
+        "2302",
+        "11.63403",
+        "8",
+        "0.658",
+        "-4.015"
+      ],
+      [
+        "PatchTST H96",
+        "2303",
+        "8.47591",
+        "8",
+        "3.059",
+        "-7.119"
+      ]
+    ],
+    "widths": null
+  },
+  {
+    "kind": "table",
+    "title": "Table 6. Practical implications within the evaluated scope",
+    "columns": [
+      "Condition",
+      "Supported interpretation",
+      "Boundary"
+    ],
+    "rows": [
+      [
+        "Point versus block",
+        "Equal count does not guarantee equal statistic reliability",
+        "Artificial masks; not a universal model-selection rule"
+      ],
+      [
+        "Terminal versus other positions",
+        "Terminal statistic-path harm can survive matched training",
+        "Primary hypothesis fixes the terminal position"
+      ],
+      [
+        "Observed versus fixed statistics",
+        "Instance statistics can induce signed path effects",
+        "Does not make fixed statistics uniformly preferable"
+      ],
+      [
+        "Complete-history reference",
+        "Useful for offline attribution",
+        "Not available for deployment or a fair competitor"
+      ],
+      [
+        "Kappa selection",
+        "State which validation objective is optimized",
+        "Validation optimum need not improve test loss"
+      ],
+      [
+        "Backbone and horizon",
+        "Report each predeclared result separately",
+        "Three combinations are one confirmation source"
+      ],
+      [
+        "High missingness pressure",
+        "Use as supplementary extrapolation diagnostics",
+        "Do not pool with matched 29/96 confirmation"
+      ]
+    ],
+    "widths": [
+      1.25,
+      2.55,
+      2.7
+    ]
+  }
+]

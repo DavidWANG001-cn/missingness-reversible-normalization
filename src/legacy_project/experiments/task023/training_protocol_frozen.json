@@ -1,0 +1,62 @@
+{
+  "created_utc": "2026-12-02T14:11:53.806252+00:00",
+  "entry_SHA256": "875be3e8900d9b5dce9d6a86c2bd797b50371b68f8bbb662d05306da045adf1c",
+  "datasets": [
+    "ETTh1",
+    "Weather"
+  ],
+  "window": 96,
+  "horizon": 96,
+  "seeds": [
+    2301,
+    2302,
+    2303
+  ],
+  "normalizations": [
+    "N0",
+    "N1",
+    "N2",
+    "N3"
+  ],
+  "affine_all_variants": false,
+  "learnable_normalizer_parameters": 0,
+  "epsilon": 1e-05,
+  "N0": "only frozen Task013 train0:b0 standardization, wrapper mu0 scale1",
+  "N1": "filled full window population variance, detached mean/scale",
+  "N2": "RevON-style supported observation statistics (sum(mask*x)/(n+eps), var/(n+eps), sqrt(var+eps)); input explicitly masked before stats; preserve imputed values at normalized missing positions to isolate statistics path; not complete RevON/CoIFNet",
+  "N3": "N2 plus per-channel fixed scale floor q10 of complete training-window population std, maxsqrt(eps); no tuned floor",
+  "support_fallback": "if true observed count<2: frozen train standardized mean0 scale1 for N1/N2/N3",
+  "PatchTST": "reviewed historical official vendor, layers2 dmodel32 heads4 dff64 patch16 stride8 endpadding, BatchNorm, dropout.1; internal revin=False",
+  "DLinear": "reviewed official shared temporal weights, movingavg25 endpoints repeated12; wrapped N1–N3 are modified DLinear",
+  "optimizer": "Adam",
+  "lr": 0.001,
+  "weight_decay": 0.0,
+  "max_epochs": 40,
+  "minimum_epochs": 8,
+  "patience": 6,
+  "min_delta": 1e-06,
+  "gradient_clip_norm": 1.0,
+  "batch": {
+    "DLinear": 128,
+    "PatchTST": 64
+  },
+  "training_selection": "uniform10cells from5conditions×2imputers, deterministic window cell=(index+epoch+seed)%10; all variants same seed/window order/cell; every window sees all10cells in10epochs",
+  "validation_selection": "mean MSE across10cells, in common frozen train-standardized target coordinates; checkpoint minimum validation, no exploration feedback",
+  "train_origin_stride": {
+    "ETTh1": 4,
+    "Weather": 12
+  },
+  "validation_and_exploration_origin_stride": 24,
+  "exploration": "Task013b3:b4, targets entirely contained, historically seen; no independent confirmation",
+  "LOCF": "entire available past on original timeline, including before lookback start, never future; zero train-mean fallback",
+  "primary_comparisons": "matched seed N1 vsN2; N2 vsN3; full-input cost; equal-weight8corrupted cells; additionally all individual cells, no selection by exploration results",
+  "mechanism": "same frozen checkpoint P00/P10/P01/P11 with paired norm+inverse stats; all arrays stored; N4 clean stats offline not deployable",
+  "uncertainty": "paired per-origin loss; moving time-block bootstrap length8 origins=192steps (>=L+H),200 draws, rng230023, within source/seed; descriptive dependence-aware intervals, no IID window p values",
+  "scale_strata": "perchannel training-window std tertiles, thresholds frozen before scores",
+  "screening": "2%relative extraMSE preliminary; recurrence bothdatasets >=2/3seeds, no threshold changes. Effects fully absorbed by N2/N3 ->B; specific unexplained residual required forA, not displacement alone",
+  "GPU_wall_cap_s": 14400,
+  "CPU_math_cap_s": 5400,
+  "fit_cap": 48,
+  "order": "DLinear24; PatchTST_N1N2_12; PatchTST_N0N3_12 only resource projection passes",
+  "extra_resource_rule": "project2×observed max PatchTST core fit wall×12 <=remaining GPU training budget, CPU RSS<65% and GPUpeak<6GiB; no score-based expansion"
+}

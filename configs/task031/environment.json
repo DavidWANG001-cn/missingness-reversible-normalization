@@ -1,0 +1,12 @@
+{
+  "UTC": "2026-12-07T07:50:22.416627+00:00",
+  "python": "3.13.9 (tags/v3.13.9:8183fa5, Oct 14 2025, 14:09:13) [MSC v.1944 64 bit (AMD64)]",
+  "executable": "[local executable path omitted; recorded Python version retained]",
+  "packages": {
+    "torch": "2.14.1+cu130",
+    "numpy": "2.5.5"
+  },
+  "no_installation": true,
+  "environment_modified": false,
+  "GPU_query": "NVIDIA GeForce RTX 5060 Laptop GPU, 8151 MiB, 591.86"
+}

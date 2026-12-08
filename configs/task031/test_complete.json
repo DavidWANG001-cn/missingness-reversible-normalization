@@ -1,0 +1,10 @@
+{
+  "UTC": "2026-12-07T08:54:37.150613+00:00",
+  "deploy_cells": 588,
+  "mechanism_cases": 45,
+  "extra_offline_cells": 135,
+  "all_cells": 723,
+  "single_frozen_phase": true,
+  "no_posttest_tuning": true,
+  "elapsed_s": 552.7195332000265
+}

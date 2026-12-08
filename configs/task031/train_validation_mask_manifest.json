@@ -1,0 +1,440 @@
+{
+  "UTC": "2026-12-07T08:14:51.279792+00:00",
+  "rows": [
+    {
+      "file": "data\\masks_train_2301_29_point.npy",
+      "sha256": "2ef6af3737178aca07f069cea2eac86aa66b3e89218db9f9844a1ab4fbf800e1",
+      "shape": [
+        1008,
+        862,
+        12
+      ],
+      "observed_perchannel": 67,
+      "seed": 3131301,
+      "role": "train"
+    },
+    {
+      "file": "data\\masks_train_2301_29_block.npy",
+      "sha256": "64879a3104279948cee2e06a7bffe59b40d36da62e8fa84e75642d9a5c4c5176",
+      "shape": [
+        1008,
+        862,
+        12
+      ],
+      "observed_perchannel": 67,
+      "seed": 3131301,
+      "role": "train"
+    },
+    {
+      "file": "data\\masks_train_2301_48_point.npy",
+      "sha256": "a3e8cf27dde36de4b020a0adaa44c315c48f4b5ec2b50288dcb273ba27346e00",
+      "shape": [
+        1008,
+        862,
+        12
+      ],
+      "observed_perchannel": 48,
+      "seed": 3150301,
+      "role": "train"
+    },
+    {
+      "file": "data\\masks_train_2301_48_block.npy",
+      "sha256": "86a61707d92df496c29fa577b6cf0f068ddb43bcca1cbb598f998cae9623d0e0",
+      "shape": [
+        1008,
+        862,
+        12
+      ],
+      "observed_perchannel": 48,
+      "seed": 3150301,
+      "role": "train"
+    },
+    {
+      "file": "data\\masks_train_2301_67_point.npy",
+      "sha256": "d42acd9e56458c58c724d750ec6ca94837c2924537119a75e584e25e50dfd50b",
+      "shape": [
+        1008,
+        862,
+        12
+      ],
+      "observed_perchannel": 29,
+      "seed": 3169301,
+      "role": "train"
+    },
+    {
+      "file": "data\\masks_train_2301_67_block.npy",
+      "sha256": "fc07c4aab033a3ae98ef85a2c097ea8e06e5e239d567a35b8b110de38a0bd76a",
+      "shape": [
+        1008,
+        862,
+        12
+      ],
+      "observed_perchannel": 29,
+      "seed": 3169301,
+      "role": "train"
+    },
+    {
+      "file": "data\\masks_train_2302_29_point.npy",
+      "sha256": "c10dec6ad4faa4eab2e5eb766fea97762f4cec475a1c283cf9025f050f0c0d4a",
+      "shape": [
+        1008,
+        862,
+        12
+      ],
+      "observed_perchannel": 67,
+      "seed": 3131302,
+      "role": "train"
+    },
+    {
+      "file": "data\\masks_train_2302_29_block.npy",
+      "sha256": "bf5777a46340f188e99abf8d7a05821276eae8f7b24c257fcd5b53c4edd63e83",
+      "shape": [
+        1008,
+        862,
+        12
+      ],
+      "observed_perchannel": 67,
+      "seed": 3131302,
+      "role": "train"
+    },
+    {
+      "file": "data\\masks_train_2302_48_point.npy",
+      "sha256": "b91efd2f089ed98fcdbb8e8f6b1efb4605b1358dc9db9aa2f22427cf86f9b1f5",
+      "shape": [
+        1008,
+        862,
+        12
+      ],
+      "observed_perchannel": 48,
+      "seed": 3150302,
+      "role": "train"
+    },
+    {
+      "file": "data\\masks_train_2302_48_block.npy",
+      "sha256": "16f81bc845e5cb1ec25c2fd4f20d51e56512b4681d9db08eae52be0e7431b002",
+      "shape": [
+        1008,
+        862,
+        12
+      ],
+      "observed_perchannel": 48,
+      "seed": 3150302,
+      "role": "train"
+    },
+    {
+      "file": "data\\masks_train_2302_67_point.npy",
+      "sha256": "76874b66a03e7186a168caf599dfc9c549edbf144c350e1842a1f652e1dd8011",
+      "shape": [
+        1008,
+        862,
+        12
+      ],
+      "observed_perchannel": 29,
+      "seed": 3169302,
+      "role": "train"
+    },
+    {
+      "file": "data\\masks_train_2302_67_block.npy",
+      "sha256": "95d42f622d5cab1bdf3d0667432ab9a8b3de6c01822b401bbb5ce93124bdc1d4",
+      "shape": [
+        1008,
+        862,
+        12
+      ],
+      "observed_perchannel": 29,
+      "seed": 3169302,
+      "role": "train"
+    },
+    {
+      "file": "data\\masks_train_2303_29_point.npy",
+      "sha256": "9a5655a0b30f89ca076b7a9404380400d77e7894434b2e1f7f77f051bb6fc0b7",
+      "shape": [
+        1008,
+        862,
+        12
+      ],
+      "observed_perchannel": 67,
+      "seed": 3131303,
+      "role": "train"
+    },
+    {
+      "file": "data\\masks_train_2303_29_block.npy",
+      "sha256": "8558b306c68e67e67164ea32db27f023df4312baf23792dfea077f46af4d170b",
+      "shape": [
+        1008,
+        862,
+        12
+      ],
+      "observed_perchannel": 67,
+      "seed": 3131303,
+      "role": "train"
+    },
+    {
+      "file": "data\\masks_train_2303_48_point.npy",
+      "sha256": "76f42444d0b53203b279072b570c216584fa62eb2cf7351089d7f2cd309a2449",
+      "shape": [
+        1008,
+        862,
+        12
+      ],
+      "observed_perchannel": 48,
+      "seed": 3150303,
+      "role": "train"
+    },
+    {
+      "file": "data\\masks_train_2303_48_block.npy",
+      "sha256": "d64572ffbc416c97b6ffe95932c6831e9b63723564b39e12f96e3d1c074a6afd",
+      "shape": [
+        1008,
+        862,
+        12
+      ],
+      "observed_perchannel": 48,
+      "seed": 3150303,
+      "role": "train"
+    },
+    {
+      "file": "data\\masks_train_2303_67_point.npy",
+      "sha256": "953d2f2b249958b14967f07ec1222ff496326214d2dd854508bbd10d0fcb5b67",
+      "shape": [
+        1008,
+        862,
+        12
+      ],
+      "observed_perchannel": 29,
+      "seed": 3169303,
+      "role": "train"
+    },
+    {
+      "file": "data\\masks_train_2303_67_block.npy",
+      "sha256": "64d2f1dbe8cb8cbf07b7c91d693eb1baaa8c2ac5be884b6e4ce2721b93857c37",
+      "shape": [
+        1008,
+        862,
+        12
+      ],
+      "observed_perchannel": 29,
+      "seed": 3169303,
+      "role": "train"
+    },
+    {
+      "file": "data\\masks_validation_2301_29_point.npy",
+      "sha256": "e0177639c56296e944a57b287ccbb5d50bde895e02d7c04515326ac63137509f",
+      "shape": [
+        70,
+        862,
+        12
+      ],
+      "observed_perchannel": 67,
+      "seed": 3231301,
+      "role": "validation"
+    },
+    {
+      "file": "data\\masks_validation_2301_29_block.npy",
+      "sha256": "de353b2610b421c4df9da3af7de55ddf109d0544c00b1ad4a6f5203111f15765",
+      "shape": [
+        70,
+        862,
+        12
+      ],
+      "observed_perchannel": 67,
+      "seed": 3231301,
+      "role": "validation"
+    },
+    {
+      "file": "data\\masks_validation_2301_48_point.npy",
+      "sha256": "7a16e6f2cede93da8a93a5eedea62c5bf339543b408368ea25ed899171f5056e",
+      "shape": [
+        70,
+        862,
+        12
+      ],
+      "observed_perchannel": 48,
+      "seed": 3250301,
+      "role": "validation"
+    },
+    {
+      "file": "data\\masks_validation_2301_48_block.npy",
+      "sha256": "16b8bcbc156b8acae3c89258f4fd02d07c22db29cbae9e28a1f3c502309a5c0b",
+      "shape": [
+        70,
+        862,
+        12
+      ],
+      "observed_perchannel": 48,
+      "seed": 3250301,
+      "role": "validation"
+    },
+    {
+      "file": "data\\masks_validation_2301_67_point.npy",
+      "sha256": "50f05706553d8ac56bf3f7758cb3c2fdb56867f09b46a73577b1760a431e54de",
+      "shape": [
+        70,
+        862,
+        12
+      ],
+      "observed_perchannel": 29,
+      "seed": 3269301,
+      "role": "validation"
+    },
+    {
+      "file": "data\\masks_validation_2301_67_block.npy",
+      "sha256": "ca4aa40f6dbd55c1787cb06f46018f0ef563b009089fbb968a810ce9cea7da2b",
+      "shape": [
+        70,
+        862,
+        12
+      ],
+      "observed_perchannel": 29,
+      "seed": 3269301,
+      "role": "validation"
+    },
+    {
+      "file": "data\\masks_validation_2302_29_point.npy",
+      "sha256": "3218717d0797d43e5186a326e2da5fa19e0a10855402a4fd75cb275e6cc78d45",
+      "shape": [
+        70,
+        862,
+        12
+      ],
+      "observed_perchannel": 67,
+      "seed": 3231302,
+      "role": "validation"
+    },
+    {
+      "file": "data\\masks_validation_2302_29_block.npy",
+      "sha256": "a1c376d0eb5da8e0eb66edc160cff8323bd87d1019965a1ec4c7266daa7bc8b2",
+      "shape": [
+        70,
+        862,
+        12
+      ],
+      "observed_perchannel": 67,
+      "seed": 3231302,
+      "role": "validation"
+    },
+    {
+      "file": "data\\masks_validation_2302_48_point.npy",
+      "sha256": "d392808e8b147718f64fbc7f0720c117ec2f82d5411e0336a05a2137060e1456",
+      "shape": [
+        70,
+        862,
+        12
+      ],
+      "observed_perchannel": 48,
+      "seed": 3250302,
+      "role": "validation"
+    },
+    {
+      "file": "data\\masks_validation_2302_48_block.npy",
+      "sha256": "46786e0e5cb40c345d2b432c5d3b7ad88c0b60a8d82f26eb35d7c9c2da201fea",
+      "shape": [
+        70,
+        862,
+        12
+      ],
+      "observed_perchannel": 48,
+      "seed": 3250302,
+      "role": "validation"
+    },
+    {
+      "file": "data\\masks_validation_2302_67_point.npy",
+      "sha256": "02199487bc0814089df12266d962207abef07a6f721a94be4325d340a28bdce8",
+      "shape": [
+        70,
+        862,
+        12
+      ],
+      "observed_perchannel": 29,
+      "seed": 3269302,
+      "role": "validation"
+    },
+    {
+      "file": "data\\masks_validation_2302_67_block.npy",
+      "sha256": "bf1e25f76f4480778becc3b31cbfafb0ea71df475a483426e9664191c58ec03e",
+      "shape": [
+        70,
+        862,
+        12
+      ],
+      "observed_perchannel": 29,
+      "seed": 3269302,
+      "role": "validation"
+    },
+    {
+      "file": "data\\masks_validation_2303_29_point.npy",
+      "sha256": "e705af212e8c12470b9d2f71909812f20822c391784acd2389bbc2e3bc47567d",
+      "shape": [
+        70,
+        862,
+        12
+      ],
+      "observed_perchannel": 67,
+      "seed": 3231303,
+      "role": "validation"
+    },
+    {
+      "file": "data\\masks_validation_2303_29_block.npy",
+      "sha256": "3527f926eccd82f73ca280b6d3a14e6527700545d451a49f55b451c4a4dbb606",
+      "shape": [
+        70,
+        862,
+        12
+      ],
+      "observed_perchannel": 67,
+      "seed": 3231303,
+      "role": "validation"
+    },
+    {
+      "file": "data\\masks_validation_2303_48_point.npy",
+      "sha256": "2660e08eef772123834c491cbf9b5a03c36e40dea30b2af3bb11ec1cfd0aef7d",
+      "shape": [
+        70,
+        862,
+        12
+      ],
+      "observed_perchannel": 48,
+      "seed": 3250303,
+      "role": "validation"
+    },
+    {
+      "file": "data\\masks_validation_2303_48_block.npy",
+      "sha256": "6d3bc7fe8b1af6faa369f76ebd54fe0b077faad3a6333287413c7003896c77c7",
+      "shape": [
+        70,
+        862,
+        12
+      ],
+      "observed_perchannel": 48,
+      "seed": 3250303,
+      "role": "validation"
+    },
+    {
+      "file": "data\\masks_validation_2303_67_point.npy",
+      "sha256": "74cd7b7d72f8be9df2dff62e452fa662a073ba67963e2483ef516f3a92a900c2",
+      "shape": [
+        70,
+        862,
+        12
+      ],
+      "observed_perchannel": 29,
+      "seed": 3269303,
+      "role": "validation"
+    },
+    {
+      "file": "data\\masks_validation_2303_67_block.npy",
+      "sha256": "ceace67ddc76e799109188982c23db3ca24c57ac82b46eb807e06d298623b7da",
+      "shape": [
+        70,
+        862,
+        12
+      ],
+      "observed_perchannel": 29,
+      "seed": 3269303,
+      "role": "validation"
+    }
+  ],
+  "wall_s": 61.61737149988767,
+  "test_masks_generated": false,
+  "exact_counts_all_windows_channels": true
+}

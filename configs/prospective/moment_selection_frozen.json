@@ -1,0 +1,51 @@
+{
+  "UTC": "2026-12-03T09:07:25.928795+00:00",
+  "selection": [
+    {
+      "H": 96,
+      "chosen_kappa": 0,
+      "all_candidates": [
+        {
+          "kappa": 0,
+          "moment_risk": 0.0060474470406237345
+        },
+        {
+          "kappa": 8,
+          "moment_risk": 0.11288274120953348
+        },
+        {
+          "kappa": 32,
+          "moment_risk": 0.46891390283902484
+        },
+        {
+          "kappa": 96,
+          "moment_risk": 0.9990210698710548
+        }
+      ]
+    },
+    {
+      "H": 192,
+      "chosen_kappa": 0,
+      "all_candidates": [
+        {
+          "kappa": 0,
+          "moment_risk": 0.006038974023167599
+        },
+        {
+          "kappa": 8,
+          "moment_risk": 0.11207857355475426
+        },
+        {
+          "kappa": 32,
+          "moment_risk": 0.46570872598224217
+        },
+        {
+          "kappa": 96,
+          "moment_risk": 0.9923769003815122
+        }
+      ]
+    }
+  ],
+  "role": "validation historical statistics only, no future targets, no test",
+  "no_predictor_regression_fit": true
+}

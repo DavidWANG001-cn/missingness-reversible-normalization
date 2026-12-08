@@ -1,0 +1,91 @@
+{
+  "UTC": "2026-12-03T01:07:50.294543+00:00",
+  "datasets": [
+    "ETTh1",
+    "Weather"
+  ],
+  "seeds": [
+    2301,
+    2302,
+    2303
+  ],
+  "backbones": [
+    "DLinear",
+    "PatchTST"
+  ],
+  "methods": [
+    "M0",
+    "M1",
+    "M2",
+    "M3",
+    "M4"
+  ],
+  "L": 96,
+  "H": 96,
+  "conditions": [
+    "clean",
+    "point30",
+    "block30",
+    "early",
+    "middle",
+    "late"
+  ],
+  "mixture": "equal6cells deterministic(index+epoch+seed)%6; each window sees allcells in6epochs",
+  "mask_scope": "ALLsix conditions window-local;point and randomblock deleteexact29/96perchannel; seeds250000+modelseed+roleoffset; fixed maskbank perrole acrossmethods/backbones, noepochresampling; generated blocks8-24 until29, lasttruncate, adjacentmerge possible; early0:29,middle34:63,late67:96",
+  "LOCF": "window-local causalLOCF, trainmeanfallback atstart for ALLconditions; originaltimelineLOCF was different and not reinterpreted as this protocol",
+  "optimizer": "Adam",
+  "lr": 0.001,
+  "weight_decay": 0,
+  "max_epochs": 40,
+  "minimum_epochs": 8,
+  "patience": 6,
+  "min_delta": 1e-06,
+  "gradient_clip": 1.0,
+  "batch": {
+    "DLinear": 128,
+    "PatchTST": 64
+  },
+  "checkpoint_selection": "equal6validation-cell MSE in common training coordinates; noexplorationselection",
+  "M0_to_M3": "Task023 N0toN3 definitions unchanged; affineFalse, PatchinternalRevINFalse; support<2fallback0/1",
+  "M4": "n/(n+kappa) shrink observed first and second raw moments toward empirical global training standardized moments; variance=max(second-mean^2,0),sqrt(var+1e-5); n0fallback trainingmoments; affineFalse; no q10floor",
+  "kappa_candidates": [
+    0,
+    8,
+    32,
+    96
+  ],
+  "kappa_selection": "BEFORE anyfits/explorationscore, minimize average[(mu-mu_full)^2+(sd-sd_full)^2] over ALLsix frozen validationhistorycells,all3maskseeds,allwindows/channels; dataset-specific shared acrossbackbones/seeds; tie choose smallerk; nofuturetargets, not forecastvalidation-score search; all4costs retained",
+  "reliability": "first64train origins andfirst32validationorigins;12maskrepeatsper point/block,exact29missing; early/middle/late haveONEdeterministicmask, estimationvariance=null; fixedcounts67 acrossshapes; trainonlyfitregression andfeaturestandardization",
+  "R0": [
+    "n_obs"
+  ],
+  "R1": [
+    "n_obs",
+    "mu_obs",
+    "sd_obs",
+    "mu_train",
+    "sd_train"
+  ],
+  "R2_add": [
+    "longest_missing_run",
+    "trailing_missing_run",
+    "observed_time_span",
+    "coverage_q1",
+    "coverage_q2",
+    "coverage_q3",
+    "coverage_q4"
+  ],
+  "ridge": "alpha1fixed interceptunpenalized; predict squaredmuerror and squaredscaleerror separately; trainfitfeatures/targets,validationheldout; deterministicpositionsweight1, randomizedshapes12eachreported; nofutureoutcomes, no riskrouting",
+  "bootstrap": "200drawsmovingblocks8origins seed250025, paired sameorigins/seed; descriptiveCI,2%practicalnotpvalue",
+  "diagnostics": "all60checkpoints×sixcells; q0,q1 inverseactual/cleanstat; matchedmean-only/scale-only interventions,fullmu/sd OFFLINEonly; savecomponents,losses,allseeds",
+  "candidate_gate": "matchedlateorpoint/block recurring bothsources>=2/3seeds >2%oracleextra; M4lack>=2%deployablegainvsM2/M3; R2validationimprovesstats-errorMSEbothsources; mathematicalresidualspecified; candidateonly,nonoveltyclaim",
+  "fit_cap": 60,
+  "extra_hyperparameter_fits": 0,
+  "GPU_training_cap_s": 7200,
+  "CPU_diagnostic_cap_s": 3600,
+  "CPU_ridge_diagnostic_fits": 6,
+  "ETTm2": "sealednohashnodynamicaccess",
+  "stress70_90": "notrequired,omitpredeclared to prioritize matchedcore; noresultbasedselection",
+  "new_fulltext_cap": 4,
+  "Task026_automatic": false
+}
