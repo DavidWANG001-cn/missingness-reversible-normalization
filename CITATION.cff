@@ -3,6 +3,8 @@ type: software
 message: "Please cite these v1.0.0 research assets using this metadata. The accompanying manuscript is unpublished."
 title: "How Missing Observations Affect Reversible Normalization in Time Series Forecasting: A Mechanistic and Empirical Study — research assets"
 version: "v1.0.0"
+doi: "10.5281/zenodo.24969288"
+date-released: 2026-12-08
 repository-code: "https://github.com/DavidWANG001-cn/missingness-reversible-normalization"
 url: "https://github.com/DavidWANG001-cn/missingness-reversible-normalization"
 license:

@@ -1,7 +1,7 @@
 {
-  "status": "METADATA_PREPARED_FOR_MANUAL_DEPOSIT",
+  "status": "PUBLISHED_ARCHIVE_METADATA",
   "title": "Missing Observations and Reversible Normalization in Time Series Forecasting: Frozen Research Code, Protocols and Scalar Results (v1.0.0)",
-  "description": "Research code, frozen protocols, training ledgers, and scalar results accompanying the unpublished V19.0 manuscript by Dawei Wang. Four datasets (ETTh1, ETTm2, Weather, and Traffic) cover three domains. DLinear and lightweight PatchTST are the controlled backbone families; Traffic uses DLinear only, and native CoIFNet is a separate historical comparator. The archive includes 300 formal training records (228 historical and 72 Traffic), scientific figure inputs/source, and original third-party notices. Raw/processed benchmark sequences, prediction/target/mask arrays, weights, and COSA-derived auxiliary code with unresolved licensing are excluded. Full end-to-end reproduction has not been demonstrated. First-party code uses MIT and first-party results/protocols/documents/figures use CC BY 4.0 within the author's rights; vendor Apache-2.0/MIT and component notices retain separate scopes. ChatGPT and OpenAI Codex assisted research planning, mathematical derivation, code development, data analysis, visualization, and manuscript preparation. Repository: https://github.com/DavidWANG001-cn/missingness-reversible-normalization (currently private). No Zenodo archive DOI has been assigned.",
+  "description": "Research code, frozen protocols, training ledgers, and scalar results accompanying the unpublished V19.0 manuscript by Dawei Wang. Four datasets (ETTh1, ETTm2, Weather, and Traffic) cover three domains. DLinear and lightweight PatchTST are the controlled backbone families; Traffic uses DLinear only, and native CoIFNet is a separate historical comparator. The archive includes 300 formal training records (228 historical and 72 Traffic), scientific figure inputs/source, and original third-party notices. Raw/processed benchmark sequences, prediction/target/mask arrays, weights, and COSA-derived auxiliary code with unresolved licensing are excluded. Full end-to-end reproduction has not been demonstrated. First-party code uses MIT and first-party results/protocols/documents/figures use CC BY 4.0 within the author's rights; vendor Apache-2.0/MIT and component notices retain separate scopes. ChatGPT and OpenAI Codex assisted research planning, mathematical derivation, code development, data analysis, visualization, and manuscript preparation. Repository: https://github.com/DavidWANG001-cn/missingness-reversible-normalization (public). The frozen v1.0.0 software archive was published on 2026-12-08: https://doi.org/10.5281/zenodo.24969288.",
   "creators": [
     {
       "name": "Wang, Dawei",
@@ -20,9 +20,9 @@
   "resource_type_recommendation": "Software (code with frozen scalar datasets and protocols)",
   "alternative_type": "Dataset if author elects a scalar-centered record",
   "license_scope": "MIT: first-party code. CC-BY-4.0: first-party scalars, ledgers, protocols, documents, and figures within the author's rights. Vendor Apache-2.0/MIT and component notices retain their individual scopes; see LICENSE.md and the manifest.",
-  "archive_DOI": null,
+  "archive_DOI": "10.5281/zenodo.24969288",
   "repository_URL": "https://github.com/DavidWANG001-cn/missingness-reversible-normalization",
-  "publication_date": null,
+  "publication_date": "2026-12-08",
   "paper_DOI": null,
   "version": "v1.0.0",
   "licenses": [
@@ -39,5 +39,12 @@
       "scope": "DLinear/PatchTST vendor snapshots"
     }
   ],
-  "repository_access": "private"
+  "repository_access": "public",
+  "concept_DOI": "10.5281/zenodo.24969287",
+  "record_URL": "https://zenodo.org/records/24969288",
+  "release_URL": "https://github.com/DavidWANG001-cn/missingness-reversible-normalization/releases/tag/v1.0.0",
+  "release_commit": "e09486d2dd4c947d76c58d9e31d3c304000d9fa0",
+  "archive_bytes": 10285554,
+  "archive_SHA256": "3c989131fdb1684c704c237ca90bcd91c7718e12087df980934949b052b61b8a",
+  "archive_MD5": "e5f22ad7805b6010791de3fd7e9c1ef7"
 }

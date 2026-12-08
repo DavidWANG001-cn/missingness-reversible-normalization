@@ -13,7 +13,7 @@ Copyright (c) 2026 Dawei Wang for first-party contributions within the rights th
 
 The [file manifest](public_release_manifest.csv) defines individual scopes. The collection contains several licenses; files are not offered indiscriminately under every listed license. The grants do not extend to institutional or third-party rights outside the author's authorization, and established methods are not claimed as original inventions.
 
-Retain applicable copyright and permission notices for MIT material. For CC BY 4.0 material, attribute Dawei Wang, the work title and v1.0.0, identify the license, and indicate changes. Citation metadata is in [CITATION.cff](CITATION.cff); the repository is [missingness-reversible-normalization](https://github.com/DavidWANG001-cn/missingness-reversible-normalization). No Zenodo or paper DOI is assigned here.
+Retain applicable copyright and permission notices for MIT material. For CC BY 4.0 material, attribute Dawei Wang, the work title and v1.0.0, identify the license, and indicate changes. Citation metadata is in [CITATION.cff](CITATION.cff); the repository is [missingness-reversible-normalization](https://github.com/DavidWANG001-cn/missingness-reversible-normalization). The frozen software archive has version DOI [10.5281/zenodo.24969288](https://doi.org/10.5281/zenodo.24969288); no paper DOI is assigned here.
 
 Original upstream license files, source attribution, fixed commits where recorded, and snapshot hashes are preserved. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Project-owned competitor runners and records are distinct from their vendor subtrees.
 

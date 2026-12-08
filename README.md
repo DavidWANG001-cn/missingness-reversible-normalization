@@ -4,7 +4,7 @@ Research code, frozen protocols, and scalar results for *How Missing Observation
 
 **Author:** Dawei Wang, School of International Education, Guizhou Normal University.  
 **Asset version:** v1.0.0; scientific snapshot: V19.0.  
-**Repository:** [missingness-reversible-normalization](https://github.com/DavidWANG001-cn/missingness-reversible-normalization), currently private. The accompanying manuscript is unpublished; no Zenodo archive DOI has been assigned.
+**Repository:** [missingness-reversible-normalization](https://github.com/DavidWANG001-cn/missingness-reversible-normalization), public. The accompanying manuscript is unpublished. The frozen v1.0.0 software archive is available at [Zenodo](https://doi.org/10.5281/zenodo.24969288), published 8 December 2026; see the [GitHub release](https://github.com/DavidWANG001-cn/missingness-reversible-normalization/releases/tag/v1.0.0).
 
 ## Study scope
 
@@ -43,7 +43,7 @@ First-party code is licensed under MIT. First-party scalar results, ledgers, pro
 
 ## Citation
 
-Use [CITATION.cff](CITATION.cff) to cite these v1.0.0 research assets. The manuscript remains unpublished; no paper or Zenodo DOI is supplied.
+Use [CITATION.cff](CITATION.cff) to cite these v1.0.0 research assets. The manuscript remains unpublished. Cite the version-specific software archive DOI [10.5281/zenodo.24969288](https://doi.org/10.5281/zenodo.24969288), rather than the concept DOI, for the frozen v1.0.0 research assets.
 
 ## AI assistance
 

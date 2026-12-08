@@ -1,20 +1,31 @@
 {
-  "status": "PRIVATE_REPOSITORY",
+  "status": "PUBLIC_RESEARCH_ARCHIVE",
   "version": "v1.0.0",
   "scientific_snapshot": "V19.0",
   "repository_URL": "https://github.com/DavidWANG001-cn/missingness-reversible-normalization",
-  "repository_visibility": "private",
-  "repository_public": false,
+  "repository_visibility": "public",
+  "repository_public": true,
   "first_party_licenses": {
     "code": "MIT",
     "results_ledgers_protocols_documents_figures": "CC-BY-4.0",
     "scope": "Rights held or authorized by the author only; upstream rights remain separate"
   },
   "manuscript_status": "unpublished",
-  "zenodo_deposit_status": "not_deposited",
-  "archive_DOI": null,
-  "public_release_date": null,
+  "zenodo_deposit_status": "published",
+  "archive_DOI": "10.5281/zenodo.24969288",
+  "public_release_date": "2026-12-08",
   "end_to_end_reproduction_demonstrated": false,
   "reproducibility_document": "REPRODUCIBILITY.md",
-  "ai_disclosure": "README.md#ai-assistance"
+  "ai_disclosure": "README.md#ai-assistance",
+  "concept_DOI": "10.5281/zenodo.24969287",
+  "resource_type": "Software",
+  "zenodo_record_URL": "https://zenodo.org/records/24969288",
+  "release_URL": "https://github.com/DavidWANG001-cn/missingness-reversible-normalization/releases/tag/v1.0.0",
+  "release_commit": "e09486d2dd4c947d76c58d9e31d3c304000d9fa0",
+  "archive_file_count": 242,
+  "formal_training_records": 300,
+  "archive_bytes": 10285554,
+  "archive_SHA256": "3c989131fdb1684c704c237ca90bcd91c7718e12087df980934949b052b61b8a",
+  "archive_MD5": "e5f22ad7805b6010791de3fd7e9c1ef7",
+  "archive_immutable": true
 }
